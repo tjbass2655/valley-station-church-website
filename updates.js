@@ -57,8 +57,21 @@
       card.append(elem('h4','',item.title));
       const image=safeImage(item.image,item.title);
       if(image) card.append(image);
-      if(item.message) card.append(elem('p','',item.message));
-      target.push(card);
+      if(item.message) {
+  const p = elem('p','');
+  item.message.split(/(https?:\/\/[^\s]+)/g).forEach(part => {
+    if(part.startsWith('http')) {
+      const a = elem('a','',part);
+      a.href = part;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      p.append(a);
+    } else {
+      p.append(document.createTextNode(part));
+    }
+  });
+  card.append(p);
+}target.push(card);
     });
     if(!target.length) target.push(emptyState('Watch this space for this week’s announcements and church news.'));
     setContent('announcements-list',target);
