@@ -44,6 +44,10 @@ main {
 .button:hover {
     background: #b38b28;
 }
+.archive-item {
+    padding: 15px;
+    border-bottom: 1px solid #dddddd;
+}
 footer {
     text-align: center;
     padding: 25px;
@@ -63,22 +67,12 @@ footer {
 
 <div class="card">
     <h2>This Week's Bulletin</h2>
-    <h3>Sunday, December 6, 2026</h3>
-    <p>View our weekly announcements, upcoming events,
-    worship schedules and sermon notes.</p>
-
-  <a class="button" href="2026-12-06.pdf.pdf" target="_blank">
-        View Bulletin
-    </a>
-
-   <a class="button" href="2026-12-06.pdf.pdf" download>
-        Download Bulletin
-    </a>
+    <div id="latest">Loading bulletin...</div>
 </div>
 
 <div class="card">
     <h2>Previous Bulletins</h2>
-    <p>Previous weekly bulletins will be available here.</p>
+    <div id="archive"></div>
 </div>
 
 <div style="text-align:center;">
@@ -95,6 +89,78 @@ footer {
     Louisville, KY 40272<br>
     (502) 935-7051
 </footer>
+
+<script>
+function formatDate(date) {
+    return new Date(date + 'T12:00:00')
+        .toLocaleDateString('en-US', {
+            weekday: 'long',
+            year: 'numeric',
+            month: 'long',
+            day: 'numeric'
+        });
+}
+
+function createBulletin(item, container) {
+    const heading = document.createElement('h3');
+    heading.textContent = formatDate(item.date);
+    container.appendChild(heading);
+
+    const view = document.createElement('a');
+    view.className = 'button';
+    view.href = item.pdf;
+    view.target = '_blank';
+    view.rel = 'noopener';
+    view.textContent = 'View Bulletin';
+    container.appendChild(view);
+
+    const download = document.createElement('a');
+    download.className = 'button';
+    download.href = item.pdf;
+    download.download = '';
+    download.textContent = 'Download Bulletin';
+    container.appendChild(download);
+}
+
+fetch('/content/bulletins.json', {cache: 'no-store'})
+    .then(response => {
+        if (!response.ok) throw new Error('Unable to load');
+        return response.json();
+    })
+    .then(data => {
+        const latest = document.getElementById('latest');
+        const archive = document.getElementById('archive');
+
+        const bulletins = data
+            .filter(item => item.date && item.pdf)
+            .sort((a, b) => b.date.localeCompare(a.date));
+
+        latest.textContent = '';
+
+        if (bulletins.length === 0) {
+            latest.textContent = 'No bulletins available yet.';
+            return;
+        }
+
+        createBulletin(bulletins[0], latest);
+
+        if (bulletins.length === 1) {
+            archive.textContent =
+                'Previous bulletins will appear here.';
+        }
+
+        bulletins.slice(1).forEach(item => {
+            const row = document.createElement('div');
+            row.className = 'archive-item';
+            createBulletin(item, row);
+            archive.appendChild(row);
+        });
+    })
+    .catch(() => {
+        document.getElementById('latest').textContent =
+            'Bulletins are temporarily unavailable.';
+    });
+</script>
 
 </body>
 </html>
