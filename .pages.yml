@@ -3,7 +3,7 @@ media:
   input: assets/uploads
   output: /assets/uploads
   rename: safe
-  categories: [image]
+  categories: [image, document]
 
 content:
   - name: announcements
@@ -143,3 +143,22 @@ content:
         label: Show Registration on Website
         type: boolean
         default: true
+  - name: bulletins
+    label: Church Bulletins
+    type: file
+    path: content/bulletins.json
+    format: json
+    list: true
+    fields:
+      - name: date
+        label: Bulletin Date
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+      - name: pdf
+        label: Upload Bulletin PDF
+        type: file
+        required: true
+        options:
+          extensions: [pdf]
