@@ -1,11 +1,5 @@
 [
   {
-    "title": "Welcome to Valley Station Church of God",
-    "date": "2026-11-21",
-    "message": "We welcome you to Valley Station Church of God, where faith, family, and fellowship come together. Join us as we worship Jesus Christ and grow together in His Word!",
-    "important": true
-  },
-  {
     "title": "Christmas is Coming ",
     "date": "2026-11-27",
     "message": "🎄 CHRISTMAS IS COMING! 🎄\n\nCome celebrate the joy of Christmas with us at Valley Station Church of God!\n\nWatch for our upcoming Christmas programs, special services, and celebrations as we honor the birth of our Savior, Jesus Christ!\n\n❤️ Jesus Is the Reason for the Season!",
@@ -22,5 +16,12 @@
     "date": "2026-11-29",
     "message": "Please help support this GoFundMe fundraiser. Your prayers and financial support can make a difference.\n\nTo learn more or make a donation, visit:\n\nhttps://gofund.me/2783dfda8",
     "important": false
+  },
+  {
+    "title": "Celebration of Life ",
+    "date": "2026-12-09",
+    "message": "Prayers for the Hendricks family.",
+    "image": "/assets/uploads/in-sympathy-celebrating-kathy-s-life.png",
+    "important": true
   }
 ]
