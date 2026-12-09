@@ -101,29 +101,65 @@
     setContent('events-list',target);
   }
   function renderSermons(items) {
-    const target=[];
-    [...items].filter(x=>x&&x.title).sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))).slice(0,6).forEach(item=>{
-      const card=elem('article','sermon-item');
-      meta(card,niceDate(item.date));
-      card.append(elem('h4','',item.title));
-      if(item.scripture) card.append(elem('div','updates-meta',item.scripture));
-      if(item.summary) card.append(elem('p','',item.summary));
-      const href=allowedLink(item.link);
-      if(href){const a=elem('a','sermon-link','Watch or listen to this message →');a.href=href;a.target='_blank';a.rel='noopener noreferrer';card.append(a);}
-      target.push(card);
-    });
-    if(!target.length) target.push(emptyState('Sermon titles, scriptures and video links will appear here.'));
+    const target = [];
+
+    [...items]
+      .filter(x => x && x.title)
+      .sort((a,b) => String(b.date || '').localeCompare(String(a.date || '')))
+      .slice(0,3)
+      .forEach(item => {
+
+        const card = elem('article','sermon-item');
+
+        card.style.cssText = 'overflow:hidden;border-radius:12px;';
+
+        const image = safeImage(item.image,item.title);
+
+        if(image) {
+          image.style.cssText = 'width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;margin-bottom:15px;';
+          card.append(image);
+        }
+
+        meta(card,niceDate(item.date));
+        card.append(elem('h4','',item.title));
+
+        if(item.scripture)
+          card.append(elem('div','updates-meta',item.scripture));
+
+        if(item.summary)
+          card.append(elem('p','',item.summary));
+
+        const href = allowedLink(item.link);
+
+        if(href) {
+          const a = elem('a','sermon-link','▶ Watch Sermon');
+          a.href = href;
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          a.style.cssText = 'display:block;background:#102b3e;color:#e8c66c;padding:12px 18px;border-radius:7px;text-align:center;text-decoration:none;font-weight:bold;margin-top:18px;';
+          card.append(a);
+        }
+
+        target.push(card);
+      });
+
+    if(!target.length)
+      target.push(emptyState('Recent sermons will appear here.'));
+
     setContent('sermons-list',target);
-    // Link to the full collection, without changing or replacing the homepage.
+
     const sermonsList = byId('sermons-list');
-    if (sermonsList && !byId('sermons-archive-link')) {
-      const actions = elem('div', 'sermon-archive-actions');
+
+    if(sermonsList && !byId('sermons-archive-link')) {
+      const actions = elem('div','sermon-archive-actions');
       actions.style.cssText = 'display:flex;justify-content:center;margin-top:24px';
-      const archiveLink = elem('a', 'btn', 'View All Sermons →');
+
+      const archiveLink = elem('a','btn','View All Sermons →');
       archiveLink.id = 'sermons-archive-link';
       archiveLink.href = '/sermons/';
+
       actions.append(archiveLink);
-      sermonsList.insertAdjacentElement('afterend', actions);
+      sermonsList.insertAdjacentElement('afterend',actions);
     }
   }
   async function load(name, renderer) {
@@ -137,5 +173,5 @@
   }
   load('announcements',renderAnnouncements);
   load('events',renderEvents);
-  load('sermons',renderSermons);
+  load('recent-sermons',renderSermons);
 })();
