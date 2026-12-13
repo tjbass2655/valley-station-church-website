@@ -10,5 +10,15 @@
     "date": "2026-08-11",
     "description": "100 adult bibles\n26 Children’s Bibles \nJuly 2026",
     "google_photos_url": "https://photos.app.goo.gl/hvM6eVYtzcUsSLKk6"
+  },
+  {
+    "title": "Christmas 2026 Cantata",
+    "date": "2026-12-13",
+    "description": "What a powerful message \"Let Earth Receive Her King!\"\nhttps://vimeo.com/event/6371376\n",
+    "photos": [
+      "/assets/uploads/img-4364.jpeg",
+      "/assets/uploads/img-4358.jpeg"
+    ],
+    "cover_photo": "/assets/uploads/cc-2026-cover.png"
   }
 ]
