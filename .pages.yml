@@ -185,4 +185,10 @@ content:
         label: Event Photos
         type: image
         options:
-          multiple: true       
+          multiple: true
+      - name: cover_photo
+        label: Cover Photo (Optional)
+        type: image
+      - name: google_photos_url
+        label: Google Photos Album Link (Optional)
+        type: string       
