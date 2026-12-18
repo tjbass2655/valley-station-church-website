@@ -1,11 +1,5 @@
 [
   {
-    "title": "The Gift I Didn't Know I Needed",
-    "date": "2026-11-20",
-    "message": "Youth and Children's Christmas Play.",
-    "important": true
-  },
-  {
     "title": "Weather Closings",
     "date": "2026-11-21",
     "message": "We will announce Weather Closings here.",
@@ -16,5 +10,11 @@
     "date": "2026-11-29",
     "message": "Please help support this GoFundMe fundraiser. Your prayers and financial support can make a difference.\n\nTo learn more or make a donation, visit:\n\nhttps://gofund.me/2783dfda8",
     "important": false
+  },
+  {
+    "title": "A Son is Given...",
+    "date": "2026-12-25",
+    "message": " Luke 2:11-14  King James Version\n\n11 For unto you is born this day in the city of David a Saviour, which is Christ the Lord.\n\n12 And this shall be a sign unto you; Ye shall find the babe wrapped in swaddling clothes, lying in a manger.\n\n13 And suddenly there was with the angel a multitude of the heavenly host praising God, and saying,\n\n14 Glory to God in the highest, and on earth peace, good will toward men.",
+    "important": true
   }
 ]
