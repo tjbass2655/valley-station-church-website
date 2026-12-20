@@ -25,18 +25,8 @@
     "title": "Ladies Christmas Party",
     "date": "2026-12-07",
     "description": "The Valley Station Church of God Ladies had a wonderful time at their party",
-    "photos": [
-      "/assets/uploads/img-0829.jpeg",
-      "/assets/uploads/img-0825.jpeg",
-      "/assets/uploads/img-0821.jpeg",
-      "/assets/uploads/img-0814.jpeg",
-      "/assets/uploads/img-0817.jpeg",
-      "/assets/uploads/img-0801.jpeg",
-      "/assets/uploads/img-0798.jpeg",
-      "/assets/uploads/img-0796.jpeg",
-      "/assets/uploads/img-0779.jpeg"
-    ],
-    "cover_photo": "/assets/uploads/a283a3c9-0fa0-4caf-b92e-6d47f6d72ca9.png"
+    "cover_photo": "/assets/uploads/a283a3c9-0fa0-4caf-b92e-6d47f6d72ca9.png",
+    "google_photos_url": "https://photos.app.goo.gl/dSLpsTJSusvSyCgw8"
   },
   {
     "title": "Grateful Threads Christmas Fundraiser Winners",
