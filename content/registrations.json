@@ -1,23 +1,5 @@
 [
   {
-    "title": "Senior Adult Christmas Dinner",
-    "date": "2026-12-19",
-    "time": "2:00 pm",
-    "place": "Valley Station Church of God",
-    "details": "Join us for Christmas fellowship, delicious food, and celebration. Please register and let us know how many are attending and what covered dish you will bring.",
-    "signup_url": "https://docs.google.com/forms/d/e/1FAIpQLScCUL_nF41SfKdpASw6RdDTWpB_y45T7gIJB81MLLvHdOHflA/viewform",
-    "active": true
-  },
-  {
-    "title": "\tWayside Missions Trip",
-    "date": "2026-12-21",
-    "time": "9:45 am",
-    "place": "Wayside Christian Mission",
-    "details": "\tSign up to join us on our Wayside Missions Trip.",
-    "signup_url": "https://docs.google.com/forms/d/e/1FAIpQLSf2ysJ-4w4Tyjfb64fSjIKZdGBakjbn4K38XmVUvJ5TWO2PJg/viewform",
-    "active": true
-  },
-  {
     "title": "RAM's Adult Ministry",
     "date": "2027-01-03",
     "time": "12:30",
