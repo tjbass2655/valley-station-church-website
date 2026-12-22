@@ -215,7 +215,174 @@
 
 })();
 </script>
-<!-- End Three-Day Weather Forecast -->
+<!-- End Three-Day Weather Forecast --><!-- Church Service Status -->
+<div id="service-status-panel"
+     style="background:#112b40;color:white;
+     text-align:center;padding:20px 15px;
+     border-bottom:3px solid #d4af37;">
+
+  <div style="color:#d4af37;font-size:14px;
+       font-weight:bold;letter-spacing:2px;
+       margin-bottom:10px;">
+    CHURCH SERVICE STATUS
+  </div>
+
+  <div id="service-status-title"
+       role="status"
+       style="font-size:clamp(20px,4vw,26px);
+       font-weight:bold;margin-bottom:8px;">
+    Checking service status...
+  </div>
+
+  <div id="service-affected"
+       style="font-size:15px;color:#e8c66c;
+       margin-bottom:8px;">
+  </div>
+
+  <div id="service-announcement"
+       style="font-size:16px;line-height:1.6;
+       max-width:800px;margin:0 auto 10px;">
+  </div>
+
+  <div id="service-online-link"
+       style="display:none;margin:15px 0;">
+    <a href="/watch/"
+       style="background:#d4af37;color:#112b40;
+       padding:10px 22px;border-radius:6px;
+       font-weight:bold;text-decoration:none;">
+      ▶ Watch Church Online
+    </a>
+  </div>
+
+  <div id="service-last-updated"
+       style="font-size:12px;color:#b8cbd8;
+       margin-top:10px;">
+  </div>
+
+</div>
+
+<script>
+(function () {
+
+  const serviceStatusURL =
+    "https://script.google.com/macros/s/AKfycbyK8nb2Al0f7lzh8MleqB5HeSuMnO2zaYByuuSFPVdpL9bPzQI4PeVq5LX6Gtk333C9ug/exec";
+
+  const statusColors = {
+    "All Services as Scheduled": "#86efac",
+    "Monitoring Weather Conditions": "#fde047",
+    "Modified Service Schedule": "#fdba74",
+    "Services Canceled": "#fca5a5",
+    "Online Service Only": "#93c5fd"
+  };
+
+  const statusIcons = {
+    "All Services as Scheduled": "🟢",
+    "Monitoring Weather Conditions": "🟡",
+    "Modified Service Schedule": "🟠",
+    "Services Canceled": "🔴",
+    "Online Service Only": "🔵"
+  };
+
+  async function updateServiceStatus() {
+
+    const panel =
+      document.getElementById("service-status-panel");
+
+    const title =
+      document.getElementById("service-status-title");
+
+    const affected =
+      document.getElementById("service-affected");
+
+    const announcement =
+      document.getElementById("service-announcement");
+
+    const updated =
+      document.getElementById("service-last-updated");
+
+    const onlineLink =
+      document.getElementById("service-online-link");
+
+    try {
+
+      const response = await fetch(
+        serviceStatusURL + "?t=" + Date.now(),
+        { cache: "no-store" }
+      );
+
+      if (!response.ok) {
+        throw new Error("Service status unavailable");
+      }
+
+      const data = await response.json();
+
+      const status = String(data.status || "").trim();
+      const display = String(data.display || "")
+        .trim().toLowerCase();
+
+      if (display === "no") {
+        panel.style.display = "none";
+        return;
+      }
+
+      if (display !== "yes" ||
+          !Object.hasOwn(statusColors, status)) {
+        throw new Error("Invalid service status");
+      }
+
+      panel.style.display = "block";
+
+      title.textContent =
+        statusIcons[status] + " " + status.toUpperCase();
+
+      title.style.color = statusColors[status];
+
+      affected.textContent =
+        "Service: " +
+        String(data.affectedService || "").trim();
+
+      announcement.textContent =
+        String(data.announcement || "").trim();
+
+      updated.textContent = data.lastUpdated
+        ? "Last Updated: " + data.lastUpdated
+        : "";
+
+      onlineLink.style.display =
+        status === "Online Service Only"
+          ? "block"
+          : "none";
+
+    } catch (error) {
+
+      panel.style.display = "block";
+
+      title.textContent =
+        "⚠️ SERVICE STATUS TEMPORARILY UNAVAILABLE";
+
+      title.style.color = "#fde047";
+
+      affected.textContent = "";
+
+      announcement.textContent =
+        "Please check back or contact the church " +
+        "at (502) 935-7051 for current service information.";
+
+      updated.textContent = "";
+
+      onlineLink.style.display = "none";
+
+    }
+
+  }
+
+  updateServiceStatus();
+
+  setInterval(updateServiceStatus, 60000);
+
+})();
+</script>
+<!-- End Church Service Status -->
 <main id="main">
 <section class="church-welcome-banner" aria-labelledby="hero-heading" style="background:radial-gradient(ellipse at top,#254b65,#112b40 65%,#081c2c);color:white;text-align:center;padding:55px 20px;border-bottom:4px solid #d4af37;">
   <div style="max-width:1000px;margin:auto;">
