@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#112b40">
+<meta name="description" content="Faith challenges, Bible learning achievements, badges and printable certificates for children and youth from Valley Station Church of God.">
+<title>Faith Achievement Center | Valley Station Church of God</title>
+<style>
+:root{--navy:#112b40;--deep:#0b2032;--gold:#d4af37;--gold-light:#ffe598;--cream:#f6f4ed;--ink:#173149;--muted:#536477;--line:#dce2e6;--shadow:0 12px 35px #112b4010;--green:#195d3d;--green-bg:#e9f5ec}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55}[hidden]{display:none!important}a,button,input{font:inherit}button{cursor:pointer}button:disabled{cursor:default}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #a66c00;outline-offset:4px}
+.shell{width:min(1080px,calc(100% - 36px));margin:auto}header{background:var(--deep);border-bottom:3px solid var(--gold);color:#fff}.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}.church{font-size:.98rem;font-weight:750;line-height:1.25;text-decoration:none;color:#fff}.back{color:var(--gold-light);font-size:.9rem;font-weight:650;text-decoration:none;white-space:nowrap}
+.hero{background:radial-gradient(ellipse at 88% 5%,#31556c,transparent 60%),linear-gradient(125deg,var(--navy),var(--deep));color:#fff;text-align:center;padding:43px 0 58px}.hero p{margin:12px auto 0;color:#d9e4ec;font-size:1.06rem;max-width:650px}.hero h1{font-size:clamp(2.1rem,5vw,3.45rem);line-height:1.12;letter-spacing:-.035em;margin:0}.hero .theme{color:var(--gold-light);font-weight:700;font-size:.85rem;letter-spacing:.065em;margin:0 0 12px}
+main{padding-bottom:48px}.panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(20px,3.6vw,30px);box-shadow:var(--shadow)}.level-panel{margin-top:-28px;position:relative;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.level-panel p{margin:3px 0 0;max-width:650px}
+h2,h3,p{margin-top:0}h2{font-size:clamp(1.45rem,3vw,1.95rem);line-height:1.25;letter-spacing:-.02em;margin-bottom:7px}h3{font-size:1.2rem;line-height:1.3;margin-bottom:8px}.muted{color:var(--muted)}.small{font-size:.9rem}
+.levels{display:flex;gap:10px;flex-wrap:wrap}.levels label{position:relative;cursor:pointer;display:block}.levels input{position:absolute;opacity:0;width:1px;height:1px}.levels span{display:block;padding:11px 19px;border:1px solid #bcc8d1;border-radius:10px;font-weight:700;background:#fff;color:var(--ink)}.levels input:checked+span{background:var(--navy);color:#fff;border-color:var(--navy)}.levels input:focus-visible+span{outline:3px solid #a66c00;outline-offset:4px}
+.btn{border:1px solid transparent;min-height:45px;border-radius:9px;padding:10px 16px;background:var(--navy);color:white;font-weight:750;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:7px}.btn:hover:not(:disabled){background:#234b66}.btn.secondary{background:#fff;color:var(--navy);border-color:#bbc8d0}.btn.secondary:hover:not(:disabled){background:#edf2f5}.btn.gold{background:var(--gold);color:var(--deep)}.btn.gold:hover:not(:disabled){background:#e0bc4b}.btn:disabled{background:#e8edf0;color:#66747f;border-color:#e8edf0}.text-btn{appearance:none;color:var(--muted);border:0;background:transparent;text-decoration:underline;padding:5px;font-size:.87rem}
+.progress-summary{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:24px 0 9px;flex-wrap:wrap}.progress-summary p{margin:0;font-weight:750}progress{width:100%;height:10px;border-radius:5px;appearance:none;display:block;background:#e4e8eb;border:none;overflow:hidden}progress::-webkit-progress-bar{background:#e4e8eb;border-radius:5px}progress::-webkit-progress-value{background:#bc942a;border-radius:5px}progress::-moz-progress-bar{background:#bc942a;border-radius:5px}
+.section-title{margin:30px 0 7px}.intro{margin:0 0 17px;color:var(--muted)}.badge-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.badge-card{display:flex;flex-direction:column;gap:14px}.badge-header{display:flex;align-items:center;gap:15px}.medal{flex:0 0 56px;width:56px;height:56px;display:grid;place-items:center;border-radius:50%;border:2px solid #bfd0dc;background:#edf3f6;color:#3b627c;font-size:1.6rem;font-weight:850}.medal.earned{background:#fff0bc;color:#714f0a;border-color:#d4af37;box-shadow:inset 0 0 0 4px #fff7dc}.badge-header h3{margin:0 0 4px}.badge-header p{font-size:.88rem;margin:0;color:var(--muted);font-weight:650}.badge-header p.earned{color:var(--green)}.badge-card>p{margin:0;color:var(--muted)}.badge-card .status-line{display:flex;justify-content:space-between;align-items:center;font-size:.88rem;font-weight:750;margin-bottom:6px}.badge-card details{border:1px solid var(--line);border-radius:12px;padding:11px 13px}.badge-card summary{cursor:pointer;font-weight:750}.badge-card .checklist{margin:10px 0 0;display:grid;gap:0}.check-row{display:flex;align-items:flex-start;gap:8px;padding:8px 0;border-bottom:1px solid #edf0f2;cursor:pointer;font-size:.93rem;line-height:1.42}.check-row:last-child{border:0}.check-row input{width:19px;height:19px;flex:none;margin-top:1px;accent-color:#195d3d}.check-row input:checked+span{color:#195d3d;font-weight:650}.badge-actions{display:flex;gap:8px;flex-wrap:wrap}.badge-actions .btn{flex:1 1 auto;font-size:.88rem}.check-note{margin:8px 0 0;color:var(--muted);font-size:.85rem}
+.privacy{background:#e9eff3;border-radius:13px;padding:14px 18px;margin:24px 0 0;color:#365064;font-size:.9rem}.privacy p{margin:5px 0}
+#certificate-editor{max-width:920px;margin:26px auto 0;scroll-margin-top:16px}.editor-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:20px}.editor-top h2{margin:0 0 4px}.editor-top p{margin:0}.field{display:flex;flex-direction:column;gap:6px;max-width:470px;margin-bottom:20px}.field label{font-size:.94rem;font-weight:750}.field input{border:1px solid #b8c6d1;border-radius:9px;padding:11px 13px;color:var(--ink);width:100%}.field small{color:var(--muted)}
+.certificate{background:#fffefa;color:#112b40;text-align:center;border:7px double #bd9633;padding:clamp(18px,4vw,37px);position:relative}.cert-church{font-size:1rem;font-weight:800;letter-spacing:.02em;margin:0 0 2px}.cert-ministry{font-size:.84rem;color:#6c5823;margin:0 0 20px}.cert-medal{width:58px;height:58px;border:2px solid #d4af37;border-radius:50%;display:grid;place-items:center;background:#fff3c8;color:#765a12;font-size:1.6rem;margin:0 auto 12px}.certificate h2{font-family:Georgia,'Times New Roman',serif;font-size:clamp(1.7rem,4vw,2.65rem);letter-spacing:-.03em;margin:0 0 9px}.certificate .cert-presented{font-size:.9rem;margin-bottom:8px;color:#5c6872}.certificate .recipient{display:flex;align-items:center;justify-content:center;overflow-wrap:anywhere;font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:clamp(1.55rem,3.7vw,2.4rem);min-height:1.6em;border-bottom:1px solid #b7a472;width:min(94%,520px);margin:0 auto 12px;padding:2px 6px}.cert-badge{font-size:clamp(1.3rem,2.6vw,1.65rem);font-weight:800;color:#705411;margin:6px 0}.cert-info{max-width:560px;margin:8px auto 19px;font-size:.96rem}.cert-theme{font-weight:700;margin:0;font-size:.91rem}.cert-verse{color:#665525;font-size:.81rem;margin:0}.signature{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:560px;margin:24px auto 0}.signature-item{border-top:1px solid #a58e52;position:relative;padding-top:5px;font-size:.8rem;color:#536477;margin-top:25px}.signature-date{position:absolute;bottom:24px;text-align:center;left:0;right:0;font-weight:650;color:#112b40;font-size:.87rem}.signature-date span{display:block}
+footer{text-align:center;background:var(--deep);color:#d5e0e7;padding:26px 0;border-top:3px solid var(--gold)}footer strong{color:white}footer p{margin:5px 0;font-size:.9rem}footer a{color:var(--gold-light)}
+@media(max-width:650px){.shell{width:calc(100% - 26px)}.header-inner{gap:10px}.church{font-size:.85rem;max-width:180px}.back{font-size:.82rem}.hero{padding:35px 0 48px}.level-panel{margin-top:-20px;gap:12px}.levels{width:100%}.levels label{flex:1;text-align:center}.levels span{padding:11px 8px}.badge-grid{grid-template-columns:1fr}.badge-card{gap:12px}.badge-header{gap:12px}.editor-top .btn{width:100%}.certificate{padding:17px 10px}.signature{gap:15px}.signature-item{font-size:.7rem}.signature-date{font-size:.73rem}.cert-info{font-size:.88rem}.section-title{margin-top:24px}}
+@media print{
+ @page{size:letter landscape;margin:.42in}
+ html,body{margin:0;padding:0;background:#fff!important;color:#000}
+ header,footer,.hero,#achievement-list,.editor-top,.field,.no-print{display:none!important}
+ main,.shell,#certificate-editor{width:100%;max-width:none;margin:0;padding:0}.panel{border:0;box-shadow:none;padding:0}
+ #certificate-editor[hidden]{display:none!important}
+ .certificate{width:100%;height:7.62in;max-height:7.62in;overflow:hidden;box-sizing:border-box;padding:.36in .46in;border:8px double #97741a;break-inside:avoid;background:#fff!important}
+ .cert-church{font-size:18pt}.cert-ministry{font-size:12pt;margin-bottom:16px}.cert-medal{font-size:26pt;width:70px;height:70px;border-color:#97741a;margin-bottom:14px}.certificate h2{font-size:32pt;margin:0 0 12px}.cert-presented{font-size:12pt!important}.certificate .recipient{font-size:28pt;width:72%;max-width:6.4in;min-height:1.5em;line-height:1.2}.cert-badge{font-size:23pt}.cert-info{font-size:12pt;max-width:7in;margin-bottom:15px}.cert-theme{font-size:12pt}.cert-verse{font-size:10pt}.signature{max-width:6.4in;margin-top:18px}.signature-item{font-size:10pt;margin-top:30px}.signature-date{font-size:10pt;bottom:24px}
+}
+</style>
+</head>
+<body>
+<header><div class="shell header-inner"><a href="index.html" class="church">Valley Station Church of God</a><a class="back" href="ministry-hub.html">← Ministry Hub</a></div></header>
+<div class="hero"><div class="shell"><p class="theme">YOUTH &amp; CHILDREN'S MINISTRY</p><h1>Faith Achievement Center</h1><p>Celebrate learning, growing, serving and following Jesus.</p></div></div>
+<main class="shell">
+<section id="achievement-list" aria-label="Faith achievements">
+<div class="panel level-panel">
+  <div><h2>Choose your level</h2><p class="muted small">Complete challenges at your own pace. Parents and ministry leaders can help confirm activities.</p></div>
+  <div class="levels" role="group" aria-label="Achievement level">
+    <label><input type="radio" name="level" value="kids" checked><span>Children</span></label>
+    <label><input type="radio" name="level" value="youth"><span>Youth</span></label>
+  </div>
+</div>
+<div class="progress-summary"><p id="overall-summary" aria-live="polite">0 of 7 badges earned</p><button class="text-btn" type="button" id="reset-progress">Reset activity checklists for this level</button></div>
+<progress id="overall-progress" value="0" max="7" aria-label="Badges earned"></progress>
+<h2 class="section-title">Your faith challenges</h2>
+<p class="intro">Open a checklist, complete each activity, and celebrate your progress with an achievement certificate.</p>
+<div id="badge-grid" class="badge-grid"></div>
+<div class="privacy">
+ <p><strong>For families and ministry leaders:</strong> Activity badges are based on honest checklists reviewed by a parent or leader. Faith Foundations is calculated from the Bible Learning Center on this same browser.</p>
+ <p>Progress stays on this browser and is shared by anyone using the same level on this device. It does not create a separate record for each child. If local storage is unavailable, progress lasts only for this session. Names entered for certificates are not saved by this site or sent anywhere.</p>
+ <p>Badges celebrate learning and effort. They do not measure a person's faith, salvation, or relationship with God.</p>
+</div>
+</section>
+
+<section class="panel" id="certificate-editor" aria-labelledby="editor-title" hidden>
+  <div class="editor-top"><div><h2 id="editor-title" tabindex="-1">Your achievement certificate</h2><p class="muted small">A parent or ministry leader may add a first name or leave the line blank.</p></div><button class="btn gold" type="button" id="print-cert">Print certificate</button><button class="btn secondary" type="button" id="close-cert">Choose another badge</button></div>
+  <div class="field"><label for="recipient-input">Name on the certificate (optional)</label><input type="text" id="recipient-input" maxlength="45" placeholder="Name or leave blank" autocomplete="off" spellcheck="false"><small>The name is used only for this print preview and is cleared when you close it.</small></div>
+  <div class="certificate">
+    <p class="cert-church">Valley Station Church of God</p>
+    <p class="cert-ministry">Youth &amp; Children's Ministry</p>
+    <div class="cert-medal" id="cert-symbol" aria-hidden="true">★</div>
+    <h2>Certificate of Achievement</h2>
+    <p class="cert-presented">Presented to</p>
+    <div class="recipient" id="cert-recipient">&nbsp;</div>
+    <p class="cert-presented">In recognition of completing</p>
+    <div class="cert-badge" id="cert-badge"></div>
+    <p class="cert-info" id="cert-info"></p>
+    <p class="cert-theme">Building a Faith That Lasts a Lifetime</p>
+    <p class="cert-verse">Proverbs 22:6</p>
+    <div class="signature">
+      <div class="signature-item">Parent, Guardian or Ministry Leader</div>
+      <div class="signature-item"><div class="signature-date" id="cert-date"></div>Date</div>
+    </div>
+  </div>
+</section>
+<noscript><p class="panel">Enable JavaScript to use the achievement checklists and certificates.</p></noscript>
+</main>
+<footer><div class="shell"><strong>Building a Faith That Lasts a Lifetime</strong><p>Proverbs 22:6 · Separate Ministries. Shared Vision. United Purpose.</p><p><a href="ministry-hub.html">Ministry Hub</a> · <a href="bible-learning.html">Bible Learning Center</a> · <a href="bible-games.html">Bible Game Center</a></p></div></footer>
+<script>
+'use strict';
+const badges=[
+ {id:'explorer',name:'Bible Explorer',symbol:'✦',desc:'Read five Bible passages and discuss what they teach.',tasks:['Read Genesis 1:1-5 and talk about creation.','Read Psalm 23 and discuss how God cares for us.','Read Mark 4:35-41 and discuss trusting Jesus.','Read John 3:16-17 and talk about God’s love.','Read Acts 2:1-4 and discuss the Holy Spirit.'],href:'https://cogbiblejourney.com/',link:'Bible Reading Journey',cert:'Completing five Bible reading and discussion activities.'},
+ {id:'memory',name:'Scripture Memory Champion',symbol:'Aa',desc:'Learn four Bible verses and recite them to a parent or leader.',tasks:['Recite Psalm 119:105.','Recite Proverbs 3:5.','Recite Psalm 56:3.','Recite 1 Thessalonians 5:17.'],href:'family-resources.html#memory-cards',link:'Memory cards',cert:'Memorizing and reciting four Scripture verses.'},
+ {id:'prayer',name:'Prayer Warrior',symbol:'✚',desc:'Build a habit of prayer on five different days.',tasks:['Day 1: Praise God and thank Him.','Day 2: Pray for family members.','Day 3: Pray for friends and classmates.','Day 4: Pray for the church and its ministries.','Day 5: Share a concern with God and pray for someone in need.'],href:'family-resources.html#prayer',link:'Prayer guide',cert:'Completing five daily prayer activities with a caring adult.'},
+ {id:'games',name:'Bible Game Champion',symbol:'★',desc:'Finish all four Bible games with at least six correct answers out of eight.',tasks:['Bible Trivia Challenge: score 6 of 8 or higher.','True or False: score 6 of 8 or higher.','Scripture Memory: score 6 of 8 or higher.','Who’s Who in the Bible?: score 6 of 8 or higher.'],href:'bible-games.html',link:'Play Bible games',cert:'Completing all four Bible games and achieving at least six correct answers in each round.'},
+ {id:'foundations',name:'Faith Foundations Graduate',symbol:'◆',desc:'Complete all ten topics at your chosen level in the Bible Learning Center.',automatic:true,href:'bible-learning.html',link:'Bible Learning Center',cert:'Completing all ten foundational Bible learning topics and their knowledge checks.'},
+ {id:'service',name:'Christian Servant',symbol:'♥',desc:'Show Christlike love with four safe, age-appropriate acts of service.',tasks:['Help with a task at home without being asked.','Encourage someone with a kind card or message.','Help a church ministry or community activity with a trusted adult.','Pray for someone and offer an appropriate act of kindness.'],href:'family-resources.html#church',link:'Church and service guide',cert:'Completing four acts of Christian service and kindness.'},
+ {id:'family',name:'Family Faith Challenge',symbol:'⌂',desc:'Spend four separate times growing in faith together with your family.',tasks:['Read and discuss a Bible story together.','Practice a Scripture memory verse together.','Spend time in family worship and prayer.','Choose one way to serve or encourage another person together.'],href:'family-resources.html',link:'Family Resource Center',cert:'Completing four family Bible learning, worship and service activities.'}
+];
+const $=id=>document.getElementById(id);
+const activityKey='vscog-faith-achievements-v1';
+const learningKey='vscog-bible-learning-completions-v1';
+const learningIds=['salvation','prayer','baptism','spirit','fruit','gifts','character','witnessing','bible','eternity'];
+const empty=()=>({kids:{},youth:{}});
+let data=empty(),level='kids',cardNodes={},certId=null;
+function safeRead(key){try{return JSON.parse(localStorage.getItem(key)||'null');}catch(e){return null;}}
+function loadActivities(){
+  const record=safeRead(activityKey);
+  if(!record||typeof record!=='object')return;
+  data=empty();
+  for(const lev of ['kids','youth'])for(const badge of badges.filter(b=>!b.automatic)){
+    const items=record[lev]?.[badge.id];
+    if(Array.isArray(items))data[lev][badge.id]=badge.tasks.map((_,i)=>items[i]===true);
+  }
+}
+function save(){try{localStorage.setItem(activityKey,JSON.stringify(data));}catch(e){}}
+function lessonProgress(){
+  const record=safeRead(learningKey);
+  const ids=record&&Array.isArray(record[level])?record[level]:[];
+  return learningIds.filter(id=>ids.includes(id)).length;
+}
+function taskState(badge){
+  if(!Array.isArray(data[level][badge.id]))data[level][badge.id]=badge.tasks.map(()=>false);
+  return data[level][badge.id];
+}
+function stats(badge){
+  const total=badge.automatic?10:badge.tasks.length;
+  const done=badge.automatic?lessonProgress():taskState(badge).filter(Boolean).length;
+  return{done,total,earned:done===total};
+}
+const make=(tag,text,className)=>{const el=document.createElement(tag);if(text!==undefined)el.textContent=text;if(className)el.className=className;return el;};
+function actionLink(badge){
+ const a=make('a',badge.link,'btn secondary');a.href=badge.href;
+ if(badge.href.startsWith('https://')){a.target='_blank';a.rel='noopener noreferrer';}
+ return a;
+}
+function updateOverall(){
+ const count=badges.filter(b=>stats(b).earned).length;
+ $('overall-summary').textContent=count+' of '+badges.length+' badges earned';
+ $('overall-progress').value=count;
+}
+function updateCard(badge){
+ const {done,total,earned}=stats(badge);const node=cardNodes[badge.id];
+ if(!node)return;
+ node.status.textContent=earned?'Badge earned!':(badge.automatic?'Automatically tracked':'Activity checklist');
+ node.status.className=earned?'earned':'';
+ node.medal.className='medal'+(earned?' earned':'');
+ node.count.textContent=done+' of '+total+' completed';
+ node.progress.max=total;node.progress.value=done;
+ node.cert.disabled=!earned;
+ if(earned)node.cert.textContent='Print certificate →';else node.cert.textContent='Certificate locked';
+}
+function renderCards(){
+ $('badge-grid').replaceChildren();cardNodes={};
+ for(const badge of badges){
+   const card=make('article',undefined,'panel badge-card');
+   const head=make('div',undefined,'badge-header');
+   const medal=make('div',badge.symbol,'medal');medal.setAttribute('aria-hidden','true');
+   const titles=make('div');const status=make('p');
+   titles.append(make('h3',badge.name),status);head.append(medal,titles);
+   const progressBox=make('div');const counter=make('div',undefined,'status-line');const count=make('span');counter.append(count);
+   const progress=make('progress');progress.setAttribute('aria-label',badge.name+' completion');progressBox.append(counter,progress);
+   const details=make('details');details.append(make('summary',badge.automatic?'How this badge is earned':'Activity checklist'));
+   if(badge.automatic){
+     details.append(make('p','Finish all ten topics and answer each topic’s three knowledge-check questions correctly. Your progress appears automatically when both pages are used on the same browser and website.','check-note'));
+   }else{
+     const list=make('div',undefined,'checklist');const state=taskState(badge);
+     badge.tasks.forEach((task,i)=>{
+       const label=make('label',undefined,'check-row');const input=make('input');input.type='checkbox';input.checked=state[i];
+       input.addEventListener('change',()=>{taskState(badge)[i]=input.checked;save();updateCard(badge);updateOverall();});
+       label.append(input,make('span',task));list.append(label);
+     });
+     details.append(list,make('p','Check an activity only after completing it. Review your progress with a parent or ministry leader.','check-note'));
+   }
+   const actions=make('div',undefined,'badge-actions');const cert=make('button',undefined,'btn gold');cert.type='button';cert.addEventListener('click',()=>openCertificate(badge));
+   actions.append(actionLink(badge),cert);
+   card.append(head,make('p',badge.desc),progressBox,details,actions);
+   $('badge-grid').append(card);cardNodes[badge.id]={medal,status,count,progress,cert};updateCard(badge);
+ }
+ updateOverall();
+}
+function openCertificate(badge){
+ if(!stats(badge).earned)return;
+ certId=badge.id;$('achievement-list').hidden=true;$('certificate-editor').hidden=false;
+ $('recipient-input').value='';$('cert-recipient').textContent='\u00a0';
+ $('cert-symbol').textContent=badge.symbol;$('cert-badge').textContent=badge.name;
+ $('cert-info').textContent=badge.cert+' '+(level==='kids'?'Children’s level.':'Youth level.');
+ $('cert-date').textContent=new Intl.DateTimeFormat('en-US',{timeZone:'America/Kentucky/Louisville',month:'long',day:'numeric',year:'numeric'}).format(new Date());
+ window.scrollTo(0,0);$('editor-title').focus();
+}
+function closeCertificate(){
+ certId=null;$('recipient-input').value='';$('cert-recipient').textContent='\u00a0';
+ $('certificate-editor').hidden=true;$('achievement-list').hidden=false;renderCards();window.scrollTo(0,0);
+ document.querySelector('input[name="level"]:checked').focus();
+}
+$('recipient-input').addEventListener('input',()=>{$('cert-recipient').textContent=$('recipient-input').value.trim()||'\u00a0';});
+$('print-cert').addEventListener('click',()=>{
+ const badge=badges.find(b=>b.id===certId);if(badge&&stats(badge).earned)window.print();
+});
+$('close-cert').addEventListener('click',closeCertificate);
+document.querySelectorAll('input[name="level"]').forEach(input=>input.addEventListener('change',()=>{level=input.value;closeCertificate();}));
+$('reset-progress').addEventListener('click',()=>{
+ if(window.confirm('Clear the activity checklists for the selected level? Bible Learning Center progress will not be changed.')){data[level]={};save();renderCards();}
+});
+function refreshProgress(){loadActivities();if(!$('achievement-list').hidden)renderCards();}
+window.addEventListener('pageshow',refreshProgress);
+window.addEventListener('storage',e=>{if(e.key===activityKey&&e.newValue===null)data=empty();if(e.key===activityKey||e.key===learningKey)refreshProgress();});
+loadActivities();renderCards();
+</script>
+</body>
+</html>
