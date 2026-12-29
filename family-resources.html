@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#112b40">
+<meta name="description" content="Practical Christian parenting guides, family devotionals and printable Scripture memory cards from Valley Station Church of God.">
+<title>Family Resource Center | Valley Station Church of God</title>
+<style>
+:root{--navy:#112b40;--deep:#0b2032;--gold:#d4af37;--gold-light:#ffe598;--cream:#f6f4ed;--ink:#173149;--muted:#536477;--line:#dce2e6;--shadow:0 12px 35px #112b4010}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}a,button{font:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #a66c00;outline-offset:4px}
+.shell{width:min(1080px,calc(100% - 36px));margin:auto}header{background:var(--deep);border-bottom:3px solid var(--gold);color:#fff}.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}.church{font-size:.98rem;font-weight:750;line-height:1.25;text-decoration:none;color:#fff}.back{color:var(--gold-light);font-size:.9rem;font-weight:650;text-decoration:none;white-space:nowrap}
+.hero{background:radial-gradient(ellipse at 88% 5%,#31556c,transparent 60%),linear-gradient(125deg,var(--navy),var(--deep));color:#fff;text-align:center;padding:42px 0 58px}.hero p{margin:12px auto 0;color:#d9e4ec;font-size:1.08rem;max-width:650px}.hero h1{font-size:clamp(2.1rem,5.2vw,3.45rem);line-height:1.12;letter-spacing:-.035em;margin:0}.hero .theme{color:var(--gold-light);font-weight:700;font-size:.85rem;letter-spacing:.065em;margin:0 0 12px}
+main{padding-bottom:48px}.panel{background:white;border:1px solid var(--line);border-radius:20px;padding:clamp(20px,3.7vw,30px);box-shadow:var(--shadow)}.welcome{margin-top:-28px;position:relative;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.welcome p{margin:0;max-width:620px}
+h2,h3,h4,p{margin-top:0}h2{font-size:clamp(1.5rem,3vw,2rem);line-height:1.25;letter-spacing:-.02em;margin-bottom:8px}h3{font-size:1.2rem;line-height:1.35;margin-bottom:8px}h4{font-size:1.04rem;margin-bottom:7px}.muted{color:var(--muted)}.small{font-size:.92rem}.section-heading{margin:34px 0 16px}.section-heading p{margin:0}
+.resource-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.resource-link{display:flex;gap:15px;text-decoration:none;color:var(--ink);align-items:center;transition:background .15s,border-color .15s}.resource-link:hover{background:#f0f5f9;border-color:#aebfcb}.resource-link h3{margin:0 0 4px}.resource-link p{margin:0;color:var(--muted);font-size:.93rem}.resource-link .arrow{margin-left:auto;font-size:1.5rem;color:#775b0d;font-weight:750}.iconbox{width:44px;height:44px;flex:0 0 44px;border-radius:13px;background:#e8eff4;color:#224866;display:grid;place-items:center;font-size:1.25rem;font-weight:800}.resource-link:nth-child(3n+2) .iconbox{background:#f6eccf;color:#715510}.resource-link:nth-child(3n+3) .iconbox{background:#e5f1e9;color:#205d42}
+.btn{border:1px solid transparent;min-height:45px;border-radius:9px;padding:10px 17px;background:var(--navy);color:white;font-weight:750;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:7px}.btn:hover{background:#234b66}.btn.secondary{background:#fff;color:var(--navy);border-color:#bbc8d0}.btn.secondary:hover{background:#edf2f5}.btn.gold{background:var(--gold);color:var(--deep)}.btn.gold:hover{background:#e0bc4b}
+#guides{scroll-margin-top:15px}.guide{margin-bottom:14px;scroll-margin-top:16px;padding:0;overflow:hidden}.guide summary{cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px 24px;list-style:none}.guide summary::-webkit-details-marker{display:none}.guide summary::after{content:'+';flex:none;font-size:1.5rem;color:#775b0d;font-weight:700}.guide[open] summary::after{content:'−'}.guide[open] summary{border-bottom:1px solid var(--line);background:#f7f9fa}.guide summary h3{margin:0 0 3px}.guide summary p{font-size:.9rem;color:var(--muted);margin:0}
+.guide-body{padding:clamp(18px,3vw,28px)}.guide-body>p{margin-bottom:16px}.guide-body ul,.guide-body ol{padding-left:22px;margin:10px 0 20px}.guide-body li+li{margin-top:8px}.guide-body .read{color:#365571;font-weight:650;font-size:.95rem}.guide-body .highlight{background:#edf2f6;border-radius:12px;padding:14px 17px;margin:16px 0}.guide-body .highlight strong{display:block;margin-bottom:4px}.guide-body .highlight p{margin:0}.guide-body .actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:20px}.guide-body .actions .back-top{color:#536477;font-weight:650}.reading-plan{border-collapse:collapse;width:100%;text-align:left;margin:12px 0 22px;font-size:.93rem}.reading-plan th,.reading-plan td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}.reading-plan th{background:#edf2f6;color:var(--ink)}
+.memory-section{scroll-margin-top:16px}.memory-set{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}.memory-card{border:1.5px solid #c6b06b;background:#fffdf7;color:var(--navy);border-radius:12px;padding:18px;min-height:166px;display:flex;flex-direction:column;justify-content:space-between;gap:10px}.memory-card .theme-name{font-size:.82rem;text-transform:uppercase;color:#775b0d;font-weight:800;letter-spacing:.05em}.memory-card blockquote{font-size:1.05rem;font-weight:700;line-height:1.45;margin:0}.memory-card .ref{font-size:.86rem;font-weight:700;margin:0}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.tools .btn{flex:1 1 180px}.household-note{text-align:center;color:var(--muted);font-size:.88rem;margin:20px 0 0}
+footer{text-align:center;background:var(--deep);color:#d5e0e7;padding:26px 0;border-top:3px solid var(--gold)}footer strong{color:white}footer p{margin:5px 0;font-size:.9rem}footer a{color:var(--gold-light)}
+@media(max-width:650px){.shell{width:calc(100% - 26px)}.header-inner{gap:10px}.church{font-size:.85rem;max-width:180px}.back{font-size:.82rem}.hero{padding:35px 0 48px}.welcome{margin-top:-20px;gap:12px}.resource-grid{grid-template-columns:1fr}.guide summary{padding:17px}.memory-set{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.memory-card{padding:13px;min-height:155px}.memory-card blockquote{font-size:.98rem}.section-heading{margin-top:25px}.reading-plan th,.reading-plan td{padding:7px 5px}.resource-link{padding:17px}.welcome .btn{width:100%}}
+@media(max-width:360px){.memory-set{grid-template-columns:1fr}}
+@media print{
+ @page{margin:.58in}
+ body{background:#fff;color:#000;font-size:11pt}header,footer,.hero,.welcome,#resource-menu,.section-heading,.actions,.household-note,.tools,.no-print{display:none!important}.shell,main{width:100%;max-width:none;padding:0;margin:0}
+ .panel{box-shadow:none;border:0;padding:0}.guide{border:0;margin:0;overflow:visible}.guide summary{padding:0 0 12px;background:white!important;border:0!important}.guide summary::after{display:none}.guide summary h3{font-size:19pt;color:#000}.guide summary p{color:#333}.guide-body{padding:0}.guide-body .highlight{background:#fff;border:1px solid #bbb;margin:10px 0}.guide-body li+li{margin-top:5px}.guide-body p,.guide-body ul,.guide-body ol{margin-bottom:11px}.guide-body .read{color:#333}.guide-body h4{break-after:avoid}.reading-plan{font-size:10.5pt}.reading-plan td,.reading-plan th{padding:6px 7px}
+ body.print-guide .guide:not(.print-target),body.print-guide #memory-cards{display:none!important}
+ body.print-memory #guides{display:none!important}
+ #memory-cards .memory-set{grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin:0}
+ .memory-card{border:1px dashed #555;min-height:1.68in;border-radius:0;padding:.15in;break-inside:avoid;background:white;color:#000;gap:6px}.memory-card .theme-name{color:#444;font-size:9pt}.memory-card blockquote{font-size:13pt;color:#000}.memory-card .ref{color:#333;font-size:10pt}
+ #memory-cards .memory-set+.memory-set{break-before:page}.print-heading{display:block!important;font-size:18pt;margin:0 0 9px}.print-note{display:block!important;font-size:10pt;margin:0 0 12px}
+}
+.print-heading,.print-note{display:none}
+</style>
+</head>
+<body>
+<header><div class="shell header-inner"><a href="index.html" class="church">Valley Station Church of God</a><a href="ministry-hub.html" class="back">← Ministry Hub</a></div></header>
+<div class="hero"><div class="shell"><p class="theme">YOUTH &amp; CHILDREN'S MINISTRY</p><h1>Family Resource Center</h1><p>Practical tools for parents, grandparents and caregivers to nurture faith at home.</p></div></div>
+<main class="shell">
+<section class="panel welcome"><div><h2>Faith begins at home</h2><p>Choose a guide to read together, discuss or print. Small, consistent moments of faith can make a lasting difference.</p></div><a class="btn gold" href="ministry-hub.html#families">This week's family activity →</a></section>
+
+<section id="resource-menu" aria-labelledby="resource-title">
+<div class="section-heading"><h2 id="resource-title">Family faith guides &amp; resources</h2></div>
+<nav class="resource-grid" aria-label="Family resources">
+<a class="panel resource-link" href="#devotions" data-open-guide="devotions"><span class="iconbox" aria-hidden="true">✦</span><div><h3>Family Devotionals</h3><p>A simple seven-day plan and a reusable routine.</p></div><span class="arrow" aria-hidden="true">›</span></a>
+<a class="panel resource-link" href="#salvation" data-open-guide="salvation"><span class="iconbox" aria-hidden="true">♥</span><div><h3>Leading Your Child to Christ</h3><p>Explain salvation in an age-appropriate way.</p></div><span class="arrow" aria-hidden="true">›</span></a>
+<a class="panel resource-link" href="#prayer" data-open-guide="prayer"><span class="iconbox" aria-hidden="true">✚</span><div><h3>Teaching Children to Pray</h3><p>Make conversations with God part of daily life.</p></div><span class="arrow" aria-hidden="true">›</span></a>
+<a class="panel resource-link" href="#technology" data-open-guide="technology"><span class="iconbox" aria-hidden="true">▣</span><div><h3>Technology &amp; Christian Parenting</h3><p>Build healthy habits and wise online choices.</p></div><span class="arrow" aria-hidden="true">›</span></a>
+<a class="panel resource-link" href="#pressure" data-open-guide="pressure"><span class="iconbox" aria-hidden="true">✓</span><div><h3>Navigating Peer Pressure</h3><p>Practice confident, kind and faithful responses.</p></div><span class="arrow" aria-hidden="true">›</span></a>
+<a class="panel resource-link" href="#worship" data-open-guide="worship"><span class="iconbox" aria-hidden="true">♪</span><div><h3>Establishing Family Worship</h3><p>Worship, Scripture and prayer at home.</p></div><span class="arrow" aria-hidden="true">›</span></a>
+<a class="panel resource-link" href="#church" data-open-guide="church"><span class="iconbox" aria-hidden="true">⌂</span><div><h3>The Importance of Church</h3><p>Help children grow through fellowship and service.</p></div><span class="arrow" aria-hidden="true">›</span></a>
+<a class="panel resource-link" href="#memory-cards"><span class="iconbox" aria-hidden="true">Aa</span><div><h3>Scripture Memory Cards</h3><p>Twelve printable verses for the whole family.</p></div><span class="arrow" aria-hidden="true">›</span></a>
+</nav>
+</section>
+
+<section id="guides" aria-labelledby="guides-title">
+<div class="section-heading"><h2 id="guides-title">Read and print a guide</h2><p class="muted">Open any topic to explore the resource.</p></div>
+
+<details class="panel guide" id="devotions">
+<summary><div><h3>Family Devotionals</h3><p>Deuteronomy 6:4-9 · Psalm 119:105</p></div></summary>
+<div class="guide-body">
+<p>Family devotionals do not have to be long or complicated. A few consistent minutes of reading, listening and prayer can build a habit of turning to God together.</p>
+<h4>A simple daily routine</h4>
+<ol><li><strong>Read:</strong> Choose a short Bible passage and read it aloud.</li><li><strong>Ask:</strong> What does this teach us about God? How can we live it today?</li><li><strong>Practice:</strong> Choose one way to apply the lesson.</li><li><strong>Pray:</strong> Let each family member share one thank-you or prayer request.</li></ol>
+<h4>Try this seven-day plan</h4>
+<table class="reading-plan"><thead><tr><th>Day</th><th>Read</th><th>Discuss or do</th></tr></thead><tbody>
+<tr><td>Sunday</td><td>Psalm 100</td><td>Name three things God has given us. Thank Him.</td></tr>
+<tr><td>Monday</td><td>John 3:16</td><td>What does God's love mean to our family?</td></tr>
+<tr><td>Tuesday</td><td>Proverbs 3:5-6</td><td>What choice do we need God's help with?</td></tr>
+<tr><td>Wednesday</td><td>Matthew 5:14-16</td><td>Do one act of kindness without being asked.</td></tr>
+<tr><td>Thursday</td><td>Philippians 4:6-7</td><td>Share one concern and pray for each other.</td></tr>
+<tr><td>Friday</td><td>Colossians 3:12-14</td><td>Practice forgiving and encouraging others.</td></tr>
+<tr><td>Saturday</td><td>Hebrews 10:24-25</td><td>Prepare for church and pray for your church family.</td></tr>
+</tbody></table>
+<div class="highlight"><strong>Family prayer</strong><p>Lord, help our family love Your Word, listen to You and put our faith into practice each day. In Jesus' name, amen.</p></div>
+<div class="actions"><button type="button" class="btn" data-print="devotions">Print this guide</button><a class="btn secondary" href="ministry-hub.html#families">Weekly family activity</a></div>
+</div></details>
+
+<details class="panel guide" id="salvation">
+<summary><div><h3>Leading Your Child to Christ</h3><p>John 3:16 · Romans 3:23 · Romans 10:9-13</p></div></summary>
+<div class="guide-body">
+<p>Salvation is a gift from God through faith in Jesus Christ. Help your child understand the gospel with patience, simple language and lots of room for questions. Let faith be a sincere response to God's love rather than a decision made under pressure.</p>
+<h4>Four truths to explain</h4>
+<ol><li><strong>God loves you.</strong> You are precious to Him. (John 3:16)</li><li><strong>We have all sinned.</strong> We have done things that do not please God. (Romans 3:23)</li><li><strong>Jesus made a way.</strong> Jesus died for our sins and rose again so we can be forgiven and receive new life. (Romans 5:8; 1 Corinthians 15:3-4)</li><li><strong>We respond through faith.</strong> Trust in Jesus, turn away from sin, ask Him to forgive you and follow Him as Lord. (Romans 10:9-13; Acts 3:19)</li></ol>
+<h4>Ask and listen</h4>
+<ul><li>Who is Jesus, and why did He come?</li><li>What does it mean to be forgiven?</li><li>What questions do you have about following Jesus?</li></ul>
+<p>If your child wants to pray, invite them to speak to Jesus in their own words. A prayer is not a formula that earns salvation. Encourage an honest response of repentance and faith, and involve your pastor or trusted ministry leader.</p>
+<div class="highlight"><strong>A simple prayer of faith</strong><p>Lord Jesus, thank You for loving me and dying for my sins. I believe You rose again. Please forgive me, help me turn from sin, and teach me to follow You. Amen.</p></div>
+<p><strong>Next steps:</strong> Read the Bible, pray together, encourage church participation and talk with a pastor about baptism and growing as a disciple.</p>
+<div class="actions"><button type="button" class="btn" data-print="salvation">Print this guide</button><a class="btn secondary" href="bible-learning.html">Bible Learning Center</a></div>
+</div></details>
+
+<details class="panel guide" id="prayer">
+<summary><div><h3>Teaching Children to Pray</h3><p>Matthew 6:9-13 · Philippians 4:6-7</p></div></summary>
+<div class="guide-body">
+<p>Show children that prayer is a conversation with their heavenly Father. God welcomes honest, simple prayers. Begin with words they understand rather than expecting long or perfectly spoken prayers.</p>
+<h4>Use the P.R.A.Y. pattern</h4>
+<ul><li><strong>Praise:</strong> Tell God something wonderful about Him.</li><li><strong>Repent:</strong> Ask God to forgive wrong choices and help you change.</li><li><strong>Ask:</strong> Share your needs and pray for other people.</li><li><strong>Yield:</strong> Trust God's wisdom and ask Him to help you follow His will.</li></ul>
+<h4>Build prayer into everyday moments</h4>
+<ul><li>At breakfast, ask God to guide the day.</li><li>Before school, pray for classmates, teachers and courage to make good choices.</li><li>At dinner, thank God for His provision and care.</li><li>Before bed, share a blessing and a concern.</li></ul>
+<p>Teach children that God hears prayer even when the answer is different from what we expected. Let them share feelings and questions without embarrassment.</p>
+<div class="highlight"><strong>Family practice</strong><p>Choose one person or situation to pray for this week. At the end of the week, talk about what you learned while praying.</p></div>
+<div class="actions"><button type="button" class="btn" data-print="prayer">Print this guide</button></div>
+</div></details>
+
+<details class="panel guide" id="technology">
+<summary><div><h3>Technology &amp; Christian Parenting</h3><p>Philippians 4:8 · Ephesians 4:29 · Proverbs 4:23</p></div></summary>
+<div class="guide-body">
+<p>Technology can help children learn, connect and grow in faith. The goal is not simply to limit devices, but to teach wisdom, self-control, kindness and responsible choices.</p>
+<h4>Create a family technology agreement</h4>
+<ol><li><strong>Choose appropriate content together.</strong> Use age-appropriate settings, parental controls and supervised access, especially for younger children.</li><li><strong>Agree on predictable times.</strong> Protect family meals, worship, schoolwork, bedtime and face-to-face relationships.</li><li><strong>Keep personal information private.</strong> Children should not share passwords, school details, addresses, location or private photographs with unknown people online.</li><li><strong>Practice Christlike communication.</strong> Ask whether a post, message or comment is truthful, kind and respectful.</li><li><strong>Make it safe to speak up.</strong> If a child encounters upsetting content, bullying, unsafe requests or a person who asks for secrecy, stop the interaction and tell a trusted adult. Respond calmly and seek appropriate help.</li></ol>
+<h4>Five questions before using a device</h4>
+<ul><li>Does this help me learn, connect or enjoy something healthy?</li><li>Is this content appropriate for me?</li><li>Am I treating people with respect?</li><li>Have I finished my important responsibilities?</li><li>Would I feel comfortable showing this to a trusted adult?</li></ul>
+<div class="highlight"><strong>Family faith and technology challenge</strong><p>Spend one supervised session playing Bible games or completing a lesson together. Talk about what you learned from Scripture.</p></div>
+<div class="actions"><button type="button" class="btn" data-print="technology">Print this guide</button><a class="btn secondary" href="bible-games.html">Play Bible games</a><a class="btn secondary" href="bible-learning.html">Bible lessons</a></div>
+</div></details>
+
+<details class="panel guide" id="pressure">
+<summary><div><h3>Helping Children Navigate Peer Pressure</h3><p>Romans 12:2 · Daniel 1:8 · Proverbs 13:20</p></div></summary>
+<div class="guide-body">
+<p>Children and teenagers want to belong. Teach them that following Jesus sometimes means making a different choice while still treating others with respect.</p>
+<h4>Teach the P.A.U.S.E. response</h4>
+<ul><li><strong>Pause:</strong> Take a moment before reacting.</li><li><strong>Ask:</strong> Is this wise, safe and consistent with God's Word?</li><li><strong>Understand:</strong> Think about how the choice could affect you and others.</li><li><strong>Speak:</strong> Respectfully say what you believe. It is okay to say no.</li><li><strong>Exit:</strong> Leave an unsafe situation and contact a trusted adult.</li></ul>
+<h4>Practice responses with your child</h4>
+<ul><li>“No, thank you. I don't want to do that.”</li><li>“That's not a choice I'm comfortable with.”</li><li>“Let's do something else.”</li><li>“I need to talk to my parent or another trusted adult.”</li></ul>
+<p>Listen without shaming your child when they tell you about mistakes or difficult friendships. Never require a child to confront a threatening person alone.</p>
+<div class="highlight"><strong>Family discussion</strong><p>What qualities make a good friend? Who are trusted adults you can turn to? Practice asking for help before a difficult situation happens.</p></div>
+<div class="actions"><button type="button" class="btn" data-print="pressure">Print this guide</button></div>
+</div></details>
+
+<details class="panel guide" id="worship">
+<summary><div><h3>Establishing Family Worship</h3><p>Psalm 100 · Colossians 3:16-17</p></div></summary>
+<div class="guide-body">
+<p>Worship is more than singing at church. It is a heart of love, gratitude and devotion to God. Children learn to worship by participating and seeing adults practice their faith sincerely.</p>
+<h4>Create a weekly 15-minute family worship time</h4>
+<ol><li><strong>Welcome (2 minutes):</strong> Share one blessing from the week.</li><li><strong>Worship (4 minutes):</strong> Sing a familiar worship song together or read a Psalm aloud.</li><li><strong>Scripture (4 minutes):</strong> Read a short passage and ask what it teaches about God.</li><li><strong>Prayer (3 minutes):</strong> Take turns offering thanks and praying for needs.</li><li><strong>Action (2 minutes):</strong> Agree on one practical way to serve or show love.</li></ol>
+<h4>Encourage participation</h4>
+<ul><li>Allow children to choose a Bible story or help lead a prayer.</li><li>Invite teenagers to read Scripture or share a testimony.</li><li>Keep the atmosphere welcoming. If a day is difficult, shorten the time rather than turning worship into a punishment.</li></ul>
+<div class="highlight"><strong>Family prayer</strong><p>Father, may our home be a place of worship, peace and love. Help us honor You in our words, choices and relationships. Amen.</p></div>
+<div class="actions"><button type="button" class="btn" data-print="worship">Print this guide</button></div>
+</div></details>
+
+<details class="panel guide" id="church">
+<summary><div><h3>The Importance of Church Attendance</h3><p>Hebrews 10:24-25 · Acts 2:42 · 1 Corinthians 12:12-27</p></div></summary>
+<div class="guide-body">
+<p>Church is not just a building to visit on Sundays. It is a community of believers who worship, learn Scripture, encourage one another, pray together and serve. Children develop relationships and have opportunities to see faith lived out across generations.</p>
+<h4>Help children understand why we gather</h4>
+<ul><li><strong>Worship:</strong> We honor God together.</li><li><strong>Learning:</strong> We grow in understanding the Bible.</li><li><strong>Fellowship:</strong> We encourage and care for one another.</li><li><strong>Service:</strong> Every generation has meaningful ways to help.</li></ul>
+<h4>Make participation a family habit</h4>
+<ol><li>Prepare for church the night before and make time for rest.</li><li>Talk positively about worship, Sunday school and youth or children's ministry.</li><li>After church, ask each child what they learned or enjoyed.</li><li>Invite appropriate participation, such as greeting, helping a ministry leader or joining a supervised service project.</li></ol>
+<p>When illness, disability, transportation or other barriers make attendance difficult, stay connected through the church's available ministries and ask for support. Online resources can complement, rather than replace when possible, Christian fellowship.</p>
+<div class="highlight"><strong>Family question</strong><p>How has someone in our church encouraged us? How could our family encourage a church member this week?</p></div>
+<div class="actions"><button type="button" class="btn" data-print="church">Print this guide</button><a class="btn secondary" href="index.html">Church website</a></div>
+</div></details>
+</section>
+
+<section id="memory-cards" class="memory-section panel" aria-labelledby="memory-title">
+<h2 id="memory-title">Printable Scripture Memory Cards</h2>
+<p class="print-note">Valley Station Church of God · Building a Faith That Lasts a Lifetime · KJV verses and excerpts</p>
+<p class="muted no-print">Choose one card each week. Read it aloud, cover the words, recite it from memory, then discuss what it means. Print all twelve cards and cut along their borders. Verses and excerpts are from the King James Version.</p>
+<div class="actions no-print" style="margin-bottom:18px"><button type="button" class="btn gold" data-print="memory-cards">Print Scripture memory cards</button></div>
+<div class="memory-set">
+<article class="memory-card"><div class="theme-name">God's love</div><blockquote>“God is love.”</blockquote><p class="ref">1 John 4:8</p></article>
+<article class="memory-card"><div class="theme-name">Trust</div><blockquote>“Trust in the LORD with all thine heart; and lean not unto thine own understanding.”</blockquote><p class="ref">Proverbs 3:5</p></article>
+<article class="memory-card"><div class="theme-name">Courage</div><blockquote>“What time I am afraid, I will trust in thee.”</blockquote><p class="ref">Psalm 56:3</p></article>
+<article class="memory-card"><div class="theme-name">Prayer</div><blockquote>“Pray without ceasing.”</blockquote><p class="ref">1 Thessalonians 5:17</p></article>
+<article class="memory-card"><div class="theme-name">God's Word</div><blockquote>“Thy word is a lamp unto my feet, and a light unto my path.”</blockquote><p class="ref">Psalm 119:105</p></article>
+<article class="memory-card"><div class="theme-name">Kindness</div><blockquote>“Be ye kind one to another, tenderhearted, forgiving one another”</blockquote><p class="ref">Ephesians 4:32 (excerpt)</p></article>
+</div>
+<div class="memory-set">
+<article class="memory-card"><div class="theme-name">Thankfulness</div><blockquote>“In every thing give thanks”</blockquote><p class="ref">1 Thessalonians 5:18 (excerpt)</p></article>
+<article class="memory-card"><div class="theme-name">Wisdom</div><blockquote>“If any of you lack wisdom, let him ask of God”</blockquote><p class="ref">James 1:5 (excerpt)</p></article>
+<article class="memory-card"><div class="theme-name">Faithfulness</div><blockquote>“Be ye doers of the word, and not hearers only”</blockquote><p class="ref">James 1:22 (excerpt)</p></article>
+<article class="memory-card"><div class="theme-name">Friendship</div><blockquote>“A friend loveth at all times”</blockquote><p class="ref">Proverbs 17:17 (excerpt)</p></article>
+<article class="memory-card"><div class="theme-name">Peace</div><blockquote>“Peace I leave with you, my peace I give unto you”</blockquote><p class="ref">John 14:27 (excerpt)</p></article>
+<article class="memory-card"><div class="theme-name">Hope</div><blockquote>“He is not here, but is risen”</blockquote><p class="ref">Luke 24:6 (excerpt)</p></article>
+</div>
+</section>
+<section class="section-heading no-print"><h2>Keep growing together</h2><p class="muted">Use the other ministry resources throughout the week.</p><div class="tools"><a class="btn secondary" href="ministry-hub.html">Ministry Hub</a><a class="btn secondary" href="bible-learning.html">Bible Learning Center</a><a class="btn secondary" href="bible-games.html">Bible Game Center</a></div></section>
+<p class="household-note">These resources are designed for families and trusted ministry leaders to use together. No account or personal information is required.</p>
+</main>
+<footer><div class="shell"><strong>Building a Faith That Lasts a Lifetime</strong><p>Proverbs 22:6 · Separate Ministries. Shared Vision. United Purpose.</p><p><a href="ministry-hub.html">Return to the Ministry Hub</a></p></div></footer>
+<script>
+'use strict';
+document.querySelectorAll('[data-open-guide]').forEach(link=>{
+  link.addEventListener('click',()=>{
+    const guide=document.getElementById(link.dataset.openGuide);
+    if(guide)guide.open=true;
+  });
+});
+function openHash(){
+  const id=window.location.hash.slice(1);
+  const guide=document.getElementById(id);
+  if(guide&&guide.tagName==='DETAILS'){guide.open=true;guide.scrollIntoView({block:'start'});}
+}
+window.addEventListener('hashchange',openHash);
+if(window.location.hash)openHash();
+function clearPrint(){
+  document.body.classList.remove('print-guide','print-memory');
+  document.querySelectorAll('.print-target').forEach(el=>el.classList.remove('print-target'));
+}
+function printResource(id){
+  const target=document.getElementById(id);
+  if(!target)return;
+  clearPrint();
+  if(id==='memory-cards')document.body.classList.add('print-memory');
+  else{target.open=true;target.classList.add('print-target');document.body.classList.add('print-guide');}
+  window.print();
+}
+document.querySelectorAll('[data-print]').forEach(btn=>btn.addEventListener('click',()=>printResource(btn.dataset.print)));
+window.addEventListener('afterprint',clearPrint);
+</script>
+</body>
+</html>
