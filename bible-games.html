@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#112b40">
+<meta name="description" content="Play Bible trivia, true or false, Scripture memory and Bible character games for children and youth.">
+<title>Bible Game Center | Valley Station Church of God</title>
+<style>
+:root{--navy:#112b40;--deep:#0b2032;--gold:#d4af37;--gold-light:#ffe598;--cream:#f6f4ed;--ink:#173149;--muted:#536477;--line:#dce2e6;--shadow:0 12px 35px #112b4010;--green:#195d3d;--green-bg:#e9f5ec;--red:#8d2929;--red-bg:#fff0ed}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55}
+[hidden]{display:none!important}a,button,input{font:inherit}button{cursor:pointer}button:disabled{cursor:default}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #a66c00;outline-offset:4px}
+.shell{width:min(1040px,calc(100% - 36px));margin:auto}
+header{background:var(--deep);border-bottom:3px solid var(--gold);color:white}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:15px 0}
+.church{font-size:.98rem;font-weight:750;line-height:1.25;text-decoration:none;color:white}.back{color:var(--gold-light);font-size:.9rem;font-weight:650;text-decoration:none;white-space:nowrap}
+.hero{background:radial-gradient(ellipse at 88% 5%,#31556c,transparent 60%),linear-gradient(125deg,var(--navy),var(--deep));color:white;text-align:center;padding:45px 0 57px}
+.hero p{margin:12px auto 0;color:#d9e4ec;font-size:1.05rem;max-width:600px}
+.hero h1{font-size:clamp(2.2rem,5.5vw,3.55rem);line-height:1.1;letter-spacing:-.035em;margin:0}
+.hero .theme{color:var(--gold-light);font-weight:700;font-size:.86rem;letter-spacing:.065em;margin:0 0 12px}
+main{padding:0 0 46px}
+.card{border:1px solid var(--line);background:#fff;border-radius:20px;padding:clamp(20px,4vw,32px);box-shadow:var(--shadow)}
+.level-box{margin-top:-27px;position:relative;display:flex;align-items:center;gap:20px;justify-content:space-between;flex-wrap:wrap}
+h2,h3,p{margin-top:0}
+h2{font-size:clamp(1.4rem,3vw,1.9rem);line-height:1.23;letter-spacing:-.02em;margin-bottom:6px}
+h3{font-size:1.28rem;line-height:1.3;margin-bottom:8px}
+.muted{color:var(--muted)}
+.level-box p{margin:0;font-size:.91rem}
+.levels{display:flex;gap:10px;flex-wrap:wrap}
+.levels label{position:relative;cursor:pointer;display:block}
+.levels input{position:absolute;opacity:0;width:1px;height:1px;left:5px}
+.levels span{display:block;padding:10px 18px;border:1px solid #bcc8d1;border-radius:10px;font-weight:700;background:#fff;color:var(--ink)}
+.levels input:checked+span{background:var(--navy);color:#fff;border-color:var(--navy)}
+.levels input:focus-visible+span{outline:3px solid #a66c00;outline-offset:4px}
+.section-title{margin:36px 0 15px}
+.games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.game{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.game h3{margin:11px 0 5px}.game p{color:var(--muted);margin:0 0 15px}
+.game button{margin-top:auto}
+.iconbox{display:grid;place-items:center;width:54px;height:54px;border-radius:15px;font-size:1.5rem;font-weight:900;background:#e8eff4;color:#224866}
+.game:nth-child(2) .iconbox{background:#e4f1e9;color:#18563c}
+.game:nth-child(3) .iconbox{background:#f7edce;color:#6a510b}
+.game:nth-child(4) .iconbox{background:#efe8f9;color:#69448c}
+.btn{border:1px solid transparent;min-height:46px;border-radius:9px;padding:10px 18px;background:var(--navy);color:white;font-weight:750;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.btn:hover{background:#234b66}
+.btn.secondary{background:white;color:var(--navy);border-color:#bbc8d0}.btn.secondary:hover{background:#edf2f5}
+.btn.gold{background:var(--gold);color:var(--deep)}.btn.gold:hover{background:#e2be4e}
+.privacy{font-size:.87rem;color:var(--muted);text-align:center;margin:24px 0 0}
+#play,#results{max-width:780px;margin:26px auto 0}
+.play-top{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;margin-bottom:16px}
+.level-name{font-size:.9rem;font-weight:700;color:#526477}
+.stats{display:flex;justify-content:space-between;gap:12px;font-size:.94rem;font-weight:750;margin:18px 0 8px}
+progress{width:100%;height:12px;border-radius:6px;appearance:none;display:block;background:#e5e9ec;border:none;overflow:hidden}
+progress::-webkit-progress-bar{background:#e5e9ec;border-radius:6px}
+progress::-webkit-progress-value{background:#bb9024;border-radius:6px}
+progress::-moz-progress-bar{background:#bb9024;border-radius:6px}
+.question{font-size:clamp(1.34rem,3vw,1.85rem);font-weight:750;margin:23px 0;line-height:1.35;letter-spacing:-.012em}
+#answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.answer{border:2px solid #d9e2e8;color:var(--ink);font-weight:650;border-radius:12px;background:#f9fbfc;padding:15px;min-height:72px;text-align:left;display:flex;align-items:center;gap:10px;overflow-wrap:anywhere}
+.answer:hover:not(:disabled){background:#e9f0f5;border-color:#839cab}
+.answer .letter{display:grid;place-items:center;border-radius:9px;flex:none;width:34px;height:34px;background:#e5ebf0;color:#36536c;font-weight:800}
+.answer.correct{color:var(--green);border-color:#39865d;background:var(--green-bg)}
+.answer.correct .letter{background:#cbe9d4;color:var(--green)}
+.answer.wrong{color:var(--red);border-color:#b74c4c;background:var(--red-bg)}
+.answer.wrong .letter{background:#f5d7d0;color:var(--red)}
+#feedback{padding:16px 18px;border-radius:12px;margin:16px 0;background:#edf2f5}
+#feedback.good{background:var(--green-bg);color:var(--green)}
+#feedback.tryagain{background:#fff4db;color:#5b460f}
+#feedback strong{display:block;font-size:1.07rem;margin-bottom:5px}
+#feedback p{margin:3px 0}
+#feedback .ref{font-size:.9rem;font-weight:700}
+.next-row{display:flex;justify-content:flex-end;margin-top:16px}
+#next{min-width:155px}
+.result-top{text-align:center}
+.result-top h2{margin-bottom:14px}.score-big{font-size:clamp(3.3rem,9vw,5rem);font-weight:850;color:var(--navy);letter-spacing:-.06em;line-height:1.15}
+.score-label{color:#526477;font-weight:650;margin-bottom:18px}
+.result-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:22px 0}
+.review{border-top:1px solid var(--line);padding-top:18px}
+.review-item{padding:12px 0;border-bottom:1px solid #e7eaee}
+.review-item:last-child{border:0}
+.review-item p{margin:4px 0;font-size:.93rem}
+.review-item strong{color:var(--navy)}
+.review-item .correct-text{color:var(--green);font-weight:700}
+.review-item .incorrect-text{color:var(--red);font-weight:700}
+footer{text-align:center;background:var(--deep);color:#d5e0e7;padding:26px 0;border-top:3px solid var(--gold)}
+footer strong{color:white}footer p{margin:5px 0;font-size:.9rem}
+footer a{color:var(--gold-light)}
+@media(max-width:650px){.shell{width:calc(100% - 26px)}.header-inner{gap:10px}.church{font-size:.85rem;max-width:175px}.back{font-size:.82rem}.hero{padding:35px 0 49px}.level-box{margin-top:-20px;gap:12px}.levels{width:100%}.levels label{flex:1;text-align:center}.levels span{padding:11px 8px}.games,#answers{grid-template-columns:1fr}.game{gap:2px}.game .btn{width:100%}.answer{min-height:60px;padding:11px}.section-title{margin-top:26px}.play-top .btn{padding:8px 11px;font-size:.87rem}.question{margin:20px 0}.next-row .btn{width:100%}}
+</style>
+</head>
+<body>
+<header><div class="shell header-inner"><a class="church" href="index.html">Valley Station Church of God</a><a class="back" href="ministry-hub.html">← Ministry Hub</a></div></header>
+<div class="hero"><div class="shell"><p class="theme">YOUTH &amp; CHILDREN'S MINISTRY</p><h1>Bible Game Center</h1><p>Discover God's Word, challenge yourself and grow your faith.</p></div></div>
+<main class="shell">
+<section id="menu" aria-label="Choose a game">
+<div class="card level-box">
+  <div><h2>Choose your level</h2><p class="muted">Eight questions in each round. Play at your own pace.</p></div>
+  <div class="levels" role="group" aria-label="Difficulty level">
+    <label><input type="radio" name="level" value="kids" checked><span>Children</span></label>
+    <label><input type="radio" name="level" value="youth"><span>Youth</span></label>
+  </div>
+</div>
+<h2 class="section-title">Choose your game</h2>
+<div class="games">
+ <article class="card game"><span class="iconbox" aria-hidden="true">?</span><h3>Bible Trivia Challenge</h3><p>Test what you know about Bible stories, people and events.</p><button type="button" class="btn" data-mode="trivia">Play Bible Trivia →</button></article>
+ <article class="card game"><span class="iconbox" aria-hidden="true">✓</span><h3>True or False</h3><p>Decide whether each Bible statement is true or false.</p><button type="button" class="btn" data-mode="true">Play True or False →</button></article>
+ <article class="card game"><span class="iconbox" aria-hidden="true">Aa</span><h3>Scripture Memory</h3><p>Choose the missing word in each King James Version verse.</p><button type="button" class="btn" data-mode="memory">Play Memory Game →</button></article>
+ <article class="card game"><span class="iconbox" aria-hidden="true">★</span><h3>Who's Who in the Bible?</h3><p>Read a clue and identify the Bible character.</p><button type="button" class="btn" data-mode="people">Play Who's Who →</button></article>
+</div>
+<p class="privacy">80 questions to explore. No accounts, names, personal information or time limits.</p>
+</section>
+<section id="play" class="card" hidden aria-labelledby="game-title">
+  <div class="play-top"><div><h2 id="game-title" tabindex="-1"></h2><div id="level-name" class="level-name"></div></div><button type="button" id="exit" class="btn secondary">← Choose another game</button></div>
+  <div class="stats"><span id="counter"></span><span id="score"></span></div>
+  <progress id="progress" max="8" value="0" aria-label="Questions completed"></progress>
+  <h3 id="question" class="question" tabindex="-1"></h3>
+  <p id="memory-ref" class="muted" hidden></p>
+  <div id="answers" role="group" aria-label="Answer choices"></div>
+  <div id="feedback" role="status" aria-live="polite" hidden><strong id="feedback-title"></strong><p id="feedback-detail"></p><p id="feedback-ref" class="ref"></p></div>
+  <div class="next-row"><button type="button" id="next" class="btn gold" hidden>Next question →</button></div>
+</section>
+<section id="results" class="card" hidden aria-labelledby="result-title">
+  <div class="result-top"><h2 id="result-title" tabindex="-1">Round complete!</h2><div id="final-score" class="score-big"></div><p class="score-label">Questions answered correctly</p><p id="encouragement"></p></div>
+  <div class="result-actions"><button class="btn gold" type="button" id="replay">Play again</button><button class="btn secondary" type="button" id="other">Choose another game</button><a class="btn secondary" href="ministry-hub.html">Ministry Hub</a></div>
+  <details class="review"><summary><strong>Review your answers and Scripture references</strong></summary><div id="review-list"></div></details>
+</section>
+<noscript><p class="card">Please enable JavaScript in your browser to play the games.</p></noscript>
+</main>
+<footer><div class="shell"><strong>Building a Faith That Lasts a Lifetime</strong><p>Proverbs 22:6 · Separate Ministries. Shared Vision. United Purpose.</p><p><a href="ministry-hub.html">Return to the Youth &amp; Children's Ministry Hub</a></p></div></footer>
+<script>
+'use strict';
+// QUESTION BANK: Every mode has ten questions for each difficulty.
+const bank = {"trivia": {"kids": [{"q": "Who built the ark?", "a": "Noah", "options": ["Noah", "Moses", "David", "Peter"], "ref": "Genesis 6:13-22", "exp": ""}, {"q": "Where was Jesus born?", "a": "Bethlehem", "options": ["Bethlehem", "Nazareth", "Jericho", "Rome"], "ref": "Matthew 2:1", "exp": ""}, {"q": "What did God create on the first day?", "a": "Light", "options": ["Light", "Animals", "People", "Trees"], "ref": "Genesis 1:3-5", "exp": ""}, {"q": "Who led the Israelites out of Egypt?", "a": "Moses", "options": ["Moses", "Joseph", "Samuel", "Paul"], "ref": "Exodus 3:10", "exp": ""}, {"q": "How many disciples did Jesus appoint as apostles?", "a": "12", "options": ["12", "7", "10", "40"], "ref": "Mark 3:13-19", "exp": ""}, {"q": "Who defeated Goliath?", "a": "David", "options": ["David", "Daniel", "Jonah", "Solomon"], "ref": "1 Samuel 17:49-50", "exp": ""}, {"q": "What was the name of Jesus' mother?", "a": "Mary", "options": ["Mary", "Martha", "Ruth", "Elizabeth"], "ref": "Luke 1:26-31", "exp": ""}, {"q": "What did Jesus use to feed more than 5,000 people?", "a": "Five loaves and two fish", "options": ["Five loaves and two fish", "A calf and bread", "Seven baskets of fruit", "Manna and quail"], "ref": "Matthew 14:17-21", "exp": ""}, {"q": "What did God send as a sign of His covenant with Noah?", "a": "A rainbow", "options": ["A rainbow", "A star", "A cloud of fire", "A dove with a crown"], "ref": "Genesis 9:12-17", "exp": ""}, {"q": "What did Jesus do on the third day after His death?", "a": "Rose from the dead", "options": ["Rose from the dead", "Built a temple", "Sailed to Rome", "Called Moses"], "ref": "Luke 24:6-7", "exp": ""}], "youth": [{"q": "Which fruit of the Spirit is listed first?", "a": "Love", "options": ["Love", "Joy", "Peace", "Gentleness"], "ref": "Galatians 5:22-23", "exp": ""}, {"q": "Which book describes the armor of God?", "a": "Ephesians", "options": ["Ephesians", "Philippians", "Hebrews", "Revelation"], "ref": "Ephesians 6:10-17", "exp": ""}, {"q": "What did Solomon ask God to give him?", "a": "An understanding heart", "options": ["An understanding heart", "Great riches", "A long life", "A mighty army"], "ref": "1 Kings 3:5-12", "exp": ""}, {"q": "Who wrote the letter to the Romans?", "a": "Paul", "options": ["Paul", "Peter", "James", "John"], "ref": "Romans 1:1", "exp": ""}, {"q": "Where were followers of Jesus first called Christians?", "a": "Antioch", "options": ["Antioch", "Jerusalem", "Corinth", "Ephesus"], "ref": "Acts 11:26", "exp": ""}, {"q": "What was the sign of God's covenant with Abraham in Genesis 17?", "a": "Circumcision", "options": ["Circumcision", "A rainbow", "A stone altar", "A dove"], "ref": "Genesis 17:9-11", "exp": ""}, {"q": "Which Old Testament book recounts the rebuilding of Jerusalem's walls?", "a": "Nehemiah", "options": ["Nehemiah", "Esther", "Ruth", "Jonah"], "ref": "Nehemiah 6:15", "exp": ""}, {"q": "Which prophet confronted King Ahab on Mount Carmel?", "a": "Elijah", "options": ["Elijah", "Isaiah", "Jeremiah", "Hosea"], "ref": "1 Kings 18:17-40", "exp": ""}, {"q": "Who was chosen to replace Judas Iscariot as an apostle?", "a": "Matthias", "options": ["Matthias", "Barnabas", "Silas", "Timothy"], "ref": "Acts 1:23-26", "exp": ""}, {"q": "Which chapter describes love as patient and kind?", "a": "1 Corinthians 13", "options": ["1 Corinthians 13", "Romans 8", "Hebrews 11", "Acts 2"], "ref": "1 Corinthians 13:4", "exp": ""}]}, "true": {"kids": [{"q": "God created the heavens and the earth.", "a": "True", "options": ["True", "False"], "ref": "Genesis 1:1", "exp": "Genesis begins by telling us that God created everything."}, {"q": "Jonah was swallowed by a great fish.", "a": "True", "options": ["True", "False"], "ref": "Jonah 1:17", "exp": "God prepared a great fish to swallow Jonah."}, {"q": "Jesus was born in Jerusalem.", "a": "False", "options": ["False", "True"], "ref": "Matthew 2:1", "exp": "Jesus was born in Bethlehem."}, {"q": "David used a sling and a stone to defeat Goliath.", "a": "True", "options": ["True", "False"], "ref": "1 Samuel 17:49-50", "exp": "David used a sling and a stone."}, {"q": "Daniel was thrown into a den of lions.", "a": "True", "options": ["True", "False"], "ref": "Daniel 6:16", "exp": "Daniel was placed in the lions' den."}, {"q": "Moses built the ark.", "a": "False", "options": ["False", "True"], "ref": "Genesis 6:13-22", "exp": "Noah built the ark as God instructed him."}, {"q": "Jesus calmed a storm.", "a": "True", "options": ["True", "False"], "ref": "Mark 4:35-41", "exp": "Jesus spoke to the wind and sea, and they became calm."}, {"q": "Zacchaeus climbed a sycamore tree to see Jesus.", "a": "True", "options": ["True", "False"], "ref": "Luke 19:1-4", "exp": "Zacchaeus climbed a sycamore tree to see Jesus."}, {"q": "Jesus taught us to love our enemies.", "a": "True", "options": ["True", "False"], "ref": "Matthew 5:44", "exp": "Jesus said to love our enemies and pray for those who mistreat us."}, {"q": "The Bible says God is love.", "a": "True", "options": ["True", "False"], "ref": "1 John 4:8", "exp": "God is love."}], "youth": [{"q": "The book of James teaches that faith without works is dead.", "a": "True", "options": ["True", "False"], "ref": "James 2:26", "exp": "James teaches that genuine faith ought to be reflected in action."}, {"q": "Paul was one of the original twelve apostles Jesus appointed during His earthly ministry.", "a": "False", "options": ["False", "True"], "ref": "Mark 3:13-19; Acts 9:1-19", "exp": "Paul encountered the risen Jesus later, on the road to Damascus."}, {"q": "Esther became queen of Persia.", "a": "True", "options": ["True", "False"], "ref": "Esther 2:16-17", "exp": "King Ahasuerus made Esther queen."}, {"q": "Peter preached on the Day of Pentecost.", "a": "True", "options": ["True", "False"], "ref": "Acts 2:14-41", "exp": "Peter addressed the crowd on the Day of Pentecost."}, {"q": "Hebrews 11 is known for its examples of faith.", "a": "True", "options": ["True", "False"], "ref": "Hebrews 11", "exp": "This chapter recounts many people who demonstrated faith in God."}, {"q": "Jesus said the greatest commandment is to love your neighbor as yourself.", "a": "False", "options": ["False", "True"], "ref": "Matthew 22:37-39", "exp": "Jesus said loving God is the greatest commandment; loving your neighbor is the second."}, {"q": "The Bereans searched the Scriptures daily to examine Paul's teaching.", "a": "True", "options": ["True", "False"], "ref": "Acts 17:10-11", "exp": "The Bereans examined the Scriptures daily."}, {"q": "Shadrach, Meshach and Abednego bowed to Nebuchadnezzar's golden image.", "a": "False", "options": ["False", "True"], "ref": "Daniel 3:16-18", "exp": "They refused to bow and trusted God."}, {"q": "The Holy Spirit descended on Jesus at His baptism.", "a": "True", "options": ["True", "False"], "ref": "Matthew 3:16", "exp": "The Spirit descended like a dove."}, {"q": "The New Testament instructs believers to pray without ceasing.", "a": "True", "options": ["True", "False"], "ref": "1 Thessalonians 5:17", "exp": "Paul encourages believers to pray continually."}]}, "memory": {"kids": [{"q": "“The LORD is my ___; I shall not want.”", "a": "shepherd", "options": ["shepherd", "teacher", "brother", "neighbor"], "ref": "Psalm 23:1", "exp": ""}, {"q": "“In the beginning ___ created the heaven and the earth.”", "a": "God", "options": ["God", "Moses", "Noah", "Adam"], "ref": "Genesis 1:1", "exp": ""}, {"q": "“God is ___.”", "a": "love", "options": ["love", "sleep", "fear", "anger"], "ref": "1 John 4:8", "exp": ""}, {"q": "“Let there be ___.”", "a": "light", "options": ["light", "rain", "snow", "stars"], "ref": "Genesis 1:3", "exp": ""}, {"q": "“Jesus ___.”", "a": "wept", "options": ["wept", "slept", "ran", "wrote"], "ref": "John 11:35", "exp": ""}, {"q": "“Children, obey your ___ in the Lord: for this is right.”", "a": "parents", "options": ["parents", "friends", "neighbors", "leaders"], "ref": "Ephesians 6:1", "exp": ""}, {"q": "“Thy word is a lamp unto my ___, and a light unto my path.”", "a": "feet", "options": ["feet", "hands", "head", "house"], "ref": "Psalm 119:105", "exp": ""}, {"q": "“Rejoice in the Lord ___.”", "a": "alway", "options": ["alway", "sometimes", "once", "never"], "ref": "Philippians 4:4", "exp": ""}, {"q": "“Pray without ___.”", "a": "ceasing", "options": ["ceasing", "speaking", "waiting", "standing"], "ref": "1 Thessalonians 5:17", "exp": ""}, {"q": "“We love him, because he first ___ us.”", "a": "loved", "options": ["loved", "called", "saw", "taught"], "ref": "1 John 4:19", "exp": ""}], "youth": [{"q": "“Trust in the LORD with all thine ___; and lean not unto thine own understanding.”", "a": "heart", "options": ["heart", "strength", "mind", "soul"], "ref": "Proverbs 3:5", "exp": ""}, {"q": "“Create in me a clean heart, O God; and renew a right ___ within me.”", "a": "spirit", "options": ["spirit", "word", "mind", "path"], "ref": "Psalm 51:10", "exp": ""}, {"q": "“For by grace are ye saved through ___.”", "a": "faith", "options": ["faith", "works", "knowledge", "strength"], "ref": "Ephesians 2:8", "exp": ""}, {"q": "“For we walk by faith, not by ___.”", "a": "sight", "options": ["sight", "strength", "hope", "wisdom"], "ref": "2 Corinthians 5:7", "exp": ""}, {"q": "“Be ye doers of the word, and not ___ only.”", "a": "hearers", "options": ["hearers", "teachers", "readers", "speakers"], "ref": "James 1:22", "exp": ""}, {"q": "“The joy of the LORD is your ___.”", "a": "strength", "options": ["strength", "peace", "hope", "shield"], "ref": "Nehemiah 8:10", "exp": ""}, {"q": "“Thy word have I hid in mine heart, that I might not ___ against thee.”", "a": "sin", "options": ["sin", "speak", "think", "wander"], "ref": "Psalm 119:11", "exp": ""}, {"q": "“Be not overcome of evil, but overcome evil with ___.”", "a": "good", "options": ["good", "power", "words", "silence"], "ref": "Romans 12:21", "exp": ""}, {"q": "“Let no man despise thy ___; but be thou an example of the believers.”", "a": "youth", "options": ["youth", "faith", "work", "voice"], "ref": "1 Timothy 4:12", "exp": ""}, {"q": "“Faith is the substance of things hoped for, the ___ of things not seen.”", "a": "evidence", "options": ["evidence", "reward", "reason", "answer"], "ref": "Hebrews 11:1", "exp": ""}]}, "people": {"kids": [{"q": "I built an ark to keep my family and animals safe during the flood. Who am I?", "a": "Noah", "options": ["Noah", "Abraham", "Daniel", "Samuel"], "ref": "Genesis 6:13-22", "exp": ""}, {"q": "I was placed in a basket as a baby and later led God's people out of Egypt.", "a": "Moses", "options": ["Moses", "Isaac", "Joseph", "Joshua"], "ref": "Exodus 2:1-10; 3:10", "exp": ""}, {"q": "I was a shepherd boy who defeated a giant.", "a": "David", "options": ["David", "Saul", "Solomon", "Peter"], "ref": "1 Samuel 17:34-50", "exp": ""}, {"q": "I was thrown into a lions' den, but God protected me.", "a": "Daniel", "options": ["Daniel", "Jonah", "Elijah", "John"], "ref": "Daniel 6:16-23", "exp": ""}, {"q": "I was swallowed by a great fish after trying to run away from God's instruction.", "a": "Jonah", "options": ["Jonah", "Paul", "Samuel", "Jacob"], "ref": "Jonah 1:1-17", "exp": ""}, {"q": "An angel told me I would become the mother of Jesus.", "a": "Mary", "options": ["Mary", "Martha", "Sarah", "Ruth"], "ref": "Luke 1:26-38", "exp": ""}, {"q": "My brothers sold me, but God used me to help save many people from famine.", "a": "Joseph", "options": ["Joseph", "Benjamin", "Abel", "Moses"], "ref": "Genesis 37:28; 50:20", "exp": ""}, {"q": "I climbed a sycamore tree because I wanted to see Jesus.", "a": "Zacchaeus", "options": ["Zacchaeus", "Peter", "Matthew", "Thomas"], "ref": "Luke 19:1-6", "exp": ""}, {"q": "I chose to follow my mother-in-law Naomi and worship her God.", "a": "Ruth", "options": ["Ruth", "Esther", "Deborah", "Hannah"], "ref": "Ruth 1:16-17", "exp": ""}, {"q": "I baptized Jesus in the Jordan River.", "a": "John the Baptist", "options": ["John the Baptist", "Peter", "Paul", "Andrew"], "ref": "Matthew 3:13-17", "exp": ""}], "youth": [{"q": "I was a queen who risked my life to plead for my people.", "a": "Esther", "options": ["Esther", "Ruth", "Deborah", "Abigail"], "ref": "Esther 4:13-16; 7:3-4", "exp": ""}, {"q": "I asked God for an understanding heart rather than riches.", "a": "Solomon", "options": ["Solomon", "David", "Saul", "Hezekiah"], "ref": "1 Kings 3:5-12", "exp": ""}, {"q": "I prayed for a child, and later dedicated my son Samuel to the Lord.", "a": "Hannah", "options": ["Hannah", "Elizabeth", "Sarah", "Rebekah"], "ref": "1 Samuel 1:10-28", "exp": ""}, {"q": "I succeeded Moses and led Israel into the promised land.", "a": "Joshua", "options": ["Joshua", "Aaron", "Caleb", "Gideon"], "ref": "Joshua 1:1-9", "exp": ""}, {"q": "I stood on Mount Carmel and challenged the prophets of Baal.", "a": "Elijah", "options": ["Elijah", "Elisha", "Isaiah", "Jeremiah"], "ref": "1 Kings 18:19-39", "exp": ""}, {"q": "I was a judge and prophetess who helped lead Israel.", "a": "Deborah", "options": ["Deborah", "Miriam", "Esther", "Ruth"], "ref": "Judges 4:4-9", "exp": ""}, {"q": "I was struck blind on the road to Damascus and later became a missionary.", "a": "Paul", "options": ["Paul", "Peter", "Silas", "Barnabas"], "ref": "Acts 9:1-19", "exp": ""}, {"q": "I was a seller of purple who welcomed Paul and his companions into my home.", "a": "Lydia", "options": ["Lydia", "Priscilla", "Phoebe", "Dorcas"], "ref": "Acts 16:14-15", "exp": ""}, {"q": "I rebuilt Jerusalem's walls despite opposition.", "a": "Nehemiah", "options": ["Nehemiah", "Ezra", "Daniel", "Jeremiah"], "ref": "Nehemiah 2:17-18; 6:15", "exp": ""}, {"q": "I initially doubted reports of Jesus' resurrection, but then confessed Him as my Lord and God.", "a": "Thomas", "options": ["Thomas", "Philip", "Andrew", "James"], "ref": "John 20:24-29", "exp": ""}]}};
+const gameNames={trivia:'Bible Trivia Challenge',true:'True or False',memory:'Scripture Memory',people:"Who's Who in the Bible?"};
+const $=id=>document.getElementById(id);
+const roundSize=8;
+let currentMode='trivia', currentLevel='kids', round=[], index=0, score=0, answered=false, history=[];
+function shuffle(items){const copy=items.slice();for(let i=copy.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[copy[i],copy[j]]=[copy[j],copy[i]];}return copy;}
+function display(screen){
+  for(const id of ['menu','play','results'])$(id).hidden=id!==screen;
+  if(screen!=='menu')window.scrollTo({top:0,behavior:'instant'});
+}
+function startGame(mode,level){
+  currentMode=mode;currentLevel=level;round=shuffle(bank[mode][level]).slice(0,roundSize);
+  index=0;score=0;answered=false;history=[];
+  $('game-title').textContent=gameNames[mode];$('level-name').textContent=level==='kids'?'Children’s level':'Youth level';
+  display('play');renderQuestion();$('game-title').focus();
+}
+function renderQuestion(){
+  answered=false;const item=round[index];
+  $('counter').textContent='Question '+(index+1)+' of '+round.length;
+  $('score').textContent='Score: '+score;
+  $('progress').value=index;
+  $('question').textContent=item.q;
+  $('memory-ref').hidden=currentMode!=='memory';$('memory-ref').textContent=currentMode==='memory'?item.ref+' (KJV)':'';
+  $('feedback').hidden=true;$('next').hidden=true;
+  $('answers').replaceChildren();
+  const choices=currentMode==='true'?['True','False']:shuffle(item.options);
+  for(const [i,choice] of choices.entries()){
+    const button=document.createElement('button');
+    button.type='button';button.className='answer';button.dataset.choice=choice;
+    const letter=document.createElement('span');letter.className='letter';letter.setAttribute('aria-hidden','true');letter.textContent=String.fromCharCode(65+i);
+    const label=document.createElement('span');label.textContent=choice;
+    button.append(letter,label);button.addEventListener('click',()=>selectAnswer(choice));$('answers').append(button);
+  }
+}
+function selectAnswer(choice){
+  if(answered)return;answered=true;const item=round[index];const correct=choice===item.a;
+  if(correct)score++;history.push({item,choice,correct});
+  for(const button of $('answers').querySelectorAll('button')){
+    button.disabled=true;
+    if(button.dataset.choice===item.a){button.classList.add('correct');button.setAttribute('aria-label',button.dataset.choice+' (correct answer)');}
+    else if(button.dataset.choice===choice){button.classList.add('wrong');button.setAttribute('aria-label',choice+' (your answer, incorrect)');}
+  }
+  $('score').textContent='Score: '+score;$('progress').value=index+1;
+  $('feedback').className=correct?'good':'tryagain';
+  $('feedback-title').textContent=correct?'Correct! Well done!':'Keep learning!';
+  $('feedback-detail').textContent=correct?(item.exp||'Great job!'):'The correct answer is '+item.a+'. '+(item.exp||'');
+  $('feedback-ref').textContent='Read: '+item.ref+(currentMode==='memory'?' (KJV)':'');
+  $('feedback').hidden=false;$('next').textContent=index===round.length-1?'See my results →':'Next question →';$('next').hidden=false;
+  $('next').focus();
+}
+function advance(){
+  if(!answered)return;
+  if(index===round.length-1)finish();else{index++;renderQuestion();$('question').focus();}
+}
+function finish(){
+  $('final-score').textContent=score+' / '+round.length;
+  $('encouragement').textContent=score===round.length?'Wonderful work! Keep hiding God’s Word in your heart.':score>=round.length/2?'Great effort! Keep reading and learning God’s Word.':'Every question is a chance to learn. Keep practicing and growing in your faith.';
+  $('review-list').replaceChildren();
+  history.forEach(({item,choice,correct},i)=>{
+    const row=document.createElement('div');row.className='review-item';
+    const title=document.createElement('strong');title.textContent=(i+1)+'. '+item.q;
+    const answer=document.createElement('p');answer.className=correct?'correct-text':'incorrect-text';answer.textContent=(correct?'Correct: ':'Your answer: ')+choice;
+    const result=document.createElement('p');result.textContent=(correct?'':'Correct answer: '+item.a+' · ')+'Read: '+item.ref+(currentMode==='memory'?' (KJV)':'');
+    row.append(title,answer,result);$('review-list').append(row);
+  });
+  $('results').querySelector('details').open=false;display('results');$('result-title').focus();
+}
+function menu(){display('menu');window.scrollTo({top:0,behavior:'instant'});document.querySelector('input[name="level"]:checked').focus();}
+document.querySelectorAll('[data-mode]').forEach(button=>button.addEventListener('click',()=>startGame(button.dataset.mode,document.querySelector('input[name="level"]:checked').value)));
+$('next').addEventListener('click',advance);$('exit').addEventListener('click',menu);$('other').addEventListener('click',menu);$('replay').addEventListener('click',()=>startGame(currentMode,currentLevel));
+</script>
+</body>
+</html>
