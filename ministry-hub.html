@@ -4,285 +4,233 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#112b40">
-<meta name="description" content="Bible activities, youth devotionals and family faith resources from Valley Station Church of God.">
+<meta name="description" content="Choose an age-appropriate ministry track at Valley Station Church of God, from ages 4-7 to 15-17, or explore family faith resources.">
 <title>Youth &amp; Children's Ministry Hub | Valley Station Church of God</title>
 <style>
-:root{
-  --navy:#112b40;--navy-deep:#0b2032;--ink:#173149;--gold:#d4af37;
-  --gold-light:#ffe598;--cream:#f6f4ed;--white:#fff;--muted:#526477;
-  --line:#dce2e6;--radius:22px;--shadow:0 12px 35px #112b4010;
-}
+:root{--navy:#112b40;--deep:#0b2032;--ink:#173149;--gold:#d4af37;--gold-light:#ffe598;--cream:#f6f4ed;--white:#fff;--muted:#506274;--line:#dce2e6;--shadow:0 10px 25px #112b400c}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
 a{color:inherit}
-a:focus-visible,summary:focus-visible{outline:3px solid #a76e00;outline-offset:5px}
-.skip{position:absolute;left:12px;top:-100px;background:#fff;color:var(--navy);padding:12px;z-index:3}
+a:focus-visible,summary:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #a76e00;outline-offset:4px}
+.skip{position:absolute;left:12px;top:-100px;padding:12px;background:white;color:var(--navy);z-index:5}
 .skip:focus{top:12px}
-.shell{width:min(1140px,calc(100% - 40px));margin:auto}
-header{background:var(--navy-deep);color:#fff;border-bottom:3px solid var(--gold)}
-.header-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:17px 0}
-.church{font-size:1rem;font-weight:750;text-decoration:none;line-height:1.35}
-.home-link{font-size:.9rem;font-weight:650;color:var(--gold-light);text-decoration:none;white-space:nowrap}
+.shell{width:min(1180px,calc(100% - 40px));margin:auto}
+.site-header{background:var(--deep);color:white;border-bottom:3px solid var(--gold)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:15px 0}
+.church{font-size:1rem;font-weight:750;line-height:1.35;text-decoration:none}
+.home-link{color:var(--gold-light);font-weight:650;font-size:.89rem;text-decoration:none;white-space:nowrap}
 .home-link:hover{text-decoration:underline}
-.hero{background:radial-gradient(ellipse at 89% 22%,#32546a 0%,transparent 60%),linear-gradient(125deg,#112b40,#0b2032);color:#fff;text-align:center;padding:64px 0 88px}
-.eyebrow{margin:0 0 14px;color:var(--gold-light);font-size:.83rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
-h1{font-size:clamp(2rem,5.4vw,3.75rem);line-height:1.12;letter-spacing:-.035em;margin:0 auto;max-width:860px}
-.hero .theme{font-size:clamp(1.02rem,2.4vw,1.33rem);font-weight:700;margin:22px 0 5px;color:var(--gold-light)}
-.hero .verse{margin:0;color:#d5e0e7;font-size:1rem}
-.tagline{margin:17px 0 0;font-size:.95rem}
-.audience{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;margin-top:-36px;position:relative}
-.audience a{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);display:flex;gap:13px;align-items:center;padding:24px 20px;text-decoration:none;transition:transform .15s,box-shadow .15s}
-.audience a:hover{transform:translateY(-3px);box-shadow:0 14px 30px #112b401d}
-.audience strong{display:block;font-size:1.15rem;line-height:1.25}
-.audience small{color:var(--muted);display:block;font-size:.86rem;margin-top:4px}
-.symbol{background:#e9eff4;color:#183c56;min-width:48px;height:48px;border-radius:16px;display:grid;place-items:center;font-size:1.6rem;line-height:1;flex-shrink:0}
-.audience a:nth-child(2) .symbol{background:#f5edcf;color:#705410}
-.audience a:nth-child(3) .symbol{background:#e3f0e8;color:#205b3e}
-.arrow{margin-left:auto;color:#796119;font-size:1.2rem;font-weight:800}
-main{padding-bottom:58px}
-section{scroll-margin-top:22px}
-.section-heading{margin:49px 0 15px}
-h2{font-size:clamp(1.48rem,3vw,2rem);line-height:1.24;letter-spacing:-.02em;margin:0 0 5px}
-.section-heading p{margin:0;color:var(--muted)}
-.feature{display:grid;grid-template-columns:1.35fr 1fr;gap:18px}
-.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
-.panel h3{font-size:1.35rem;line-height:1.3;margin:0 0 10px;letter-spacing:-.01em}
-.panel p{margin:0 0 14px}
+.hero{background:radial-gradient(ellipse at 85% 0,#34546b 0,transparent 65%),linear-gradient(125deg,#112b40,#0b2032);color:white;padding:42px 0 59px;text-align:center}
+.eyebrow{color:var(--gold-light);text-transform:uppercase;letter-spacing:.09em;font-weight:800;font-size:.8rem;margin:0 0 10px}
+h1{font-size:clamp(2.15rem,5.1vw,3.85rem);letter-spacing:-.04em;line-height:1.1;max-width:880px;margin:0 auto}
+.theme{color:var(--gold-light);font-size:clamp(1.03rem,2vw,1.22rem);font-weight:700;margin:17px 0 0}
+.verse{color:#dce5ea;margin:1px 0 0;font-size:.96rem}
+.tagline{font-size:.94rem;margin:13px 0 0;color:#f0f5f7}
+main{padding:0 0 50px}
+section,article[id]{scroll-margin-top:24px}
+.entry{position:relative;margin-top:-25px;padding:24px 25px 25px;border:1px solid var(--line);border-radius:20px;background:white;box-shadow:var(--shadow)}
+h2{font-size:clamp(1.5rem,2.7vw,2rem);font-weight:760;letter-spacing:-.028em;line-height:1.2;margin:0 0 5px}
+.entry>.entry-heading{margin-bottom:19px}
+.entry-heading p,.section-heading p{margin:0;color:var(--muted)}
+.ministry-groups{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.group{min-width:0;padding:17px;border:1px solid #d8e5de;border-radius:16px;background:#f0f6f2}
+.group.youth{background:#f1f4f7;border-color:#d8e0e7}
+.group h3{font-size:1.08rem;letter-spacing:-.01em;line-height:1.3;margin:0 0 11px;font-weight:800;color:#285b43}
+.group.youth h3{color:var(--navy)}
+.age-cards{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.age-card{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:7px;border:1px solid #cddbd2;background:white;min-height:192px;padding:16px;border-radius:12px;text-decoration:none;transition:transform .15s,border-color .15s,box-shadow .15s}
+.youth .age-card{border-color:#d3dce3}
+.age-card:hover{border-color:#769383;transform:translateY(-2px);box-shadow:0 6px 18px #112b4013}
+.youth .age-card:hover{border-color:#8d742d}
+.age-label{font-size:1.3rem;color:#235a40;letter-spacing:-.025em;font-weight:820;line-height:1.1}
+.youth .age-label{color:var(--navy)}
+.age-card strong{font-size:1rem;font-weight:780;line-height:1.25;color:var(--navy)}
+.age-card p{font-size:.88rem;line-height:1.48;color:var(--muted);margin:0 0 8px}
+.card-action{font-size:.89rem;font-weight:800;color:#225a40;display:flex;gap:7px;align-items:center;margin-top:auto}
+.youth .card-action{color:#785c13}
+.family-entry{margin-top:16px;border-radius:15px;background:#f8f1dc;border:1px solid #e8dbaf;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 20px}
+.family-entry h3{font-size:1.16rem;line-height:1.3;margin:0 0 3px}
+.family-entry p{margin:0;font-size:.91rem;color:#5d583f}
+.button{display:inline-flex;align-items:center;justify-content:center;text-align:center;gap:8px;background:var(--navy);color:white;border:1px solid var(--navy);border-radius:9px;min-height:46px;padding:10px 15px;font-family:inherit;font-size:.92rem;font-weight:750;text-decoration:none;cursor:pointer;line-height:1.35}
+.button:hover{background:#234a64}
+.button.secondary{background:white;border-color:#b5c0c8;color:var(--navy)}
+.button.secondary:hover{background:#edf3f6}
+.section-heading{margin:37px 0 14px;display:flex;align-items:flex-end;justify-content:space-between;gap:18px}
+.week-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:var(--muted);font-size:.88rem}
+.week-controls label{font-weight:650}
+.week-controls select{font:inherit;min-height:43px;color:var(--ink);border:1px solid #b5c0c8;border-radius:8px;background:white;padding:7px 27px 7px 10px;max-width:100%}
+.week-controls button{min-height:43px;font-size:.85rem;padding:8px 11px}
+.weekly-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:16px;align-items:stretch}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:var(--shadow)}
+.panel h3{font-size:1.2rem;line-height:1.3;letter-spacing:-.012em;margin:0 0 10px}
+.panel p{margin:0 0 10px}
 .panel p:last-child{margin-bottom:0}
-.memory{background:var(--navy);color:#fff;border-color:var(--navy)}
+.family-date{font-size:.85rem;font-weight:750;color:#68747e;margin-bottom:9px!important}
+.family-steps{margin:13px 0 17px;padding-left:22px}
+.family-steps li+li{margin-top:7px}
+.memory{background:var(--navy);color:white;border-color:var(--navy)}
 .memory h3{color:var(--gold-light)}
-.memory blockquote{margin:14px 0 11px;font-size:clamp(1.15rem,2.5vw,1.5rem);font-weight:650;line-height:1.45}
-.reference{font-size:.88rem;color:#d5e0e7}
-.status{display:inline-block;background:#f5edcf;color:#634b0c;border-radius:6px;padding:3px 9px;font-weight:750;font-size:.78rem;margin-bottom:8px}
-.game p{color:var(--muted)}
-details{margin-top:16px;border:1px solid var(--line);border-radius:12px;padding:11px 14px}
-.memory details{border-color:#657b89}
+.memory blockquote{margin:9px 0 11px;font-size:clamp(1.18rem,2.35vw,1.52rem);line-height:1.45;font-weight:650}
+.reference{font-size:.87rem;color:#dce5ea}
+details{border:1px solid var(--line);border-radius:10px;margin-top:13px;padding:10px 13px}
+.memory details{border-color:#687e8e}
 summary{font-weight:700;cursor:pointer}
-details p{margin:10px 0 0!important}
-details ul{margin:8px 0 0;padding-left:22px}
-.resources{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.panel ul{padding-left:22px;margin:12px 0}
-.panel li+li{margin-top:7px}
-.button{display:inline-flex;align-items:center;gap:8px;justify-content:center;background:var(--navy);color:white;border-radius:10px;min-height:48px;padding:11px 17px;font-weight:750;text-decoration:none;font-size:.95rem}
-.button:hover{background:#244b66}
-.button.secondary{background:#fff;color:var(--navy);border:1px solid #b3c0ca}
-.button.secondary:hover{background:#e9eff4}
-.more{color:var(--muted);font-size:.88rem}
-footer{background:var(--navy-deep);color:#e8edf0;text-align:center;padding:32px 0;border-top:3px solid var(--gold)}
-footer strong{color:#fff}
-footer p{margin:6px 0}
-footer .contact{font-size:.9rem;color:#c7d5df}
-footer a{color:var(--gold-light);font-weight:650}
-@media(max-width:740px){
- .shell{width:min(100% - 28px,1140px)}
- .hero{padding:46px 0 67px}
- .audience{grid-template-columns:1fr;gap:10px;margin-top:-28px}
- .audience a{padding:16px}
- .feature,.resources{grid-template-columns:1fr}
- .panel{padding:22px}
- .header-inner{gap:12px}
- .church{font-size:.9rem;max-width:200px}
- .home-link{font-size:.83rem}
- .section-heading{margin-top:34px}
-}
+details p{margin:9px 0 2px!important}
+.memory a{color:var(--gold-light)}
+.resource-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.resource-card{display:flex;flex-direction:column;align-items:flex-start;padding:20px}
+.resource-card p{font-size:.93rem;color:var(--muted);margin-bottom:16px}
+.resource-card .button{margin-top:auto}
+.footer{background:var(--deep);border-top:3px solid var(--gold);color:#e5edf1;padding:27px 0;text-align:center}
+.footer strong{color:white}.footer p{font-size:.91rem;margin:4px 0}.footer a{color:var(--gold-light);font-weight:650}
+[hidden]{display:none!important}
+@media(max-width:960px){.age-cards{grid-template-columns:1fr}.age-card{min-height:0}.age-card p{margin-bottom:5px}.section-heading{align-items:flex-start;flex-direction:column}}
+@media(max-width:650px){.shell{width:calc(100% - 26px)}.hero{padding:34px 0 48px}.header-inner{gap:10px}.church{font-size:.88rem;max-width:205px}.home-link{font-size:.8rem}.entry{margin-top:-20px;padding:16px}.ministry-groups,.weekly-grid,.resource-grid{grid-template-columns:1fr}.group{padding:13px}.age-card{padding:14px}.family-entry{align-items:flex-start;flex-direction:column;padding:15px}.family-entry .button{width:100%}.section-heading{margin-top:29px;gap:10px}.panel{padding:19px}.week-controls{width:100%}.week-controls select{flex:1;min-width:115px}.button{min-height:45px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
-<a href="#main" class="skip">Skip to ministry resources</a>
-<header>
-  <div class="shell header-inner">
-    <a class="church" href="index.html">Valley Station Church of God</a>
-    <a class="home-link" href="index.html">← Church Home</a>
-  </div>
+<a class="skip" href="#main">Skip to ministry resources</a>
+<header class="site-header">
+ <div class="shell header-inner">
+  <a class="church" href="index.html">Valley Station Church of God</a>
+  <a class="home-link" href="index.html">← Church Home</a>
+ </div>
 </header>
 <div class="hero">
-  <div class="shell">
-    <p class="eyebrow">Youth &amp; Children's Ministry</p>
-    <h1>Building a Faith That<br> Lasts a Lifetime</h1>
-    <p class="theme">Explore. Learn. Grow in God's Word.</p>
-    <p class="verse">Proverbs 22:6</p>
-    <p class="tagline">Separate Ministries. Shared Vision. United Purpose.</p>
-  </div>
+ <div class="shell">
+  <p class="eyebrow">Youth &amp; Children's Ministry</p>
+  <h1>Building a Faith That<br>Lasts a Lifetime</h1>
+  <p class="theme">Explore. Learn. Grow in God's Word.</p>
+  <p class="verse">Proverbs 22:6</p>
+  <p class="tagline">Separate Ministries. Shared Vision. United Purpose.</p>
+ </div>
 </div>
-<main id="main" class="shell">
-  <nav class="audience" aria-label="Ministry resources by audience">
-    <a href="#children"><span class="symbol" aria-hidden="true">★</span><span><strong>Kids' Zone</strong><small>Bible stories and activities</small></span><span class="arrow" aria-hidden="true">›</span></a>
-    <a href="youth-ministry.html"><span class="symbol" aria-hidden="true">✦</span><span><strong>Youth Connection</strong><small>Faith for everyday life</small></span><span class="arrow" aria-hidden="true">›</span></a>
-    <a href="#families"><span class="symbol" aria-hidden="true">♥</span><span><strong>Family Connection</strong><small>Grow together at home</small></span><span class="arrow" aria-hidden="true">›</span></a>
-  </nav>
-
-  <section aria-labelledby="featured-title">
-    <div class="section-heading"><h2 id="featured-title">Grow in your faith</h2></div>
-    <div class="feature">
-      <!-- Update this Scripture challenge whenever a new verse is selected. -->
-      <article class="panel memory" id="scripture">
-        <h3>Scripture Memory Challenge</h3>
-        <blockquote>“Thy word have I hid in mine heart, that I might not sin against thee.”</blockquote>
-        <p class="reference">Psalm 119:11 (KJV)</p>
-        <p>Read it aloud three times, then try saying it from memory.</p>
-        <details><summary>Test your memory</summary><p>Fill in the blanks: “Thy word have I hid in mine ___, that I might not ___ against thee.”</p><details><summary>Show answers</summary><p>Heart; sin.</p></details></details>
-      </article>
-      <!-- When the game page is ready, replace the status and description below with a link to bible-games.html. -->
-      <article class="panel game" id="games">
-       <span class="status">Now Available!</span>
-
-<h3>Bible Game Center</h3>
-
-<p>Learn God's Word through fun, interactive
-games for children, teenagers and families.</p>
-
-<ul>
-  <li>Bible Trivia Challenge</li>
-  <li>Bible True or False</li>
-  <li>Scripture Memory Game</li>
-  <li>Who's Who in the Bible?</li>
-</ul>
-
-<a class="button" href="bible-games.html">
-  &#127942; Play Bible Games
-</a>
-      </article>
+<main class="shell" id="main">
+ <section class="entry" aria-labelledby="choose-age-title">
+  <div class="entry-heading"><h2 id="choose-age-title">Choose your age group</h2><p>Explore weekly lessons, Bible studies and activities designed for your stage of life.</p></div>
+  <div class="ministry-groups">
+   <section class="group" id="children" aria-labelledby="children-title">
+    <h3 id="children-title">Children's Ministry</h3>
+    <div class="age-cards">
+     <a class="age-card" href="children-ministry.html?age=4-7">
+      <span class="age-label">Ages 4-7</span><strong>Little Bible Explorers</strong>
+      <p>Read-aloud Bible stories, simple games, prayer and hands-on activities.</p>
+      <span class="card-action">Enter ages 4-7 <span aria-hidden="true">→</span></span>
+     </a>
+     <a class="age-card" href="children-ministry.html?age=8-11">
+      <span class="age-label">Ages 8-11</span><strong>Bible Adventurers</strong>
+      <p>Bible knowledge, Scripture memory, interactive lessons and faith challenges.</p>
+      <span class="card-action">Enter ages 8-11 <span aria-hidden="true">→</span></span>
+     </a>
     </div>
-  </section>
-  <section id="learning-center">
-  <div class="section-heading">
-    <h2>Digital Bible Learning Center</h2>
-    <p>Build a strong foundation for a lifetime of faith.</p>
+   </section>
+   <section class="group youth" id="youth" aria-labelledby="youth-title">
+    <h3 id="youth-title">Youth Ministry</h3>
+    <div class="age-cards">
+     <a class="age-card" href="youth-ministry.html?age=12-14">
+      <span class="age-label">Ages 12-14</span><strong>Junior Youth</strong>
+      <p>Identity in Christ, friendships, overcoming peer pressure and everyday faith.</p>
+      <span class="card-action">Enter ages 12-14 <span aria-hidden="true">→</span></span>
+     </a>
+     <a class="age-card" href="youth-ministry.html?age=15-17">
+      <span class="age-label">Ages 15-17</span><strong>Senior Youth</strong>
+      <p>Deeper discipleship, leadership, relationships and preparing for independence.</p>
+      <span class="card-action">Enter ages 15-17 <span aria-hidden="true">→</span></span>
+     </a>
+    </div>
+   </section>
   </div>
-
-  <article class="panel">
-    <h3>Explore 20 interactive Bible lessons</h3>
-
-    <p>Learn about salvation, prayer, baptism,
-    the Holy Spirit, spiritual gifts, Christian
-    character, witnessing and eternal life.</p>
-
-    <p>Separate children's and youth lessons,
-    interactive quizzes, printable studies
-    and completion tracking.</p>
-
-    <a class="button" href="bible-learning.html">
-      &#128214; Enter Bible Learning Center
-    </a>
+  <article class="family-entry" id="family-resources">
+   <div><h3>Family Resource Center</h3><p>Devotionals, parenting guides, prayer activities and resources for growing in faith at home.</p></div>
+   <a class="button" href="family-resources.html">Explore family resources →</a>
   </article>
-</section>
-
-  <section id="children" aria-labelledby="kids-title">
-    <div class="section-heading"><h2 id="kids-title">Kids' Zone</h2><p>Discover who God is and what His Word teaches us.</p></div>
-    <div class="resources">
-      <article class="panel">
-        <h3>Bible story: David and Goliath</h3>
-        <p>David was a young shepherd who trusted God when everyone around him was afraid. God helped David face a giant named Goliath.</p>
-        <p><strong>Read together:</strong> 1 Samuel 17.</p>
-        <p><strong>Remember:</strong> God can help us be brave, even when we feel afraid.</p>
-      </article>
-      <article class="panel">
-        <h3>Quick Bible quiz</h3>
-        <p>What did David take with him to face Goliath?</p>
-        <details><summary>Reveal the answer</summary><p>A staff, a sling and five smooth stones. Read 1 Samuel 17:40.</p></details>
-        <p class="more" style="margin-top:14px">Draw a picture of a time when you needed God's help to be brave.</p>
-      </article>
-    </div>
-  </section>
-
-  <section id="youth" aria-labelledby="youth-title">
-    <div class="section-heading"><h2 id="youth-title">Youth Connection</h2><p>Make your faith part of your everyday decisions.</p></div>
-    <div class="resources">
-      <article class="panel">
-        <h3>Devotional: Living your faith</h3>
-        <p><strong>Read:</strong> 1 Timothy 4:12.</p>
-        <p>You don't have to wait until you're an adult to make a difference for Jesus. Your words, choices, kindness and faith can set an example for others right now.</p>
-        <p><strong>Challenge:</strong> Choose one practical way to encourage someone this week.</p>
-      </article>
-      <article class="panel">
-        <h3>Let's talk about faith</h3>
-        <p>Discuss these questions with your youth leader, a parent or a trusted adult.</p>
-        <ul>
-          <li>What makes it difficult to live out your faith at school?</li>
-          <li>How can you show the love of Jesus online?</li>
-          <li>Who is someone you can encourage today?</li>
-        </ul>
-      </article>
-    </div>
-  </section>
-
-  <section id="families" aria-labelledby="family-title">
-    <div class="section-heading"><h2 id="family-title">Family Connection</h2><p>Make learning God's Word part of life at home.</p></div>
-    <div class="resources">
-      <article class="panel">
-        <h3>Family faith time</h3>
-        <p>Set aside a few minutes this week to grow together as a family.</p>
-        <ul>
-          <li>Read Proverbs 22:6 together.</li>
-          <li>Share one thing God has helped each of you with.</li>
-          <li>Practice the Scripture memory challenge.</li>
-          <li>Pray for one another.</li>
-        </ul>
-        <a class="button secondary" href="#scripture">Practice the memory verse</a>
-      </article>
-      <article class="panel">
-        <h3>Bible Reading Journey</h3>
-        <p>Discover the Bible together through the Church of God Bible reading journey.</p>
-        <p>Encourage the whole family to spend time in God's Word each day.</p>
-        <a class="button" href="https://cogbiblejourney.com/" target="_blank" rel="noopener noreferrer">Start reading the Bible ↗</a>
-        <p class="more" style="margin-top:12px">Opens the Bible Reading Journey website in a new tab.</p>
-      </article>
-    </div>
-  </section>
-  <section id="family-resources">
+ </section>
+ <section id="families" aria-labelledby="featured-title">
   <div class="section-heading">
-    <h2>Family Resource Center</h2>
-    <p>Building a faith that lasts begins at home.</p>
+   <div><h2 id="featured-title">Family faith time</h2><p>Read, talk, pray and grow together each week.</p></div>
+   <div class="week-controls" id="week-controls" hidden>
+    <label for="week-select">Choose a week</label><select id="week-select"></select><button id="current-week" type="button" class="button secondary">This week</button>
+   </div>
   </div>
-
-  <article class="panel">
-    <h3>Practical resources for Christian families</h3>
-
-    <p>Explore family devotionals, Christian parenting
-    guides, prayer activities, technology guidance
-    and printable Scripture memory cards.</p>
-
-    <p>Resources for parents, grandparents
-    and caregivers to use throughout the week.</p>
-
-    <a class="button" href="family-resources.html">
-      &#10084; Enter Family Resource Center
-    </a>
-  </article>
-</section>
-<section id="faith-achievements">
-  <div class="section-heading">
-    <h2>Faith Achievement Center</h2>
-    <p>Celebrating spiritual growth, learning and service.</p>
+  <div class="weekly-grid">
+   <article class="panel" aria-labelledby="family-theme">
+    <p class="family-date" id="family-date">Preview for Sunday, January 3, 2027</p>
+    <h3 id="family-theme">Staying rooted in God's Word</h3>
+    <ol class="family-steps">
+     <li><strong>Read:</strong> <span id="family-read">Luke 2:41-52 together.</span></li>
+     <li><strong>Discuss:</strong> <span id="family-question">What is one Bible verse our family wants to remember?</span></li>
+     <li><strong>Reflect:</strong> <span id="family-reflection">What can Scripture teach you about your choices?</span></li>
+     <li><strong>Do together:</strong> <span id="family-action">Choose a family Bible reading time and pray together before reading.</span></li>
+     <li>Pray together and practice this week's memory verse.</li>
+    </ol>
+   </article>
+   <article class="panel memory" id="scripture" aria-labelledby="memory-title">
+    <h3 id="memory-title">Scripture Memory Challenge</h3>
+    <blockquote id="memory-verse">“Thy word have I hid in mine heart, that I might not sin against thee.”</blockquote>
+    <p class="reference" id="memory-ref">Psalm 119:11 (KJV)</p>
+    <p>Read the verse aloud, then practice saying it from memory.</p>
+    <details id="memory-details"><summary>Test your memory</summary><p id="memory-puzzle">“Thy word have I hid in mine _____, that I might not sin against thee.”</p><details id="memory-answer-details"><summary>Show answer</summary><p id="memory-answer">heart</p></details></details>
+   </article>
   </div>
-
-  <article class="panel">
-    <h3>Earn faith achievement badges</h3>
-
-    <p>Complete Bible reading, Scripture memory,
-    prayer, Bible games, discipleship lessons,
-    Christian service and family faith challenges.</p>
-
-    <p>Track your progress and print personalized
-    certificates celebrating your accomplishments.</p>
-
-    <a class="button" href="faith-achievements.html">
-      &#127942; Enter Faith Achievement Center
-    </a>
-  </article>
-</section>
-
+  <noscript><p>Enable JavaScript for the automatic weekly family lesson and archive. The preview and age-group links remain available.</p></noscript>
+ </section>
+ <section id="shared-resources" aria-labelledby="shared-title">
+  <div class="section-heading"><div><h2 id="shared-title">Shared ministry resources</h2><p>Additional resources for children, teens, families and ministry leaders.</p></div></div>
+  <div class="resource-grid">
+   <article class="panel resource-card" id="faith-achievements"><h3>Faith Achievement Center</h3><p>Celebrate Bible learning, prayer, Christian service and family faith activities with achievement badges and printable certificates.</p><a class="button" href="faith-achievements.html">Explore achievements →</a></article>
+   <article class="panel resource-card" id="bible-journey"><h3>Bible Reading Journey</h3><p>Read the Bible together through the Church of God Bible Reading Journey.</p><a class="button" href="https://cogbiblejourney.com/" target="_blank" rel="noopener noreferrer">Start reading the Bible ↗</a></article>
+   <article class="panel resource-card" id="games"><h3>Bible Game Center</h3><p>Find the shared Bible trivia, true or false, Scripture memory and Bible character games.</p><a class="button secondary" href="bible-games.html">Open Bible games →</a></article>
+   <article class="panel resource-card" id="learning-center"><h3>Digital Bible Learning Center</h3><p>Explore the shared collection of printable and interactive Bible studies for children and youth.</p><a class="button secondary" href="bible-learning.html">Open Bible studies →</a></article>
+  </div>
+ </section>
 </main>
-<footer>
-  <div class="shell">
-    <strong>Valley Station Church of God</strong>
-    <p class="contact">12491 Old Dixie Hwy, Louisville, KY 40272</p>
-    <p>Building a Faith That Lasts a Lifetime</p>
-    <p><a href="index.html">Return to the Church Website</a></p>
-  </div>
+<footer class="footer">
+ <div class="shell">
+  <strong>Valley Station Church of God</strong>
+  <p>12491 Old Dixie Hwy, Louisville, KY 40272</p>
+  <p>Building a Faith That Lasts a Lifetime</p>
+  <p><a href="index.html">Return to the Church Website</a></p>
+ </div>
 </footer>
-<script src="weekly-ministry-2027.js?v=2"></script>
+<script id="family-data" type="application/json">[{"theme":"Staying rooted in God's Word","storyRef":"Luke 2:41-52","familyQuestion":"What is one Bible verse our family wants to remember?","youthQuestion":"What can Scripture teach you about your choices?","familyActivity":"Choose a family Bible reading time and pray together before reading.","verseRef":"Psalm 119:11","verseTemplate":"Thy word have I hid in mine [[heart]], that I might not sin against thee."},{"theme":"God made me with purpose","storyRef":"Genesis 1:1-31","familyQuestion":"What makes each person in our family special?","youthQuestion":"How does knowing God made you affect the way you see yourself?","familyActivity":"Take a walk and thank God for three things He made.","verseRef":"Psalm 139:14","verseTemplate":"I will praise thee; for I am fearfully and [[wonderfully]] made"},{"theme":"Trusting God's promises","storyRef":"Genesis 6:13-22; 9:8-17","familyQuestion":"What has God helped our family through?","youthQuestion":"When is it difficult to trust what God says?","familyActivity":"Share a story of God's faithfulness and pray for someone facing uncertainty.","verseRef":"Proverbs 3:5","verseTemplate":"Trust in the LORD with all thine [[heart]]; and lean not unto thine own understanding."},{"theme":"Following God's direction","storyRef":"Genesis 12:1-9","familyQuestion":"How do we seek God's direction as a family?","youthQuestion":"What is the next right thing you can do?","familyActivity":"Pray together before a family decision and talk about wise choices.","verseRef":"Proverbs 16:9","verseTemplate":"A man's heart deviseth his way: but the LORD [[directeth]] his steps."},{"theme":"Choosing peace","storyRef":"Genesis 13:5-12","familyQuestion":"How can we handle disagreements kindly?","youthQuestion":"What is the difference between keeping quiet and making peace?","familyActivity":"Practice listening without interrupting during a family conversation.","verseRef":"Romans 12:18","verseTemplate":"If it be possible, as much as lieth in you, live [[peaceably]] with all men."},{"theme":"Forgiving others","storyRef":"Genesis 45:1-15","familyQuestion":"What can we do when we hurt someone's feelings?","youthQuestion":"Why is forgiveness sometimes hard?","familyActivity":"Practice a sincere apology and talk about healthy forgiveness.","verseRef":"Ephesians 4:32","verseTemplate":"And be ye kind one to another, tenderhearted, [[forgiving]] one another"},{"theme":"Courage to obey","storyRef":"Exodus 3:1-12","familyQuestion":"How do we encourage one another to do hard things?","youthQuestion":"What fear makes you hesitate to help others?","familyActivity":"Name one brave step each family member can take this week.","verseRef":"Joshua 1:9","verseTemplate":"Be strong and of a good [[courage]]; be not afraid"},{"theme":"God makes a way","storyRef":"Exodus 14:10-31","familyQuestion":"When have we experienced help in a difficult time?","youthQuestion":"How do you respond when a situation feels impossible?","familyActivity":"Share a concern and pray for God's guidance and practical help.","verseRef":"Exodus 14:14","verseTemplate":"The LORD shall [[fight]] for you, and ye shall hold your peace."},{"theme":"Thankfulness for provision","storyRef":"Exodus 16:11-18","familyQuestion":"What blessings do we sometimes forget?","youthQuestion":"What is something you often take for granted?","familyActivity":"Thank God for your daily needs and share something with someone else.","verseRef":"1 Thessalonians 5:18","verseTemplate":"In every thing give [[thanks]]"},{"theme":"Loving God first","storyRef":"Exodus 20:1-17","familyQuestion":"What does loving God look like at home?","youthQuestion":"What competes with God for your attention?","familyActivity":"Turn off distractions for a few minutes and worship God together.","verseRef":"Matthew 22:37","verseTemplate":"Thou shalt love the Lord thy God with all thy [[heart]]"},{"theme":"Faith that moves forward","storyRef":"Joshua 6:1-20","familyQuestion":"What is a practical way our family can obey God?","youthQuestion":"How can faith influence an ordinary decision?","familyActivity":"Choose one Scripture and put its teaching into practice together.","verseRef":"Hebrews 11:1","verseTemplate":"Now faith is the substance of things hoped for, the [[evidence]] of things not seen."},{"theme":"Jesus is our King","storyRef":"John 12:12-19","familyQuestion":"How can we honor Jesus in our home?","youthQuestion":"What does Jesus' humility teach you about leadership?","familyActivity":"Read the triumphal entry together and make a list of ways to praise Jesus.","verseRef":"John 12:13","verseTemplate":"Hosanna: Blessed is the [[King]] of Israel that cometh in the name of the Lord."},{"theme":"Jesus is alive","storyRef":"Luke 24:1-12","familyQuestion":"Why is Easter more than a holiday?","youthQuestion":"How does Jesus' resurrection give you hope?","familyActivity":"Read the resurrection account and thank Jesus for new life.","verseRef":"Luke 24:6","verseTemplate":"He is not here, but is [[risen]]"},{"theme":"Learning to listen","storyRef":"1 Samuel 3:1-10","familyQuestion":"What helps our family listen respectfully?","youthQuestion":"How do you recognize wise, biblical advice?","familyActivity":"Read a short Scripture aloud and share what it teaches.","verseRef":"1 Samuel 3:10","verseTemplate":"Speak; for thy servant [[heareth]]."},{"theme":"God sees the heart","storyRef":"1 Samuel 16:1-13","familyQuestion":"What kind of character do we admire?","youthQuestion":"What is the difference between image and character?","familyActivity":"Name a good character quality in each family member.","verseRef":"1 Samuel 16:7","verseTemplate":"For man looketh on the outward appearance, but the LORD looketh on the [[heart]]."},{"theme":"Courage when afraid","storyRef":"1 Samuel 17:32-50","familyQuestion":"How can we support family members who feel afraid?","youthQuestion":"Where do you need God's courage?","familyActivity":"Share one worry and pray for courage together.","verseRef":"Psalm 56:3","verseTemplate":"What time I am afraid, I will [[trust]] in thee."},{"theme":"Being a faithful friend","storyRef":"1 Samuel 18:1-4; 20:35-42","familyQuestion":"How can we be better friends to others?","youthQuestion":"What makes someone a trustworthy friend?","familyActivity":"Send a thoughtful message or card to someone who needs encouragement.","verseRef":"Proverbs 17:17","verseTemplate":"A friend loveth at all [[times]]"},{"theme":"Asking God for wisdom","storyRef":"1 Kings 3:5-14","familyQuestion":"What is one area where our family needs wisdom?","youthQuestion":"Who can help you make wise choices?","familyActivity":"Share a decision and pray for wisdom together.","verseRef":"James 1:5","verseTemplate":"If any of you lack [[wisdom]], let him ask of God"},{"theme":"God cares for us","storyRef":"1 Kings 17:8-16","familyQuestion":"How can we care for someone in need?","youthQuestion":"What helps you remember that God cares for you?","familyActivity":"Choose a practical way to help a neighbor or church member.","verseRef":"1 Peter 5:7","verseTemplate":"Casting all your care upon him; for he [[careth]] for you."},{"theme":"The Holy Spirit helps us","storyRef":"Acts 2:1-21, 37-41","familyQuestion":"What is one way our family can share God's love?","youthQuestion":"How can the Holy Spirit help you live for Jesus?","familyActivity":"Pray for fresh strength to serve and witness for Christ.","verseRef":"Acts 1:8","verseTemplate":"But ye shall receive [[power]], after that the Holy Ghost is come upon you"},{"theme":"Serving with kindness","storyRef":"2 Kings 5:1-14","familyQuestion":"Who in our community could use encouragement?","youthQuestion":"Why can small acts of service matter?","familyActivity":"Choose a simple act of service to do together.","verseRef":"Galatians 6:10","verseTemplate":"As we have therefore opportunity, let us do [[good]] unto all men"},{"theme":"Standing for what is right","storyRef":"Daniel 3:13-28","familyQuestion":"How can we support each other in doing what is right?","youthQuestion":"What pressures can make it hard to stand for Jesus?","familyActivity":"Practice a respectful way to say no to a harmful choice.","verseRef":"Daniel 3:18","verseTemplate":"We will not serve thy [[gods]], nor worship the golden image which thou hast set up."},{"theme":"Prayer as a daily habit","storyRef":"Daniel 6:10-23","familyQuestion":"How can we make prayer part of our normal routine?","youthQuestion":"What might distract you from praying?","familyActivity":"Start a family prayer list and pray for one person each day.","verseRef":"1 Thessalonians 5:17","verseTemplate":"Pray without [[ceasing]]."},{"theme":"God gives second chances","storyRef":"Jonah 1:1-17; 3:1-10","familyQuestion":"How can we help each other make things right?","youthQuestion":"Why can it be difficult to admit a mistake?","familyActivity":"Talk about apologies and thank God for His mercy.","verseRef":"Psalm 86:5","verseTemplate":"For thou, Lord, art good, and ready to [[forgive]]"},{"theme":"Doing God's will","storyRef":"Esther 4:10-17; 7:1-6","familyQuestion":"How can we notice people who need support?","youthQuestion":"When can your voice help someone?","familyActivity":"Pray for people experiencing injustice and choose a safe way to help.","verseRef":"Esther 4:14","verseTemplate":"And who knoweth whether thou art come to the kingdom for such a [[time]] as this?"},{"theme":"Working together","storyRef":"Nehemiah 2:17-18; 4:6; 6:15","familyQuestion":"What strengths does each person bring to our family?","youthQuestion":"How do different talents strengthen a group?","familyActivity":"Complete a household task together and thank everyone for their part.","verseRef":"Ecclesiastes 4:9","verseTemplate":"Two are better than [[one]]; because they have a good reward for their labour."},{"theme":"God knows my needs","storyRef":"John 6:1-13","familyQuestion":"How can we share what God has provided?","youthQuestion":"What can you offer God even if it seems small?","familyActivity":"Collect an item for your church's food or care ministry if needed.","verseRef":"Philippians 4:19","verseTemplate":"But my God shall supply all your [[need]] according to his riches in glory by Christ Jesus."},{"theme":"Peace in life's storms","storyRef":"Mark 4:35-41","familyQuestion":"How can our home become a place of peace?","youthQuestion":"What helps you turn to God when life feels overwhelming?","familyActivity":"Pray about one concern and choose a peaceful way to support one another.","verseRef":"John 14:27","verseTemplate":"Peace I leave with you, my [[peace]] I give unto you"},{"theme":"Loving our neighbors","storyRef":"Luke 10:25-37","familyQuestion":"Who could use our kindness this week?","youthQuestion":"What groups or people are easy to overlook?","familyActivity":"Do a safe, practical act of kindness together.","verseRef":"Matthew 22:39","verseTemplate":"Thou shalt love thy [[neighbour]] as thyself."},{"theme":"God welcomes us home","storyRef":"Luke 15:11-24","familyQuestion":"How do we show compassion after mistakes?","youthQuestion":"Why do people sometimes feel too ashamed to return to God?","familyActivity":"Share a story of mercy and pray for someone who feels far from God.","verseRef":"Luke 15:20","verseTemplate":"His father saw him, and had [[compassion]]"},{"theme":"Faithfulness in small things","storyRef":"Matthew 25:14-30","familyQuestion":"How can we use our abilities to serve God?","youthQuestion":"What does faithfulness look like in your daily life?","familyActivity":"Choose one family responsibility and do it cheerfully together.","verseRef":"Luke 16:10","verseTemplate":"He that is faithful in that which is [[least]] is faithful also in much"},{"theme":"Treasuring God's Kingdom","storyRef":"Matthew 13:44-46","familyQuestion":"What do we want our family to value most?","youthQuestion":"What currently receives most of your attention?","familyActivity":"Discuss how you spend time and choose one faith-building activity.","verseRef":"Matthew 6:21","verseTemplate":"For where your treasure is, there will your [[heart]] be also."},{"theme":"Jesus hears our prayers","storyRef":"Luke 11:1-13","familyQuestion":"How can we pray for each other's needs?","youthQuestion":"What part of the Lord's Prayer speaks to you today?","familyActivity":"Take turns praying one simple sentence for each family member.","verseRef":"Matthew 7:7","verseTemplate":"Ask, and it shall be given you; seek, and ye shall [[find]]"},{"theme":"Kind words bring life","storyRef":"1 Samuel 25:14-35","familyQuestion":"What words make our family feel loved?","youthQuestion":"How can you honor Jesus through your online words?","familyActivity":"Spend a day intentionally speaking kind and encouraging words.","verseRef":"Proverbs 15:1","verseTemplate":"A soft answer turneth away [[wrath]]"},{"theme":"Jesus welcomes children","storyRef":"Mark 10:13-16","familyQuestion":"How can our family welcome others?","youthQuestion":"How can you help someone feel they belong at church?","familyActivity":"Invite someone to church or encourage a family who is new.","verseRef":"Mark 10:14","verseTemplate":"Suffer the little children to come unto me, and [[forbid]] them not"},{"theme":"Learning to worship","storyRef":"Acts 16:22-34","familyQuestion":"What are different ways we can worship together?","youthQuestion":"How can worship affect your attitude in hard times?","familyActivity":"Sing or read a Psalm together and give thanks to God.","verseRef":"Psalm 100:2","verseTemplate":"Serve the LORD with [[gladness]]: come before his presence with singing."},{"theme":"Living with integrity","storyRef":"Genesis 39:7-23","familyQuestion":"How can we make honesty easier in our home?","youthQuestion":"How do you handle pressure to compromise your values?","familyActivity":"Discuss a situation where telling the truth takes courage.","verseRef":"Proverbs 10:9","verseTemplate":"He that walketh [[uprightly]] walketh surely"},{"theme":"Generosity from the heart","storyRef":"Mark 12:41-44","familyQuestion":"What can our family generously share?","youthQuestion":"Why does the attitude behind giving matter?","familyActivity":"Choose a safe, affordable way to bless someone with time or resources.","verseRef":"2 Corinthians 9:7","verseTemplate":"God loveth a cheerful [[giver]]."},{"theme":"Growing through God's Word","storyRef":"Matthew 13:1-9, 18-23","familyQuestion":"How can we grow together as learners of the Bible?","youthQuestion":"What distractions can keep God's Word from taking root?","familyActivity":"Read the parable and discuss one way to practice God's Word.","verseRef":"Matthew 4:4","verseTemplate":"Man shall not live by bread alone, but by every [[word]] that proceedeth out of the mouth of God."},{"theme":"Humility in service","storyRef":"John 13:1-17","familyQuestion":"Which everyday tasks are opportunities to serve?","youthQuestion":"Why is serving without recognition sometimes difficult?","familyActivity":"Each person secretly does a helpful act for another family member.","verseRef":"Mark 10:45","verseTemplate":"For even the Son of man came not to be ministered unto, but to [[minister]]"},{"theme":"Compassion for the overlooked","storyRef":"Mark 10:46-52","familyQuestion":"How can we make people feel welcomed?","youthQuestion":"Who might feel unseen in your school or church?","familyActivity":"Choose one person to encourage as a family.","verseRef":"Colossians 3:12","verseTemplate":"Put on therefore, as the elect of God, holy and beloved, bowels of mercies, [[kindness]]"},{"theme":"Faith that reaches others","storyRef":"Mark 2:1-12","familyQuestion":"How can we share burdens without judging others?","youthQuestion":"What makes it difficult to ask for help?","familyActivity":"Pray for a person facing hardship and offer an appropriate act of care.","verseRef":"Matthew 5:16","verseTemplate":"Let your [[light]] so shine before men"},{"theme":"Honoring God with choices","storyRef":"Daniel 1:8-17","familyQuestion":"How do we encourage godly choices at home?","youthQuestion":"How can you make wise choices when your peers disagree?","familyActivity":"Discuss one family habit that can better reflect your faith.","verseRef":"Romans 12:2","verseTemplate":"Be not conformed to this world: but be ye transformed by the renewing of your [[mind]]"},{"theme":"Growing the fruit of the Spirit","storyRef":"John 15:1-8","familyQuestion":"How can we encourage spiritual growth without judging others?","youthQuestion":"Which fruit of the Spirit is hardest for you right now?","familyActivity":"Choose one fruit to practice intentionally this week.","verseRef":"Galatians 5:22","verseTemplate":"But the fruit of the Spirit is [[love]], joy, peace, longsuffering, gentleness, goodness, faith"},{"theme":"Sharing the good news","storyRef":"Acts 8:26-39","familyQuestion":"How can our family share the good news kindly?","youthQuestion":"What would you say if someone asked why you believe?","familyActivity":"Pray for someone and consider a thoughtful invitation to church.","verseRef":"Matthew 28:19","verseTemplate":"Go ye therefore, and [[teach]] all nations"},{"theme":"Encouraging one another","storyRef":"Acts 9:26-28","familyQuestion":"Who in our church could use some encouragement?","youthQuestion":"What kind of encouragement helps you keep going?","familyActivity":"Write a thank-you note to a teacher, leader or volunteer.","verseRef":"Hebrews 10:24","verseTemplate":"And let us consider one another to provoke unto [[love]] and to good works"},{"theme":"Thankfulness in every season","storyRef":"Luke 17:11-19","familyQuestion":"What are three blessings we can name today?","youthQuestion":"Why do we sometimes forget to express thanks?","familyActivity":"Make a family gratitude list and thank God for each blessing.","verseRef":"Psalm 107:1","verseTemplate":"O give thanks unto the LORD, for he is [[good]]: for his mercy endureth for ever."},{"theme":"Caring for God's people","storyRef":"Acts 9:36-42","familyQuestion":"How can we help people who cannot easily come to church?","youthQuestion":"What needs might people around us have?","familyActivity":"Make cards or participate in a supervised church care ministry project.","verseRef":"Matthew 25:40","verseTemplate":"Inasmuch as ye have done it unto one of the least of these my brethren, ye have done it unto [[me]]."},{"theme":"Hope in God's promises","storyRef":"Luke 2:25-38","familyQuestion":"Where does our family need renewed hope?","youthQuestion":"How do God's promises encourage you while you wait?","familyActivity":"Read Romans 15:13 and pray for hope and strength.","verseRef":"Isaiah 40:31","verseTemplate":"But they that wait upon the LORD shall renew their [[strength]]"},{"theme":"God keeps His Word","storyRef":"Luke 1:26-38","familyQuestion":"What promise or truth about God encourages us?","youthQuestion":"What does it mean to trust God's Word when you are unsure?","familyActivity":"Read Mary's response together and pray for faithful hearts.","verseRef":"Luke 1:37","verseTemplate":"For with God nothing shall be [[impossible]]."},{"theme":"The gift of a Savior","storyRef":"Luke 2:1-20","familyQuestion":"How can we keep Jesus at the center of Christmas?","youthQuestion":"How does God's gift of Jesus change our understanding of love?","familyActivity":"Read Luke 2 together, pray and show love to another person.","verseRef":"Matthew 1:21","verseTemplate":"Thou shalt call his name [[JESUS]]: for he shall save his people from their sins."},{"theme":"Finishing strong and looking ahead","storyRef":"Matthew 28:16-20","familyQuestion":"What would we like to grow in together next year?","youthQuestion":"How has your faith grown this year?","familyActivity":"Share one thing you learned about God and choose a family faith goal.","verseRef":"Philippians 1:6","verseTemplate":"He which hath begun a good work in you will [[perform]] it until the day of Jesus Christ"}]</script>
+<script>
+(() => {
+ 'use strict';
+ const lessons=JSON.parse(document.getElementById('family-data').textContent), $=id=>document.getElementById(id);
+ const START=Date.UTC(2027,0,3),WEEK=604800000;
+ const localDate=new Intl.DateTimeFormat('en-US',{timeZone:'America/Kentucky/Louisville',year:'numeric',month:'numeric',day:'numeric'});
+ const longDate=new Intl.DateTimeFormat('en-US',{timeZone:'UTC',weekday:'long',year:'numeric',month:'long',day:'numeric'});
+ const shortDate=new Intl.DateTimeFormat('en-US',{timeZone:'UTC',month:'short',day:'numeric'});
+ function activeWeek(now=new Date()){
+  const p=Object.fromEntries(localDate.formatToParts(now).filter(x=>x.type!=='literal').map(x=>[x.type,Number(x.value)]));
+  const raw=Math.floor((Date.UTC(p.year,p.month-1,p.day)-START)/WEEK);
+  return {index:Math.max(0,Math.min(lessons.length-1,raw)),phase:raw<0?'preview':raw>=lessons.length?'final':'current'};
+ }
+ let following=true,lastKey='';
+ function display(index,phase){
+  const l=lessons[index],date=longDate.format(new Date(START+index*WEEK));
+  $('week-select').value=String(index);
+  $('family-date').textContent=(phase==='preview'?'Preview for ':phase==='final'?'Final 2027 lesson • ':'Week of ')+date;
+  $('family-theme').textContent=l.theme;
+  $('family-read').textContent=l.storyRef+' together.';
+  $('family-question').textContent=l.familyQuestion;
+  $('family-reflection').textContent=l.youthQuestion;
+  $('family-action').textContent=l.familyActivity;
+  $('memory-verse').textContent='“'+l.verseTemplate.replace(/\[\[(.*?)\]\]/g,'$1')+'”';
+  $('memory-ref').textContent=l.verseRef+' (KJV, verse or excerpt)';
+  $('memory-puzzle').textContent='“'+l.verseTemplate.replace(/\[\[(.*?)\]\]/g,'_____')+'”';
+  $('memory-answer').textContent=(l.verseTemplate.match(/\[\[(.*?)\]\]/)||['',''])[1];
+  $('memory-details').open=false;$('memory-answer-details').open=false;
+ }
+ function update(){if(!following)return;const w=activeWeek(),key=w.index+':'+w.phase;if(key!==lastKey){display(w.index,w.phase);lastKey=key;}}
+ lessons.forEach((_,i)=>$('week-select').append(new Option('Week '+(i+1)+' • '+shortDate.format(new Date(START+i*WEEK)),String(i))));
+ $('week-select').addEventListener('change',()=>{following=false;display(Number($('week-select').value),'archive');});
+ $('current-week').addEventListener('click',()=>{following=true;lastKey='';update();});
+ update();$('week-controls').hidden=false;setInterval(update,60000);
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)update();});
+})();
+</script>
 </body>
 </html>
