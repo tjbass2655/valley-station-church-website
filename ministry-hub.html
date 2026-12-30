@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#112b40">
-<meta name="description" content="Choose an age-appropriate ministry track at Valley Station Church of God, from ages 4-7 to 15-17, or explore family faith resources.">
-<title>Youth &amp; Children's Ministry Hub | Valley Station Church of God</title>
+<meta name="description" content="Choose an age-appropriate ministry track at Valley Station Church of God, from preschool through young adulthood, or explore family faith resources.">
+<title>Children, Youth &amp; Student Ministry Hub | Valley Station Church of God</title>
 <style>
 :root{--navy:#112b40;--deep:#0b2032;--ink:#173149;--gold:#d4af37;--gold-light:#ffe598;--cream:#f6f4ed;--white:#fff;--muted:#506274;--line:#dce2e6;--shadow:0 10px 25px #112b400c}
 *{box-sizing:border-box}
@@ -88,6 +88,20 @@ details p{margin:9px 0 2px!important}
 @media(max-width:960px){.age-cards{grid-template-columns:1fr}.age-card{min-height:0}.age-card p{margin-bottom:5px}.section-heading{align-items:flex-start;flex-direction:column}}
 @media(max-width:650px){.shell{width:calc(100% - 26px)}.hero{padding:34px 0 48px}.header-inner{gap:10px}.church{font-size:.88rem;max-width:205px}.home-link{font-size:.8rem}.entry{margin-top:-20px;padding:16px}.ministry-groups,.weekly-grid,.resource-grid{grid-template-columns:1fr}.group{padding:13px}.age-card{padding:14px}.family-entry{align-items:flex-start;flex-direction:column;padding:15px}.family-entry .button{width:100%}.section-heading{margin-top:29px;gap:10px}.panel{padding:19px}.week-controls{width:100%}.week-controls select{flex:1;min-width:115px}.button{min-height:45px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Six age groups across children's, youth, and young adult ministry. */
+.ministry-groups{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+#children{grid-column:1/-1}
+#children .age-cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+.group.students{background:#f8f1dc;border-color:#e8dbaf}
+.group.students h3,.students .age-label{color:#795b15}
+.students .card-action{color:#785b13}
+.students .age-cards{grid-template-columns:1fr}
+.students .age-card{border-color:#e0d8bc}
+.students .age-card:hover{border-color:#9a7b2e}
+.age-note{margin:10px 0 0;color:var(--muted);font-size:.88rem}
+@media(max-width:960px){#children .age-cards{grid-template-columns:repeat(3,minmax(0,1fr))}.youth .age-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.ministry-groups,#children .age-cards,.youth .age-cards{grid-template-columns:1fr}#children{grid-column:auto}.age-card{min-height:0}}
 </style>
 </head>
 <body>
@@ -100,7 +114,7 @@ details p{margin:9px 0 2px!important}
 </header>
 <div class="hero">
  <div class="shell">
-  <p class="eyebrow">Youth &amp; Children's Ministry</p>
+  <p class="eyebrow">Children, Youth &amp; Student Ministries</p>
   <h1>Building a Faith That<br>Lasts a Lifetime</h1>
   <p class="theme">Explore. Learn. Grow in God's Word.</p>
   <p class="verse">Proverbs 22:6</p>
@@ -114,6 +128,11 @@ details p{margin:9px 0 2px!important}
    <section class="group" id="children" aria-labelledby="children-title">
     <h3 id="children-title">Children's Ministry</h3>
     <div class="age-cards">
+     <a class="age-card" href="preschool-ministry.html">
+      <span class="age-label">Ages 2-4</span><strong>Little Seeds of Faith</strong>
+      <p>Preschool Bible stories, prayers and supervised activities with a caring grown-up.</p>
+      <span class="card-action">Enter ages 2-4 <span aria-hidden="true">→</span></span>
+     </a>
      <a class="age-card" href="children-ministry.html?age=4-7">
       <span class="age-label">Ages 4-7</span><strong>Little Bible Explorers</strong>
       <p>Read-aloud Bible stories, simple games, prayer and hands-on activities.</p>
@@ -141,7 +160,18 @@ details p{margin:9px 0 2px!important}
      </a>
     </div>
    </section>
+   <section class="group students" id="students" aria-labelledby="students-title">
+    <h3 id="students-title">Student &amp; Young Adult Ministry</h3>
+    <div class="age-cards">
+     <a class="age-card" href="student-ministry.html">
+      <span class="age-label">Ages 18-25</span><strong>Faith for Real Life</strong>
+      <p>Adult Bible study, vocation, relationships, independent decisions, service and discipleship.</p>
+      <span class="card-action">Enter ages 18-25 <span aria-hidden="true">→</span></span>
+     </a>
+    </div>
+   </section>
   </div>
+  <p class="age-note">For age 4, choose preschool or Little Bible Explorers according to the child's readiness.</p>
   <article class="family-entry" id="family-resources">
    <div><h3>Family Resource Center</h3><p>Devotionals, parenting guides, prayer activities and resources for growing in faith at home.</p></div>
    <a class="button" href="family-resources.html">Explore family resources →</a>
@@ -185,26 +215,15 @@ details p{margin:9px 0 2px!important}
    <article class="panel resource-card" id="learning-center"><h3>Digital Bible Learning Center</h3><p>Explore the shared collection of printable and interactive Bible studies for children and youth.</p><a class="button secondary" href="bible-learning.html">Open Bible studies →</a></article>
   </div>
  </section>
-<section id="ministry-leadership">
-  <div class="section-heading">
-    <h2>Ministry Leader Resource Center</h2>
-  </div>
-
+ <section id="ministry-leadership" aria-labelledby="leaders-title">
+  <div class="section-heading"><h2 id="leaders-title">Ministry Leader Resource Center</h2></div>
   <article class="panel">
-    <h3>Authorized Ministry Leadership Only</h3>
-
-    <p>Access weekly teaching plans, classroom activities,
-    printable student handouts and leadership resources
-    for all four ministry age groups.</p>
-
-    <a class="button"
-       href="https://vscog-ministry-leadership.tjbass2655.workers.dev/">
-      &#128274; Ministry Leadership Login
-    </a>
-
-    <p><small>Approved email address required.</small></p>
+   <h3>Authorized Ministry Leadership Only</h3>
+   <p>Access weekly teaching plans, classroom activities, printable student handouts and leadership resources for all six ministry age groups.</p>
+   <a class="button" href="https://vscog-ministry-leadership.tjbass2655.workers.dev/">&#128274; Ministry Leadership Login</a>
+   <p style="margin-top:10px"><small>Approved email address required.</small></p>
   </article>
-</section>
+ </section>
 </main>
 <footer class="footer">
  <div class="shell">
