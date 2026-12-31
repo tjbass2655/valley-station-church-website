@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f8f4e8">
+<meta name="description" content="Little Seeds of Faith Bible Storybook for ages 2–4, Valley Station Church of God. A gentle, interactive Bible learning experience.">
+<title>Little Seeds Bible Storybook | Valley Station Church of God</title>
+<style>
+:root{--ink:#234137;--muted:#537066;--paper:#fffdf6;--cream:#f8f4e8;--green:#387b5b;--light:#e7f1db;--border:#dddfd0;--gold:#f4cc72;--shadow:0 12px 36px #33524412}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif;font-size:16px;line-height:1.5}
+button,a{-webkit-tap-highlight-color:transparent;font:inherit}
+button{cursor:pointer;color:inherit}
+button:focus-visible,a:focus-visible{outline:4px solid #a14e11;outline-offset:4px}
+button:disabled{cursor:default}
+a{color:inherit}
+header{background:var(--paper);border-bottom:1px solid var(--border)}
+.top{max-width:1050px;margin:auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:14px;line-height:1.3}
+.brand-symbol{background:var(--light);width:47px;height:47px;display:grid;place-items:center;border-radius:16px;font-size:28px;flex:none}
+.home-link{min-height:44px;display:inline-flex;align-items:center;text-decoration:none;font-weight:700;text-align:right;font-size:13px;gap:6px}
+main{max-width:1050px;margin:auto;padding:26px 20px 45px}
+[hidden]{display:none!important}
+h1,h2,h3,p{margin:0}
+.hero{position:relative;overflow:hidden;background:#e2edd7;border:1px solid #cbdcbb;border-radius:28px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;min-height:270px;padding:32px 32px 32px 38px;box-shadow:var(--shadow);gap:16px}
+.eyebrow{color:#3b6650;font-size:13px;text-transform:uppercase;letter-spacing:1.4px;font-weight:900;margin-bottom:9px}
+h1{font-size:clamp(34px,5.8vw,58px);line-height:1.03;letter-spacing:-1.6px;max-width:540px}
+.hero-description{font-size:clamp(17px,2.3vw,21px);max-width:490px;margin-top:15px;line-height:1.45;color:#426452}
+.hero-art{height:205px;border:3px solid #f8fbef;background:#fcf9ea;border-radius:90px 130px 100px 120px;display:grid;place-content:center;text-align:center;position:relative;box-shadow:0 8px 25px #2d543421;min-width:0}
+.hero-art .sprout{font-size:clamp(76px,11vw,118px);line-height:1.15;filter:drop-shadow(0 8px 0 #dbe5c7)}
+.hero-art .sparkle{position:absolute;font-size:35px;top:18px;right:18px}
+.hero-art .flower{position:absolute;font-size:32px;bottom:12px;left:21px}
+.hero-art .book{font-size:45px;line-height:.8}
+.section-head{margin:32px 0 15px;display:flex;gap:10px;justify-content:space-between;align-items:end}
+.section-head h2{font-size:27px;line-height:1.2}
+.section-head p{font-size:14px;color:var(--muted)}
+.story-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.story-card{background:var(--paper);border:2px solid transparent;border-radius:23px;box-shadow:var(--shadow);padding:10px;display:flex;flex-direction:column;align-items:stretch;text-align:left;min-width:0;transition:transform .15s,border-color .15s}
+.story-card:hover{transform:translateY(-3px);border-color:#a6ba95}
+.card-art{display:grid;place-items:center;border-radius:15px;min-height:132px;font-size:63px;overflow:hidden}
+.creation{background:#dcebc3}.noah{background:#cde9f4}.children{background:#ffe4c2}.shepherd{background:#e7dff4}
+.card-info{padding:12px 5px 7px;display:flex;flex-direction:column;flex:1}
+.card-title{font-weight:900;font-size:19px;line-height:1.2}
+.card-ref{font-size:13px;color:var(--muted);margin:4px 0 10px}
+.card-action{margin-top:auto;color:#286446;font-weight:800;font-size:15px;display:flex;align-items:center;justify-content:space-between}
+.card-action span{font-size:22px}
+.grownup{margin-top:24px;border:1px solid var(--border);border-radius:19px;background:var(--paper);padding:14px 18px;color:#4e665c}
+.grownup summary{font-weight:800;color:var(--ink);cursor:pointer;min-height:30px}
+.grownup p{font-size:14px;padding:8px 0 3px}
+.reader{max-width:760px;margin:auto}
+.reader-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+.back{border:1px solid #cad9c8;border-radius:14px;padding:10px 15px;background:var(--paper);font-weight:800;min-height:48px}
+.story-heading{text-align:right;line-height:1.2}
+.story-heading h2{font-size:clamp(19px,3.5vw,25px)}
+.story-heading p{font-size:13px;color:var(--muted);margin-top:5px}
+.progress{height:10px;background:#dfe5d8;border-radius:20px;overflow:hidden;margin-bottom:18px}
+.progress-fill{display:block;height:100%;background:var(--green);border-radius:20px;transition:width .3s}
+.page{background:var(--paper);border:1px solid var(--border);border-radius:26px;padding:18px;box-shadow:var(--shadow)}
+.scene{position:relative;height:clamp(165px,36vw,270px);display:flex;align-items:center;justify-content:center;gap:12px;overflow:hidden;border-radius:18px;background:#e7efd9;isolation:isolate}
+.scene::before,.scene::after{content:"";position:absolute;z-index:-1;border-radius:50%;opacity:.65}
+.scene::before{width:240px;height:240px;background:#fff9;top:-115px;right:-40px}
+.scene::after{width:300px;height:130px;background:#ffffff5c;bottom:-80px;left:-40px}
+.scene.sky{background:linear-gradient(#c4e7f2 0 69%,#d9edb7 69% 100%)}
+.scene.water{background:linear-gradient(#d3e8f5 0 52%,#9bd4e7 52% 100%)}
+.scene.warm{background:linear-gradient(#f9ebcb 0 72%,#f1d9ad 72% 100%)}
+.scene.meadow{background:linear-gradient(#ddedd8 0 60%,#abd293 60% 100%)}
+.scene.twilight{background:linear-gradient(#c9c7e6,#f4e2e4)}
+.scene-icon{font-size:clamp(48px,9vw,92px);line-height:1.12;filter:drop-shadow(0 5px 2px #2b523621);display:block;position:relative}
+.scene-icon:nth-child(2){font-size:clamp(70px,14vw,135px)}
+.scene-caption{font-size:clamp(23px,4.5vw,32px);font-weight:900;line-height:1.24;text-align:center;padding:21px 12px 12px}
+.listen-row{display:flex;justify-content:center;margin:0 0 16px}
+.listen{background:#e5f0dc;border:2px solid #c5dcad;border-radius:15px;font-weight:900;min-height:54px;padding:9px 18px;color:#26583e;font-size:18px;display:inline-flex;align-items:center;gap:9px}
+.listen.is-speaking{background:#f6e4af;border-color:#e6c664;color:#614416}
+.game{border-top:1px solid var(--border);padding:18px 4px 4px;text-align:center}
+.game h3{font-size:20px;line-height:1.35}
+.choices{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:14px}
+.choice{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:106px;min-height:102px;flex:1 1 105px;max-width:190px;border:2px solid #c9d7c6;background:#f5f7ed;border-radius:18px;padding:8px 5px;font-size:15px;font-weight:800}
+.choice .choice-emoji{font-size:46px;line-height:1.2}
+.choice:hover{border-color:#679775;background:#e9f2e3}
+.choice.correct{border-color:#387b5b;background:#e2f4d8}
+.choice.try{border-color:#c69449;background:#fff5d8}
+.feedback{min-height:31px;margin-top:13px;font-weight:800;font-size:17px;color:#286446}
+.feedback.retry{color:#875b22}
+.nav{display:flex;justify-content:space-between;gap:12px;margin-top:18px}
+.nav button,.primary{border:0;border-radius:15px;min-height:56px;padding:12px 20px;font-size:18px;font-weight:900}
+.nav .previous{background:#e7eade;color:#385141}
+.nav .previous:disabled{opacity:.45}
+.nav .next,.primary{background:var(--green);color:white;box-shadow:0 5px 0 #286347}
+.nav .next:active,.primary:active{transform:translateY(3px);box-shadow:0 2px 0 #286347}
+.result{text-align:center;padding:24px}
+.result-icon{font-size:85px;line-height:1.2}
+.result h2{font-size:clamp(28px,5vw,38px);line-height:1.15;margin:14px 0 10px}
+.result .truth{font-size:25px;font-weight:800;color:#387b5b;margin:4px 0 18px}
+.prayer{background:#f5f0dd;padding:20px;border-radius:18px;margin:18px 0;text-align:center}
+.prayer h3{font-size:19px}
+.prayer p{font-size:21px;margin:8px 0 15px}
+.result-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.result-actions .back{font-size:17px}
+#speech-note{color:#755324;text-align:center;font-size:14px;margin:8px 0;min-height:0}
+footer{text-align:center;font-size:13px;color:#617467;padding:5px 20px 25px}
+footer a{font-weight:800}
+@media(max-width:780px){.story-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:26px}.card-art{min-height:120px}}
+@media(max-width:520px){main{padding:16px 13px 30px}.top{padding:10px 13px}.brand{font-size:13px}.brand-symbol{width:42px;height:42px}.home-link{font-size:12px}.hero{grid-template-columns:1fr;gap:16px;padding:23px;border-radius:23px;min-height:0}.hero-art{height:138px;max-width:230px;width:100%;justify-self:center}.hero-art .sprout{font-size:72px}.hero-art .book{font-size:32px}.hero-art .sparkle,.hero-art .flower{font-size:25px}.section-head{margin:24px 0 12px;display:block}.section-head h2{font-size:24px}.section-head p{margin-top:4px}.story-grid{gap:10px}.story-card{padding:8px;border-radius:17px}.card-art{min-height:100px;font-size:54px}.card-info{padding:10px 4px 5px}.card-title{font-size:17px}.card-ref{font-size:12px}.page{padding:10px;border-radius:20px}.scene{border-radius:13px;gap:5px}.scene-icon:nth-child(2){font-size:clamp(70px,20vw,110px)}.scene-icon{font-size:clamp(43px,13vw,70px)}.scene-caption{padding:18px 10px 12px}.game{padding:14px 3px 0}.choices{gap:7px}.choice{min-width:76px;min-height:90px;font-size:13px}.choice .choice-emoji{font-size:37px}.reader-top{margin-bottom:13px}.nav button{font-size:16px;padding:10px 16px}.result{padding:19px 12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="top">
+<a class="brand" href="https://myvscog.org/" aria-label="Valley Station Church of God website"><span class="brand-symbol" aria-hidden="true">🌱</span><span>Valley Station<br>Church of God</span></a>
+<a class="home-link" href="https://myvscog.org/">↖ Church website</a>
+</div></header>
+<main>
+<section id="library-view" aria-labelledby="main-title">
+<div class="hero">
+<div><p class="eyebrow">Little Seeds of Faith · Ages 2–4</p><h1 id="main-title" tabindex="-1">Little Seeds<br>Bible Storybook</h1><p class="hero-description">Little hearts can grow a big faith. Pick a story, listen, and discover God's love together!</p></div>
+<div class="hero-art" aria-hidden="true"><span class="sparkle">⭐</span><span class="sprout">🌱</span><span class="book">📖</span><span class="flower">🌼</span></div>
+</div>
+<div class="section-head"><h2>Choose a Bible story</h2><p>Tap a picture to begin.</p></div>
+<div class="story-grid" id="story-list"></div>
+<details class="grownup"><summary>For parents and teachers</summary><p>Read with your little one. Tap “Read to me” to use your device's voice, or read the words aloud yourself. Invite your child to point, tap, speak or act out the story. No sign-in, microphone, personal information or progress storage is required. The stories use short, child-friendly summaries of the listed Bible passages.</p></details>
+<noscript><p class="grownup">Please enable JavaScript to open the interactive stories.</p></noscript>
+</section>
+<section id="reader-view" class="reader" hidden aria-labelledby="reader-title">
+<div class="reader-top"><button class="back" id="return-button" type="button">‹ All stories</button><div class="story-heading"><h2 id="reader-title" tabindex="-1"></h2><p id="page-counter"></p></div></div>
+<div class="progress" role="progressbar" id="progress" aria-label="Story progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span class="progress-fill" id="progress-fill"></span></div>
+<article class="page" id="page-view">
+<div class="scene" id="scene" role="img" aria-label=""></div>
+<p class="scene-caption" id="page-text" tabindex="-1"></p>
+<div class="listen-row"><button class="listen" id="listen-button" type="button">🔊 Read to me</button></div>
+<div class="game" id="game"><h3 id="question"></h3><div class="choices" id="choices"></div><p class="feedback" id="feedback" role="status" aria-live="polite"></p></div>
+</article>
+<p id="speech-note" role="status" aria-live="polite"></p>
+<div class="nav" id="page-navigation"><button class="previous" id="previous-button" type="button">‹ Back</button><button class="next" id="next-button" type="button">Next ›</button></div>
+<article class="page result" id="result-view" hidden>
+<div class="result-icon" aria-hidden="true">🌟</div><h2 id="result-title" tabindex="-1">You finished the story!</h2>
+<p class="truth" id="truth"></p>
+<div class="prayer"><h3>Let's pray together</h3><p id="prayer-text"></p><button class="listen" id="prayer-button" type="button">🔊 Read our prayer</button></div>
+<div class="result-actions"><button class="back" id="again-button" type="button">Read again</button><button class="primary" id="choose-button" type="button">More stories ›</button></div>
+</article>
+</section>
+</main>
+<footer>Building a Faith That Lasts a Lifetime<br>Valley Station Church of God · <a href="https://myvscog.org/">myvscog.org</a></footer>
+<script>
+"use strict";
+// Each story is an independent, original, child-friendly retelling.
+const stories=[
+{id:"creation",title:"God Made Everything",reference:"Genesis 1",art:"🌎",style:"creation",truth:"God made me, and He loves me!",prayer:"Dear God, thank You for making the beautiful world and for making me. Amen.",pages:[
+{scene:"sky",icons:["☁️","☀️","☁️"],alt:"The sun shining in a blue sky",words:"God made the light and the beautiful sky.",ask:"Can you find the sun?",choices:[["☀️","Sun",true],["🌳","Tree",false],["🐟","Fish",false]]},
+{scene:"meadow",icons:["🌷","🌳","🌻"],alt:"A tree and colorful flowers",words:"God made trees, flowers and growing things.",ask:"Which picture shows a flower?",choices:[["🐶","Dog",false],["🌷","Flower",true],["🌙","Moon",false]]},
+{scene:"water",icons:["🐟","🐬","🐠"],alt:"Fish and a dolphin in the water",words:"God made the animals, even the ones that swim!",ask:"Tap the fish.",choices:[["🍎","Apple",false],["🐦","Bird",false],["🐟","Fish",true]]},
+{scene:"warm",icons:["🌼","🧒","💛"],alt:"A child and a heart beside a flower",words:"God made people, too. God made you, and you are special!",ask:"Find the heart to remember God's love.",choices:[["⭐","Star",false],["💛","Heart",true],["🐢","Turtle",false]]}
+]},
+{id:"noah",title:"Noah Listens to God",reference:"Genesis 6–9",art:"🌈",style:"noah",truth:"I can listen to God and obey.",prayer:"Dear God, help me listen and obey. Thank You for keeping Your promises. Amen.",pages:[
+{scene:"meadow",icons:["🪵","🧔🏽","🔨"],alt:"Noah, a wooden log and a hammer",words:"God told Noah to build a big boat. Noah listened to God.",ask:"Find the hammer Noah could use.",choices:[["🔨","Hammer",true],["🍌","Banana",false],["🦋","Butterfly",false]]},
+{scene:"warm",icons:["🦒","🛶","🐘"],alt:"A giraffe and an elephant beside a boat",words:"Noah and his family brought the animals into the big boat, called an ark.",ask:"Can you find the elephant?",choices:[["🐱","Cat",false],["🐘","Elephant",true],["🐦","Bird",false]]},
+{scene:"water",icons:["🌧️","🚢","🌧️"],alt:"A large boat floating in the rain",words:"Rain fell, and the ark floated on the water. God kept Noah and his family safe.",ask:"What fell from the sky?",choices:[["🌷","Flowers",false],["🍎","Apples",false],["🌧️","Rain",true]]},
+{scene:"sky",icons:["🌤️","🌈","🕊️"],alt:"A rainbow shining in the sky",words:"A rainbow reminded Noah of God's promise. God keeps His promises!",ask:"Tap the rainbow.",choices:[["🌈","Rainbow",true],["🌻","Flower",false],["🐱","Cat",false]]}
+]},
+{id:"children",title:"Jesus Welcomes Children",reference:"Mark 10:13–16",art:"💛",style:"children",truth:"Jesus loves children. Jesus loves me!",prayer:"Dear Jesus, thank You for loving me. Help me love others, too. Amen.",pages:[
+{scene:"warm",icons:["👩🏽","🧒🏻","👨🏾"],alt:"A child with family members",words:"Some families brought little children to see Jesus.",ask:"Find the little child.",choices:[["🐑","Sheep",false],["🧒🏻","Child",true],["🌳","Tree",false]]},
+{scene:"meadow",icons:["🧒🏽","🤲","👧🏻"],alt:"Children welcomed with open hands",words:"Jesus said the children could come to Him. He was happy to welcome them.",ask:"Which picture shows open hands?",choices:[["🤲","Open hands",true],["🍎","Apple",false],["☀️","Sun",false]]},
+{scene:"warm",icons:["👦🏼","💛","👧🏾"],alt:"Two children with a large heart between them",words:"Jesus blessed the children. Jesus loves you, too!",ask:"Tap the heart to remember Jesus loves you.",choices:[["🌈","Rainbow",false],["🐠","Fish",false],["💛","Heart",true]]}
+]},
+{id:"shepherd",title:"The Good Shepherd",reference:"Luke 15:3–7",art:"🐑",style:"shepherd",truth:"God cares for every one of us.",prayer:"Dear Jesus, thank You for caring for me. Help me remember that I am never forgotten. Amen.",pages:[
+{scene:"meadow",icons:["🐑","🐑","🐑"],alt:"Three little sheep in a green meadow",words:"Jesus told a story about a shepherd who cared for his sheep.",ask:"Which animal did the shepherd care for?",choices:[["🐘","Elephant",false],["🐑","Sheep",true],["🐟","Fish",false]]},
+{scene:"twilight",icons:["🌳","🐑","🌳"],alt:"A little sheep away from its flock",words:"One little sheep wandered away. The shepherd went to look for it.",ask:"Help the shepherd find the little sheep.",choices:[["🐑","Sheep",true],["🦋","Butterfly",false],["🌙","Moon",false]]},
+{scene:"meadow",icons:["🌷","🐑","💛"],alt:"A little sheep safely found beside a heart",words:"The shepherd found the sheep and was very happy. God cares for us, too!",ask:"Tap the heart to remember God's care.",choices:[["☁️","Cloud",false],["💛","Heart",true],["🌈","Rainbow",false]]}
+]}
+];
+const $=id=>document.getElementById(id);
+let story=null,pageIndex=0,finished=false,speechToken=0,speaking=false;
+const speechSupported=typeof window.speechSynthesis!=="undefined"&&typeof window.SpeechSynthesisUtterance!=="undefined";
+function node(tag,className,text){const el=document.createElement(tag);if(className)el.className=className;if(text!==undefined)el.textContent=text;return el;}
+function safeFocus(el){try{el.focus({preventScroll:true});}catch{el.focus();}}
+function scrollTop(){window.scrollTo({top:0,behavior:"instant"});}
+function resetSpeechButtons(){ $("listen-button").textContent="🔊 Read to me";$("prayer-button").textContent="🔊 Read our prayer";for(const id of ["listen-button","prayer-button"]){$(id).classList.remove("is-speaking");$(id).setAttribute("aria-pressed","false");}}
+function stopSpeaking(){speechToken++;speaking=false;if(speechSupported)window.speechSynthesis.cancel();resetSpeechButtons();}
+function speak(text,button){if(speaking){stopSpeaking();return;}if(!speechSupported){$("speech-note").textContent="Read-aloud is not available on this device. A grown-up can read with you.";return;}stopSpeaking();$("speech-note").textContent="";const token=++speechToken;const utterance=new SpeechSynthesisUtterance(text);utterance.lang="en-US";utterance.rate=.85;utterance.pitch=1.05;speaking=true;button.textContent="■ Stop reading";button.classList.add("is-speaking");button.setAttribute("aria-pressed","true");utterance.onend=()=>{if(token===speechToken){speaking=false;resetSpeechButtons();}};utterance.onerror=()=>{if(token===speechToken){speaking=false;resetSpeechButtons();$("speech-note").textContent="Voice playback could not start. A grown-up can read the story aloud.";}};try{window.speechSynthesis.speak(utterance);}catch{speaking=false;resetSpeechButtons();$("speech-note").textContent="Voice playback is unavailable. A grown-up can read the story aloud.";}}
+function showLibrary(){stopSpeaking();story=null;finished=false;$("reader-view").hidden=true;$("library-view").hidden=false;$("speech-note").textContent="";scrollTop();safeFocus($("main-title"));}
+function startStory(selected){stopSpeaking();story=selected;pageIndex=0;finished=false;$("library-view").hidden=true;$("reader-view").hidden=false;renderPage();scrollTop();safeFocus($("reader-title"));}
+function renderPage(){stopSpeaking();finished=false;$("result-view").hidden=true;$("page-view").hidden=false;$("page-navigation").hidden=false;$("speech-note").textContent="";const page=story.pages[pageIndex];$("reader-title").textContent=story.title;$("page-counter").textContent="Page "+(pageIndex+1)+" of "+story.pages.length;const percent=Math.round((pageIndex+1)/story.pages.length*100);$("progress-fill").style.width=percent+"%";$("progress").setAttribute("aria-valuenow",String(percent));$("scene").className="scene "+page.scene;$("scene").setAttribute("aria-label",page.alt);$("scene").replaceChildren();for(const emoji of page.icons){const icon=node("span","scene-icon",emoji);icon.setAttribute("aria-hidden","true");$("scene").append(icon);}$("page-text").textContent=page.words;$("question").textContent=page.ask;$("choices").replaceChildren();$("feedback").textContent="";$("feedback").className="feedback";for(const [emoji,label,correct] of page.choices){const button=node("button","choice");button.type="button";button.setAttribute("aria-label",label);button.setAttribute("aria-pressed","false");const picture=node("span","choice-emoji",emoji);picture.setAttribute("aria-hidden","true");button.append(picture,node("span","choice-label",label));button.addEventListener("click",()=>{for(const sibling of $("choices").children){sibling.classList.remove("correct","try");sibling.setAttribute("aria-pressed","false");}button.classList.add(correct?"correct":"try");button.setAttribute("aria-pressed","true");$("feedback").className=correct?"feedback":"feedback retry";$("feedback").textContent=correct?"🌟 You found it! Great job!":"Good try! Let's try again.";});$("choices").append(button);}$("previous-button").disabled=pageIndex===0;$("next-button").textContent=pageIndex===story.pages.length-1?"Finish ›":"Next ›";}
+function showResult(){stopSpeaking();finished=true;$("page-view").hidden=true;$("page-navigation").hidden=true;$("result-view").hidden=false;$("page-counter").textContent="Story complete!";$("progress-fill").style.width="100%";$("progress").setAttribute("aria-valuenow","100");$("truth").textContent=story.truth;$("prayer-text").textContent=story.prayer;$("speech-note").textContent="";scrollTop();safeFocus($("result-title"));}
+function buildLibrary(){for(const item of stories){const card=node("button","story-card");card.type="button";card.setAttribute("aria-label","Read "+item.title+", "+item.reference);const art=node("span","card-art "+item.style,item.art);art.setAttribute("aria-hidden","true");const info=node("span","card-info");const action=node("span","card-action","Read story");action.append(node("span",null,"›"));info.append(node("span","card-title",item.title),node("span","card-ref",item.reference),action);card.append(art,info);card.addEventListener("click",()=>startStory(item));$("story-list").append(card);}}
+$("return-button").addEventListener("click",showLibrary);
+$("choose-button").addEventListener("click",showLibrary);
+$("again-button").addEventListener("click",()=>{if(story)startStory(story);});
+$("previous-button").addEventListener("click",()=>{if(story&&pageIndex>0){pageIndex--;renderPage();scrollTop();safeFocus($("page-text"));}});
+$("next-button").addEventListener("click",()=>{if(!story)return;if(pageIndex+1<story.pages.length){pageIndex++;renderPage();scrollTop();safeFocus($("page-text"));}else showResult();});
+$("listen-button").addEventListener("click",()=>{if(story&&!finished){const p=story.pages[pageIndex];speak(p.words+" "+p.ask,$("listen-button"));}});
+$("prayer-button").addEventListener("click",()=>{if(story&&finished)speak(story.prayer,$("prayer-button"));});
+window.addEventListener("pagehide",stopSpeaking);
+document.addEventListener("visibilitychange",()=>{if(document.hidden)stopSpeaking();});
+buildLibrary();resetSpeechButtons();
+</script>
+</body>
+</html>
