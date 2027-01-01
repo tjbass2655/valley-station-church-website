@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#112b40">
+<meta name="description" content="Real Adult Ministry (RAMS), ages 25-55. Daily Scripture, practical life planning and support for faith, family, work and service at Valley Station Church of God.">
+<title>One Day at a Time | Real Adult Ministry | Valley Station Church of God</title>
+<style>
+:root{--navy:#112b40;--deep:#0c2233;--ink:#183247;--muted:#4f6370;--gold:#c59d2b;--light-gold:#fff0c1;--cream:#f6f4ed;--white:#fff;--line:#d9e1e2;--green:#28634e;--radius:16px;--shadow:0 8px 28px #102c4009}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:var(--cream);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:inherit;text-underline-offset:3px}button,input,textarea,select{font:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #b18012;outline-offset:3px}
+.skip{position:absolute;top:-100px;left:12px;padding:12px;background:#fff;color:var(--navy);z-index:10}.skip:focus{top:12px}
+.shell{width:min(1200px,calc(100% - 36px));margin-inline:auto}
+header{background:var(--deep);color:white;border-bottom:3px solid var(--gold)}.header-inner{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:16px 0}.brand{font-weight:760;text-decoration:none;line-height:1.25}.header-links{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.93rem}.header-links a{color:#ffe3a1}
+.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 84% 0%,#4b6d74 0,transparent 55%),linear-gradient(118deg,#112b40 2%,#193c51 72%,#2f4c52 100%);color:white;padding:clamp(36px,7vw,76px) 0 clamp(44px,8vw,83px)}
+.hero-layout{display:grid;grid-template-columns:1.45fr .85fr;align-items:center;gap:40px}
+.eyebrow{font-size:.8rem;line-height:1.35;font-weight:780;letter-spacing:.09em;text-transform:uppercase;color:#785800;margin:0 0 10px}
+.hero .eyebrow{color:#ffdf8a}
+h1,h2,h3{line-height:1.2;letter-spacing:-.02em;margin:0 0 .6em}h1{font-size:clamp(2.75rem,6.8vw,5rem);letter-spacing:-.055em;max-width:13ch;line-height:1.02}
+.hero-copy{font-size:clamp(1.05rem,2vw,1.2rem);max-width:620px;margin:1.2em 0 1.4em;color:#e6eef1}
+.hero-verse{border-left:3px solid #e7c76c;padding:10px 0 10px 23px;margin:0;color:#f8f3e7;font:italic clamp(1.24rem,2.6vw,1.75rem)/1.5 Georgia,serif}
+.hero-verse cite{display:block;font:620 .84rem/1.5 system-ui;color:#ffdf8a;margin-top:14px;letter-spacing:.04em}
+h2{font-size:clamp(1.5rem,3vw,2.13rem)}h3{font-size:1.12rem}
+p{margin:.55em 0 1em}
+.button,button.primary{display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;border-radius:9px;border:1px solid transparent;padding:12px 18px;background:var(--navy);color:white;font-weight:720;cursor:pointer;min-height:46px;text-align:center;line-height:1.3}
+.hero .button{background:#f0cb57;color:var(--deep);box-shadow:0 5px 12px #0002}
+.button:hover,button.primary:hover{filter:brightness(1.12)}.button.secondary,button.secondary{background:white;color:var(--navy);border:1px solid #c8d2d4}
+button.secondary{display:inline-flex;align-items:center;justify-content:center;border-radius:9px;font-weight:700;min-height:44px;cursor:pointer;padding:10px 13px}
+button.text-action{color:var(--ink);border:0;background:none;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:10px}
+.quicknav{background:#fff;border-bottom:1px solid var(--line)}.quicknav .shell{display:flex;align-items:center;flex-wrap:wrap;gap:6px 24px;padding:10px 0}.quicknav a{font-size:.94rem;font-weight:700;padding:7px 0;text-decoration:none}.quicknav a:hover{text-decoration:underline}
+main{padding:35px 0 58px}.section{scroll-margin-top:16px;margin:0 0 40px}
+.section-lead{color:var(--muted);max-width:780px;margin-top:-3px}
+.panel{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(18px,3vw,30px);box-shadow:var(--shadow)}
+.daily-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.43fr);gap:22px;align-items:start}
+.daily-left{display:grid;gap:18px}
+.day-picker{display:flex;gap:10px;align-items:end;flex-wrap:wrap;margin:0 0 18px}
+.day-picker label{display:block;font-weight:700;font-size:.9rem;margin:0 0 5px}.day-picker>div{min-width:170px;flex:1}
+input[type=date],input[type=text],textarea{border:1px solid #c6d2d6;border-radius:8px;color:var(--ink);background:#fff;width:100%;min-height:44px;padding:10px 12px}
+input[type=date]{width:100%;font-weight:650;max-width:100%}
+.small{font-size:.85rem;color:var(--muted)}
+.date-title{font-size:.93rem;font-weight:720;color:var(--muted);margin:0 0 10px}
+.devotional{border-top:4px solid var(--gold)}
+.reading{background:#f5f1e4;padding:16px;border-radius:10px;margin:0 0 14px}
+.reading blockquote{font:italic 1.18rem/1.55 Georgia,serif;margin:0 0 7px;color:var(--navy)}
+.reading cite{font:700 .84rem/1.4 system-ui;font-style:normal;color:#6b551d}
+.label-title{font-weight:760;color:var(--navy);display:block;font-size:.91rem;margin-bottom:4px}
+.prayer{border-left:3px solid var(--gold);padding:2px 0 2px 13px;margin:17px 0 0;color:#3c515e}
+.rhythm{display:grid;gap:14px}.rhythm>div{border-bottom:1px solid #e1e6e6;padding-bottom:12px}.rhythm>div:last-child{border:0;padding:0}.rhythm strong{display:block;color:#785800}.rhythm p{margin:5px 0 0}
+.planner h2{margin-bottom:6px}.subline{color:var(--muted);margin-top:0}
+fieldset{border:0;padding:0;margin:21px 0 0;min-width:0}legend{font-weight:775;font-size:1.04rem;padding:0;margin-bottom:10px;letter-spacing:-.01em;color:var(--navy)}
+.priority{display:grid;grid-template-columns:27px minmax(0,1fr);align-items:center;gap:10px;margin-bottom:9px}
+.priority label{display:block;text-align:center;color:#785800;font-weight:750}
+.input-label{display:block;font-size:.92rem;font-weight:700;margin-bottom:5px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}.fields>div{min-width:0}textarea{resize:vertical;min-height:82px}.wide{grid-column:1/-1}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.check{display:flex;gap:10px;align-items:center;cursor:pointer;background:#f6f8f6;padding:10px;border:1px solid #dce5df;border-radius:9px;min-height:46px;font-size:.93rem}
+input[type=checkbox]{width:19px;height:19px;margin:0;accent-color:var(--green);flex-shrink:0}
+.check-count{font-size:.83rem;color:var(--green);font-weight:720;margin:10px 0 5px}
+.plan-actions{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin:20px 0 6px}
+.status{min-height:1.5em;font-size:.85rem;color:var(--green);font-weight:700;margin:6px 0 0}
+.message{font-size:.84rem;background:#f5f1e4;border:1px solid #e4dac0;padding:11px 13px;border-radius:9px;margin-top:14px;color:#514625;line-height:1.5}
+.life-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}.life-card{display:flex;flex-direction:column;gap:8px}.life-card .area{font-size:.76rem;color:#785800;font-weight:750;text-transform:uppercase;letter-spacing:.075em;margin:0}.life-card h3{font-size:1.23rem;margin:0}.life-card p{margin:0;color:var(--muted)}.life-card ul{padding-left:19px;margin:4px 0 0}.life-card li{margin:6px 0}.life-card .ref{margin-top:auto;padding-top:7px;color:#785800;font-size:.85rem;font-weight:700}
+.week-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px}.week-list{list-style:none;padding:0;margin:12px 0 0}.week-list li{display:grid;grid-template-columns:minmax(95px,.32fr) 1fr;gap:14px;border-top:1px solid var(--line);padding:11px 0}.week-list li:first-child{border:0}.week-list li.current{background:#f4f0de;border-radius:8px;padding:11px 10px;border-top-color:transparent}.week-list strong{color:var(--navy)}
+.callout{background:#112b40;color:white;border:0;box-shadow:none}.callout .eyebrow{color:#ffdf8a}.callout p{color:#e0e9ec}.callout ul{padding-left:20px}.callout .button{background:#f0cb57;color:var(--deep)}
+.connect-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}.connect-layout ul{padding-left:20px}.connect-layout li{margin-bottom:10px}.link-list{display:grid;gap:10px;margin-top:16px}.link-list a{text-decoration:none;border:1px solid var(--line);padding:14px 15px;border-radius:9px;font-weight:720;display:block}.link-list a:hover{background:#f8f4e9}.link-list span{display:block;font-size:.83rem;font-weight:450;color:var(--muted)}
+footer{padding:26px 0 32px;background:#0c2233;color:#e0eaed;text-align:center;border-top:3px solid var(--gold)}footer p{margin:4px 0}footer a{color:#ffe3a1}
+.print-sheet{display:none}
+@media(max-width:880px){.hero-layout{grid-template-columns:1fr;gap:24px}.hero-verse{max-width:600px}.daily-grid,.week-grid{grid-template-columns:1fr}.life-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:570px){.shell{width:calc(100% - 26px)}.hero{padding:32px 0 40px}.hero h1{font-size:3rem}.header-inner{padding:12px 0}.quicknav .shell{gap:3px 15px}.quicknav a{font-size:.83rem}.life-grid,.connect-layout,.fields,.checks{grid-template-columns:1fr}.day-picker button{flex:1}.week-list li{grid-template-columns:92px 1fr}.panel{padding:18px}.plan-actions .primary,.plan-actions .secondary{flex:1}.hero-copy{font-size:1.07rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@page{margin:13mm}
+@media print{body{background:white;color:#111;font:11.5pt/1.35 Georgia,serif}body>*{display:none!important}.print-sheet{display:block!important;padding:0}.print-sheet h1{font-size:24pt;max-width:none;letter-spacing:0}.print-sheet h2{font-size:14pt;margin:12pt 0 4pt}.print-sheet p,.print-sheet li{margin:3pt 0;overflow-wrap:anywhere;white-space:pre-wrap}.print-sheet ol,.print-sheet ul{margin:4pt 0 7pt;padding-left:21pt}.print-sheet section{break-inside:avoid}.print-sheet .blank{border-bottom:1px solid #aaa;min-height:20pt;margin:4pt 0}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to daily planning</a>
+<header><div class="shell header-inner"><a class="brand" href="index.html">Valley Station Church of God</a><nav class="header-links" aria-label="Church website"><a href="index.html">Church Home</a><a href="ministry-hub.html">Youth &amp; Children's Ministry Hub</a></nav></div></header>
+<section class="hero">
+<div class="shell hero-layout">
+<div><p class="eyebrow">Real Adult Ministry (RAMS) · Ages 25-55</p><h1>One Day at a Time</h1><p class="hero-copy">Life is full of responsibilities, changes and opportunities. Walk with God through the ordinary moments of adulthood, grow in your faith, care for the people you love and take the next faithful step.</p><a href="#today" class="button">Begin today's plan</a></div>
+<blockquote class="hero-verse">“Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself.”<cite>Matthew 6:34 (KJV)</cite></blockquote>
+</div>
+</section>
+<nav class="quicknav" aria-label="Life center sections"><div class="shell"><a href="#today">Daily faith &amp; planner</a><a href="#life">Practical life help</a><a href="#weekly">Weekly rhythm</a><a href="#connect">Connect &amp; serve</a></div></nav>
+<main id="main" class="shell">
+<section class="section" id="today">
+<h2>Make today count</h2><p class="section-lead">Start with Scripture and prayer. Set a few realistic priorities, care for your relationships, and leave tomorrow in God's hands.</p>
+<noscript><div class="panel">Read Matthew 6:33-34 and pray. Write down three priorities, one person to encourage, and one thing to thank God for today. Enable JavaScript for the interactive daily planner and devotional rotation.</div></noscript>
+<div class="day-picker" id="date-tools" hidden><div><label for="plan-date">Choose a day</label><input id="plan-date" type="date"></div><button class="secondary" type="button" id="prev-day" aria-label="Previous day">← Previous</button><button class="secondary" type="button" id="next-day" aria-label="Next day">Next →</button><button class="secondary" type="button" id="today-btn">Today</button></div>
+<div class="daily-grid" id="daily-content" hidden>
+<div class="daily-left">
+<article class="panel devotional" aria-labelledby="dev-title">
+<p class="eyebrow">Daily devotional</p><p class="date-title" id="date-title"></p>
+<h2 id="dev-title">Begin with God</h2>
+<div class="reading"><blockquote id="verse"></blockquote><cite id="scripture"></cite></div>
+<p id="reflection"></p><p><span class="label-title">Faith in action</span><span id="faith-action"></span></p>
+<p class="prayer"><span class="label-title">Today's prayer</span><span id="prayer"></span></p>
+<p class="small" style="margin-bottom:0;margin-top:18px">31 days of devotional encouragement, rotating daily. Read the full Bible passage in context.</p>
+</article>
+<article class="panel"><h3>A rhythm for each day</h3><div class="rhythm"><div><strong>Morning · Begin</strong><p>Pray, read Scripture and choose three achievable priorities.</p></div><div><strong>Midday · Recenter</strong><p>Pause, check your priorities, and ask what needs your attention now.</p></div><div><strong>Evening · Reflect</strong><p>Give thanks, release what is unfinished, and prepare for tomorrow.</p></div></div></article>
+</div>
+<article class="panel planner" aria-labelledby="planner-title"><p class="eyebrow">Personal day planner</p><h2 id="planner-title">My plan for today</h2><p class="subline">There's no requirement to fill every box. Start with what is realistic for you.</p>
+<form id="planner-form">
+<fieldset><legend>My three most important priorities</legend>
+<div class="priority"><label for="p1">1</label><input type="text" id="p1" placeholder="A necessary responsibility" maxlength="160"></div>
+<div class="priority"><label for="p2">2</label><input type="text" id="p2" placeholder="Something that matters to my family or future" maxlength="160"></div>
+<div class="priority"><label for="p3">3</label><input type="text" id="p3" placeholder="One other achievable step" maxlength="160"></div>
+</fieldset>
+<fieldset><legend>Make room for what matters</legend><div class="fields">
+<div><label class="input-label" for="faith">My time with God</label><textarea id="faith" maxlength="500" placeholder="A Scripture, prayer or devotional intention"></textarea></div>
+<div><label class="input-label" for="relationships">A person to encourage</label><textarea id="relationships" maxlength="500" placeholder="Call, listen, check in, or spend time together"></textarea></div>
+<div><label class="input-label" for="work">Work, home or future</label><textarea id="work" maxlength="500" placeholder="A manageable next step"></textarea></div>
+<div><label class="input-label" for="stewardship">Rest, stewardship or self-care</label><textarea id="stewardship" maxlength="500" placeholder="Review a responsibility, take a pause, ask for help"></textarea></div>
+</div></fieldset>
+<fieldset><legend>Choose a few faithful habits</legend><div class="checks">
+<label class="check"><input type="checkbox" id="c1">Read Scripture or pray</label>
+<label class="check"><input type="checkbox" id="c2">Connect with someone</label>
+<label class="check"><input type="checkbox" id="c3">Take a purposeful break</label>
+<label class="check"><input type="checkbox" id="c4">Practice generosity or kindness</label>
+<label class="check"><input type="checkbox" id="c5">Work on one priority</label>
+<label class="check"><input type="checkbox" id="c6">Give thanks</label>
+</div><p class="check-count" id="habit-count" aria-live="polite">0 of 6 checked</p><p class="small">This is a gentle reminder, not a measure of your faith.</p></fieldset>
+<fieldset><legend>Finish the day with grace</legend><div class="fields">
+<div><label class="input-label" for="thanks">What am I thankful for?</label><textarea id="thanks" maxlength="500"></textarea></div>
+<div><label class="input-label" for="tomorrow">What is one next step?</label><textarea id="tomorrow" maxlength="500"></textarea></div>
+</div></fieldset>
+<div class="message"><strong>Your privacy matters.</strong> Save only what you are comfortable keeping on this device. Plans are stored in this browser when you click Save, are not sent to the church, and do not sync between devices. Avoid recording sensitive information or other people's private details. On a shared device, print if desired and clear your entries.</div>
+<div class="plan-actions"><button class="primary" type="button" id="save">Save on this device</button><button class="secondary" type="button" id="print">Print my plan</button><button class="text-action" type="button" id="clear">Clear this day</button></div>
+<p class="status" id="save-status" role="status" aria-live="polite"></p>
+</form></article>
+</div></section>
+<section class="section" id="life"><h2>Practical help for adult life</h2><p class="section-lead">Adulthood looks different for each of us. Whether you are single, married, parenting, caring for relatives, working, changing careers or navigating a new season, choose the next step that fits your circumstances.</p>
+<div class="life-grid">
+<article class="panel life-card"><p class="area">Faith</p><h3>Build a spiritual rhythm</h3><p>Let your relationship with Jesus shape your daily decisions.</p><ul><li>Choose a realistic time for prayer and Bible reading.</li><li>Bring decisions to God and seek wise, accountable counsel.</li><li>Worship and grow with the church community.</li></ul><p class="ref">Matthew 6:33 · Psalm 119:105</p></article>
+<article class="panel life-card"><p class="area">Relationships</p><h3>Strengthen your home and friendships</h3><p>Invest attention in the people God has placed in your life.</p><ul><li>Set aside time to listen without distractions.</li><li>Share responsibilities and make clear, respectful requests.</li><li>Practice kindness, healthy boundaries and forgiveness.</li></ul><p class="ref">James 1:19 · Ephesians 4:32</p></article>
+<article class="panel life-card"><p class="area">Work &amp; purpose</p><h3>Manage responsibilities intentionally</h3><p>Remember that your worth is not defined by your job or productivity.</p><ul><li>Choose three realistic priorities rather than a long list.</li><li>Schedule time to learn a skill or explore a next step.</li><li>Make decisions with integrity and seek advice when needed.</li></ul><p class="ref">Colossians 3:23 · Proverbs 16:9</p></article>
+<article class="panel life-card"><p class="area">Stewardship</p><h3>Plan your resources wisely</h3><p>Take time to understand what comes in, what goes out and what obligations are ahead.</p><ul><li>Review upcoming bills and household priorities.</li><li>Set a realistic goal for saving, giving or reducing unnecessary expenses.</li><li>Get qualified guidance for important financial decisions.</li></ul><p class="ref">Luke 14:28 · Proverbs 21:5</p></article>
+<article class="panel life-card"><p class="area">Well-being</p><h3>Respect your limits</h3><p>A faithful life includes caring for yourself and asking for help.</p><ul><li>Leave room in your schedule for rest and appropriate activity.</li><li>Share burdens and responsibilities where possible.</li><li>Reach out to appropriate care professionals for health concerns.</li></ul><p class="ref">Mark 6:31 · Galatians 6:2</p></article>
+<article class="panel life-card"><p class="area">Service &amp; community</p><h3>Use your life to bless others</h3><p>Your gifts and experience can make a difference at any stage of life.</p><ul><li>Check in on someone who may feel alone.</li><li>Ask about a manageable way to volunteer or mentor.</li><li>Serve consistently without taking on more than you can sustain.</li></ul><p class="ref">1 Peter 4:10 · Hebrews 10:24-25</p></article>
+</div></section>
+<section class="section" id="weekly"><h2>A manageable weekly rhythm</h2><p class="section-lead">Plan the week, but live one day at a time. Adjust these suggestions for your work, family and church schedule.</p>
+<div class="week-grid"><article class="panel"><h3>One focus each day</h3><ul class="week-list" id="week-list">
+<li data-weekday="0"><strong>Sunday</strong><span>Worship, connect with church and reflect on the week ahead.</span></li>
+<li data-weekday="1"><strong>Monday</strong><span>Review your calendar and choose your main goals.</span></li>
+<li data-weekday="2"><strong>Tuesday</strong><span>Check in with family, a friend or someone you mentor.</span></li>
+<li data-weekday="3"><strong>Wednesday</strong><span>Make room for Scripture, prayer and spiritual growth.</span></li>
+<li data-weekday="4"><strong>Thursday</strong><span>Review household responsibilities, finances or work priorities.</span></li>
+<li data-weekday="5"><strong>Friday</strong><span>Celebrate a small success and encourage someone.</span></li>
+<li data-weekday="6"><strong>Saturday</strong><span>Rest, finish necessary tasks and prepare for worship.</span></li>
+</ul></article>
+<article class="panel callout"><p class="eyebrow">Monthly check-in</p><h3>Where am I growing?</h3><p>Once a month, pause and reflect on your current season.</p><ul><li>What is God teaching me?</li><li>What relationship needs my attention?</li><li>What responsibility needs a clearer plan?</li><li>Where do I need rest or support?</li><li>What is one realistic goal for next month?</li></ul><p>Choose one change to pursue. You do not need to improve everything at once.</p></article></div>
+</section>
+<section class="section" id="connect"><h2>Grow together</h2><p class="section-lead">God did not intend for us to navigate every season of life alone. Connect with others through Valley Station Church of God.</p>
+<div class="connect-layout"><article class="panel"><h3>Ideas for Real Adult Ministry (RAMS)</h3><p>Potential ways to grow the ministry together:</p><ul><li><strong>One Day at a Time Bible study:</strong> explore a practical area of adult life through Scripture.</li><li><strong>Prayer and encouragement partners:</strong> build supportive friendships and check in regularly.</li><li><strong>Life skills discussions:</strong> invite appropriate speakers on stewardship, communication, caregiving and career transitions.</li><li><strong>Service projects:</strong> choose meaningful, manageable ways to meet needs in our church and community.</li><li><strong>Faith and fellowship gatherings:</strong> make room for single adults, couples, parents and adults in different life seasons.</li></ul><p class="small">These are ministry ideas, not a published schedule. Contact the church for current opportunities.</p></article>
+<article class="panel"><h3>Resources to support your walk</h3><div class="link-list"><a href="https://cogbiblejourney.com/">Church of God Bible Reading Journey<span>Read through God's Word at a manageable pace.</span></a><a href="index.html">Valley Station Church of God<span>Find church information, worship and ways to connect.</span></a><a href="ministry-hub.html">Youth &amp; Children's Ministry Hub<span>Explore faith-building resources for your children and family.</span></a></div><p style="margin-top:20px"><strong>Facing a difficult season?</strong> You don't have to carry it alone. Reach out to a trusted person, a pastor, or an appropriate professional for support. This center offers general spiritual encouragement and planning ideas, not individualized medical, legal or financial advice.</p></article></div>
+</section>
+</main>
+<footer><div class="shell"><p><strong>Valley Station Church of God</strong></p><p>12491 Old Dixie Hwy, Louisville, KY 40272</p><p>Real Adult Ministry · One Day at a Time</p><p><a href="index.html">Return to the Church Website</a></p></div></footer>
+<article class="print-sheet" id="print-sheet"><p>VALLEY STATION CHURCH OF GOD · REAL ADULT MINISTRY</p><h1>One Day at a Time</h1><p id="print-date"></p><section><h2 id="print-title"></h2><p id="print-verse"></p><p id="print-reflection"></p><p id="print-action"></p><p id="print-prayer"></p></section><section><h2>My three priorities</h2><ol id="print-priorities"></ol></section><section><h2>Make room for what matters</h2><div id="print-fields"></div></section><section><h2>Faithful habits</h2><ul id="print-habits"></ul></section><section><h2>Evening reflection</h2><div id="print-evening"></div></section><p><em>One faithful step at a time. Matthew 6:34</em></p></article>
+<script id="daily-data" type="application/json">[["Begin with God","Matthew 6:33-34","Take therefore no thought for the morrow","You cannot live tomorrow today. Ask God to guide the hours you have, and choose what matters most rather than trying to accomplish everything.","Before checking messages, spend a few minutes in prayer and name three priorities.","Lord, guide my thoughts, choices and responsibilities today."],["Grace for the morning","Lamentations 3:22-23","They are new every morning: great is thy faithfulness.","Yesterday may have been difficult, but God's mercy is not exhausted. Begin again without beating yourself up over what you could not finish.","Name one thing you are grateful for and one small step you can take.","Father, thank You for fresh mercy and the courage to begin again."],["Give God your plans","Proverbs 16:3, 9","Commit thy works unto the LORD","Plans help us live intentionally, but we do not control every outcome. Hold your schedule with humility and make room for unexpected opportunities to love.","Review your calendar, then leave a little room for the unexpected.","Lord, establish the work that honors You and redirect me when needed."],["Choose what matters","Luke 10:38-42","One thing is needful","Busyness can crowd out time with Jesus and those we love. A full calendar does not necessarily mean a fruitful life.","Set aside one distraction and give your full attention to someone today.","Jesus, help me choose what is important, not just what is urgent."],["Peace when life is demanding","Philippians 4:6-7","The peace of God, which passeth all understanding","Prayer gives us a place to bring the things that weigh on us. You do not have to have every answer before you ask for help.","Write down one concern, pray about it, and identify one responsible next step.","God, guard my heart and mind as I bring my concerns to You."],["Faithfulness at work","Colossians 3:23-24","Whatsoever ye do, do it heartily, as to the Lord","Whether your work is paid, unpaid, visible or hidden, your integrity matters. Do the task before you well without measuring your worth by productivity.","Complete one important responsibility with care and honesty.","Lord, let my work reflect Your character and let me remember my worth in You."],["Listen before speaking","James 1:19","Swift to hear, slow to speak, slow to wrath","A thoughtful conversation can strengthen a strained relationship. Listening is a form of service, not a surrender of your own needs.","Ask someone how they are doing and listen without rushing to solve the problem.","Lord, make my words kind, patient and truthful."],["Rest is a gift","Mark 6:31","Come ye yourselves apart ... and rest a while","Jesus recognized the need to step away from demands. Rest is not failure; it makes room for renewal and wise attention to our responsibilities.","Protect a realistic period of rest and consider what can wait.","Jesus, teach me to receive rest without guilt."],["Practice gratitude","1 Thessalonians 5:16-18","In every thing give thanks","Gratitude does not deny difficulty. It helps us notice God's presence and the good that remains, even in a hard season.","Name three specific blessings and thank someone who has helped you.","Father, open my eyes to Your goodness in ordinary moments."],["Caring for your family","Deuteronomy 6:6-7","Thou shalt teach them diligently unto thy children","Faith is formed in everyday life through love, honesty, prayer and example. Family may include a household, close friends, relatives or people you care for.","Choose one small way to encourage a loved one or share a Scripture together.","Lord, help my home and relationships reflect Your love."],["Be a wise steward","Luke 14:28","Counteth the cost","Good stewardship begins with understanding what is available and what commitments you have. Small, deliberate choices can help you prepare rather than react.","Review upcoming obligations and decide on one practical spending priority.","God, give me wisdom and contentment in the way I manage what You provide."],["Ask for wisdom","James 1:5","If any of you lack wisdom, let him ask of God","You do not need to make important decisions alone. Pray, gather reliable information, and seek qualified help or trusted counsel when appropriate.","Identify one decision and write down the information or advice you need.","Lord, give me wisdom to act patiently and responsibly."],["Make room for others","Galatians 6:2","Bear ye one another's burdens","Many adults carry responsibilities that others cannot see. A meaningful check-in, a practical act of help or a listening ear can make a difference.","Send an encouraging message or offer a specific, realistic act of help.","Father, show me someone I can serve with humility."],["Start small","Zechariah 4:10","Who hath despised the day of small things?","Growth often happens in ordinary, repeated choices. You do not need a perfect system to begin walking in the direction God is leading you.","Choose a goal and take the smallest useful step available today.","God, help me value faithful beginnings and keep growing."],["Renew your mind","Romans 12:2","Be ye transformed by the renewing of your mind","Messages around us can shape what we believe about ourselves and others. Let Scripture, truth and wise counsel guide your thinking.","Notice one unhelpful assumption and replace it with a truthful, compassionate perspective.","Lord, renew my mind and help me see people through Your love."],["Resolve conflict with grace","Ephesians 4:29-32","Be ye kind one to another, tenderhearted","Kindness and boundaries can coexist. Pursue respectful conversation where it is safe; forgiveness does not require remaining in harmful situations.","Choose one respectful next step toward a healthier relationship. Seek appropriate help if needed.","Father, give me kindness, courage and wisdom in my relationships."],["Courage for change","Joshua 1:9","Be strong and of a good courage","A job transition, move, new responsibility or unexpected change can feel uncertain. Courage is not knowing everything in advance; it is taking the next faithful step.","List what you can influence today and choose one action.","Lord, help me face change with courage and wise support."],["Guard your time","Ephesians 5:15-16","Redeeming the time","Time is limited, and your attention is valuable. A few clear priorities are often more helpful than a long list of demands.","Review one recurring commitment and decide what deserves your attention.","Lord, help me use my time with wisdom and love."],["Faith in uncertainty","Psalm 46:10","Be still, and know that I am God","You may not be able to resolve today's uncertainty. Pause, remember God's character, and focus on the responsibility you can meet now.","Take a brief quiet pause; then do one task or reach out for support.","God, help me trust You with what I cannot control."],["Strength through community","Hebrews 10:24-25","Consider one another to provoke unto love and to good works","Church community gives us opportunities to worship, encourage and grow together. Participation can look different in different life seasons.","Plan a way to connect with your church or a trusted believer this week.","Father, help me both receive and offer encouragement."],["Teach by your example","1 Timothy 4:12","Be thou an example of the believers","Whether you are raising children, mentoring, working with others or caring for family, people see faith in your choices and how you treat them.","Model a Christlike response in one ordinary interaction.","Jesus, help my actions match the faith I profess."],["Release perfectionism","2 Corinthians 12:9","My grace is sufficient for thee","Your value is not measured by how much you accomplish. Weakness and limitations are part of human life, and receiving help is not failure.","Adjust one unrealistic expectation and ask for support if needed.","Lord, help me receive Your grace and extend it to others."],["Make honest decisions","Proverbs 11:3","The integrity of the upright shall guide them","Integrity can be inconvenient, but it strengthens trust. Choose honesty at home, at work and in the decisions no one else sees.","Identify one situation where truthful communication matters today.","Father, lead me in honesty, fairness and humility."],["Find purpose in service","1 Peter 4:10","Minister the same one to another","Your experience and gifts can bless others at every stage of adulthood. Service does not have to begin with a title or a large commitment.","Ask your church about a manageable way to use one of your gifts.","Lord, show me how to serve others with the abilities You have given me."],["Be patient with growth","Galatians 6:9","Let us not be weary in well doing","Progress is not always visible. Faithful habits, healthy relationships and spiritual maturity take time. Treat setbacks as an opportunity to adjust, not give up.","Review one good habit and set a realistic next step.","Father, renew my strength for the good work before me."],["Remember what is enough","1 Timothy 6:6","Godliness with contentment is great gain","Comparison can make us overlook what we already have. Contentment does not mean abandoning wise goals; it means refusing to let possessions define our worth.","Identify one thing you appreciate that does not depend on buying something.","Lord, help me live generously and gratefully."],["Care for yourself and others","Philippians 2:4","Look not every man on his own things, but every man also on the things of others","Caring for others is meaningful, but your limits matter too. Build a sustainable rhythm, share responsibilities and seek support when needed.","Ask for help with one task or schedule a moment to recharge.","Father, help me care for others without ignoring my own needs."],["Take the next right step","Psalm 119:105","Thy word is a lamp unto my feet, and a light unto my path.","A lamp illuminates the path ahead one step at a time. You do not have to see the entire journey to choose a wise, faithful action now.","Write down one next step for a decision you have been postponing.","Lord, guide my steps through Your Word and wise counsel."],["Offer encouragement","1 Thessalonians 5:11","Comfort yourselves together, and edify one another","An honest word of encouragement can help someone persevere. Notice effort, celebrate progress, and speak kindly without minimizing difficulty.","Encourage someone by naming a specific strength or act of kindness.","Jesus, use my words to strengthen someone today."],["Reflect and reset","Psalm 139:23-24","Search me, O God, and know my heart","Reflection helps us learn without condemning ourselves. Thank God for what went well, acknowledge what needs attention, and make a practical adjustment.","At the end of the day, write one lesson learned and one intention for tomorrow.","Lord, guide me in the way everlasting."],["Look forward with hope","Philippians 3:13-14","I press toward the mark","Past decisions shape our story but do not have to define every future choice. Keep moving toward Christ with grace, realistic goals and support.","Name one way you want to grow in the coming month and choose a first step.","Father, help me walk forward in faith, one day at a time."]]</script>
+<script>
+(function(){
+"use strict";
+const $=id=>document.getElementById(id);
+const content=JSON.parse($("daily-data").textContent);
+const fields=["p1","p2","p3","faith","relationships","work","stewardship","thanks","tomorrow"];
+const checks=["c1","c2","c3","c4","c5","c6"];
+const habits=["Read Scripture or pray","Connect with someone","Take a purposeful break","Practice generosity or kindness","Work on one priority","Give thanks"];
+const PREFIX="vscog-rams-day-v1:";
+const dayMS=86400000;
+const formatter=new Intl.DateTimeFormat("en-US",{weekday:"long",month:"long",day:"numeric",year:"numeric"});
+let active="",dirty=false,dev=null;
+function key(date){return [date.getFullYear(),String(date.getMonth()+1).padStart(2,"0"),String(date.getDate()).padStart(2,"0")].join("-")}
+function asDate(value){const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(value);if(!m)return null;const d=new Date(Number(m[1]),Number(m[2])-1,Number(m[3]),12);return key(d)===value?d:null}
+function rotationIndex(value){const [y,m,d]=value.split("-").map(Number);const index=Math.round((Date.UTC(y,m-1,d)-Date.UTC(2027,0,1))/dayMS);return ((index%content.length)+content.length)%content.length}
+function updateCount(){$("habit-count").textContent=checks.filter(id=>$(id).checked).length+" of 6 checked"}
+function setStatus(message){$("save-status").textContent=message}
+function readPlan(){return Object.fromEntries([...fields.map(id=>[id,$(id).value]),...checks.map(id=>[id,$(id).checked])])}
+function fillPlan(data){fields.forEach(id=>{$(id).value=typeof data?.[id]==="string"?data[id].slice(0,$(id).maxLength):""});checks.forEach(id=>{$(id).checked=data?.[id]===true});updateCount()}
+function loadPlan(value){
+ try{const raw=localStorage.getItem(PREFIX+value);fillPlan(raw?JSON.parse(raw):{});setStatus(raw?"Saved plan loaded.":"");}
+ catch{fillPlan({});setStatus("Saved plans are unavailable in this browser. You can still print your plan.");}
+ dirty=false;
+}
+function showDay(value){
+ const date=asDate(value);if(!date){$("plan-date").value=active;return;}
+ active=value;$("plan-date").value=value;dev=content[rotationIndex(value)];
+ const human=formatter.format(date);
+ $("date-title").textContent=human;
+ $("planner-title").textContent=value===key(new Date())?"My plan for today":"My plan for "+date.toLocaleDateString("en-US",{month:"short",day:"numeric"});
+ $("dev-title").textContent=dev[0];$("scripture").textContent="Read "+dev[1]+" (KJV)";$("verse").textContent="“"+dev[2]+"”";$("reflection").textContent=dev[3];$("faith-action").textContent=dev[4];$("prayer").textContent=dev[5];
+ document.querySelectorAll("[data-weekday]").forEach(el=>{const isCurrent=Number(el.dataset.weekday)===date.getDay();el.classList.toggle("current",isCurrent);if(isCurrent)el.setAttribute("aria-current","date");else el.removeAttribute("aria-current")});
+ loadPlan(value);
+}
+function savePlan(){
+ try{localStorage.setItem(PREFIX+active,JSON.stringify(readPlan()));dirty=false;setStatus("Saved for this day on this device.");return true}
+ catch{setStatus("Could not save on this device. Please print or copy your plan.");return false}
+}
+function navigate(value){
+ if(value===active){$("plan-date").value=active;return}
+ if(!asDate(value)){$("plan-date").value=active;return}
+ if(dirty&&!window.confirm("You have unsaved changes. Leave this day without saving?")){$("plan-date").value=active;return}
+ showDay(value);
+}
+function shift(offset){const d=asDate(active);d.setDate(d.getDate()+offset);navigate(key(d))}
+function appendParagraph(container,label,value){const p=document.createElement("p");const b=document.createElement("strong");b.textContent=label+": ";p.append(b,document.createTextNode(value||"____________________________"));container.appendChild(p)}
+function makePrint(){
+ $("print-date").textContent=formatter.format(asDate(active));$("print-title").textContent=dev[0]+" · "+dev[1];$("print-verse").textContent="“"+dev[2]+"” (KJV)";$("print-reflection").textContent=dev[3];$("print-action").textContent="Faith in action: "+dev[4];$("print-prayer").textContent="Prayer: "+dev[5];
+ const current=readPlan();const list=$("print-priorities");list.replaceChildren();["p1","p2","p3"].forEach(id=>{const item=document.createElement("li");item.textContent=current[id]||"________________________________";list.appendChild(item)});
+ const section=$("print-fields");section.replaceChildren();[["Time with God","faith"],["A person to encourage","relationships"],["Work, home or future","work"],["Rest, stewardship or self-care","stewardship"]].forEach(([label,id])=>appendParagraph(section,label,current[id]));
+ const habitList=$("print-habits");habitList.replaceChildren();checks.forEach((id,i)=>{const item=document.createElement("li");item.textContent=(current[id]?"✓ ":"□ ")+habits[i];habitList.appendChild(item)});
+ const evening=$("print-evening");evening.replaceChildren();appendParagraph(evening,"Gratitude",current.thanks);appendParagraph(evening,"Next step",current.tomorrow);
+}
+$("planner-form").addEventListener("submit",e=>e.preventDefault());
+$("planner-form").addEventListener("input",()=>{dirty=true;updateCount();setStatus("Unsaved changes")});
+$("plan-date").addEventListener("change",e=>navigate(e.target.value));$("prev-day").addEventListener("click",()=>shift(-1));$("next-day").addEventListener("click",()=>shift(1));$("today-btn").addEventListener("click",()=>navigate(key(new Date())));
+$("save").addEventListener("click",savePlan);
+$("clear").addEventListener("click",()=>{
+ if(!window.confirm("Clear the entries saved for "+formatter.format(asDate(active))+" on this device?"))return;
+ try{localStorage.removeItem(PREFIX+active)}catch{setStatus("The browser could not clear stored data. See browser storage settings.");return}
+ fillPlan({});dirty=false;setStatus("This day's entries have been cleared.");
+});
+$("print").addEventListener("click",()=>{makePrint();window.print()});window.addEventListener("beforeprint",makePrint);
+showDay(key(new Date()));$("date-tools").hidden=false;$("daily-content").hidden=false;
+})();
+</script>
+</body>
+</html>
